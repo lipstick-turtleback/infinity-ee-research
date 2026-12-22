@@ -7,7 +7,8 @@
     "licence": "None declared in the repository",
     "accessed": "2026-12-22",
     "status": "reviewed-in-part",
-    "limitations": "Community documentation. Shares contributors with GemRB. Some pages contain fragments that look decompiled; those are excluded."
+    "limitations": "Community documentation. Shares contributors with GemRB. Some pages contain fragments that look decompiled; those are excluded.",
+    "family": "IESDP"
   },
   {
     "id": "gemrb",
@@ -17,7 +18,8 @@
     "licence": "GPL-2.0-or-later",
     "accessed": "2026-12-22",
     "status": "reviewed-in-part",
-    "limitations": "A comparison implementation, not ground truth. Some comments rely on reverse engineering."
+    "limitations": "A comparison implementation, not ground truth. Some comments rely on reverse engineering.",
+    "family": "GemRB"
   },
   {
     "id": "gemrb-docs",
@@ -27,7 +29,19 @@
     "licence": "GPL-2.0-or-later",
     "accessed": "2026-12-22",
     "status": "reviewed",
-    "limitations": "The project itself describes these documents as old and very specific. Many describe GemRB extensions rather than original behaviour."
+    "limitations": "The project itself describes these documents as old and very specific. Many describe GemRB extensions rather than original behaviour.",
+    "family": "GemRB"
+  },
+  {
+    "id": "grb-js-docs",
+    "name": "GemRB.js mechanics documentation",
+    "url": "https://github.com/lipstick-turtleback/grb-js",
+    "revision": "623692f2",
+    "licence": "GPL-2.0-or-later",
+    "accessed": "2026-12-22",
+    "status": "reviewed-in-part",
+    "limitations": "Describes a JavaScript port of GemRB, so it is not independent of GemRB. It follows GemRB's code closely: only the clean-room reader may open it.",
+    "family": "GemRB"
   },
   {
     "id": "forum-luck",
@@ -37,7 +51,8 @@
     "licence": "Copyright of the authors",
     "accessed": "2026-12-22",
     "status": "reviewed-in-part",
-    "limitations": "Player tests without recorded protocols. One contributor cites engine internals; those posts are excluded."
+    "limitations": "Player tests without recorded protocols. One contributor cites engine internals; those posts are excluded.",
+    "family": "player report"
   },
   {
     "id": "forum-attack-roll",
@@ -47,7 +62,8 @@
     "licence": "Copyright of the authors",
     "accessed": "2026-12-22",
     "status": "reviewed",
-    "limitations": "A few combat-log lines from BG2:EE 1.2 on iPad."
+    "limitations": "A few combat-log lines from BG2:EE 1.2 on iPad.",
+    "family": "player report"
   },
   {
     "id": "forum-newbie-tips",
@@ -57,7 +73,8 @@
     "licence": "Copyright of the authors",
     "accessed": "2026-12-22",
     "status": "reviewed-in-part",
-    "limitations": "Player advice without test data."
+    "limitations": "Player advice without test data.",
+    "family": "player report"
   },
   {
     "id": "near-infinity",
@@ -67,7 +84,8 @@
     "licence": "LGPL-2.1",
     "accessed": "2026-12-22",
     "status": "catalogued",
-    "limitations": "Editor for building synthetic test resources. Not yet used."
+    "limitations": "Editor for building synthetic test resources. Not yet used.",
+    "family": "Near Infinity"
   },
   {
     "id": "weidu",
@@ -77,7 +95,8 @@
     "licence": "GPL-2.0",
     "accessed": "2026-12-22",
     "status": "catalogued",
-    "limitations": "Mod installer useful for packaging test resources. Not yet used."
+    "limitations": "Mod installer useful for packaging test resources. Not yet used.",
+    "family": "WeiDU"
   },
   {
     "id": "eeex",
@@ -87,7 +106,8 @@
     "licence": "None declared in the repository",
     "accessed": "2026-12-22",
     "status": "catalogued",
-    "limitations": "Modifies the running game: using it is a restricted method. Not reviewed."
+    "limitations": "Modifies the running game: using it is a restricted method. Not reviewed.",
+    "family": "EEex"
   },
   {
     "id": "infinityloader",
@@ -97,7 +117,8 @@
     "licence": "None declared in the repository",
     "accessed": "2026-12-22",
     "status": "catalogued",
-    "limitations": "As EEex. Not reviewed."
+    "limitations": "As EEex. Not reviewed.",
+    "family": "InfinityLoader"
   },
   {
     "id": "beamdog-patch-2.6",
@@ -107,6 +128,7 @@
     "licence": "Copyright Beamdog",
     "accessed": "2026-12-22",
     "status": "catalogued",
-    "limitations": "A search of the page found no core combat rule changes. The full forum change list was not reviewed."
+    "limitations": "A search of the page found no core combat rule changes. The full forum change list was not reviewed.",
+    "family": "Beamdog patch 2.6 announcement"
   }
 ]

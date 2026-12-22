@@ -29,21 +29,27 @@ does not obviously cover writing a competing engine, so this project does not re
 
 | Source | Terms | Consequence |
 | --- | --- | --- |
-| GemRB | GPL-2.0-or-later | Copied code or documentation would carry GPL terms. State facts in original words and cite. |
+| GemRB, and the GemRB.js port | GPL-2.0-or-later | Copied code or documentation would carry GPL terms. State facts in original words and cite. |
 | IESDP | No licence declared in its repository | Treat as all rights reserved: cite and paraphrase, do not copy pages. |
 | Forum posts | Copyright of their authors | Cite and summarise. |
 
 Facts and rules are described here; the sources' wording and code are not.
 
-## Clean-room limitation
+## This project's licence
 
-The initial baseline was produced by an AI agent that **read GemRB's C++ source** as well
-as documentation. GemRB is an independent implementation, not the proprietary engine, but
-this means the baseline is not a strict clean room with respect to GemRB's GPL code. A
-future implementer who wants distance from that code should work from `specs/` only.
+The project's own specifications, data and tools are under the [MIT licence](LICENSE),
+chosen by the project owner on 2026-12-22. MIT covers only original material. Any copied
+GPL code or text could not be released under it, which is one more reason never to paste.
+
+## Separation from GemRB
+
+GemRB is an independent implementation, not the proprietary engine, but its code is under
+the GPL. The project aims to stay clear of it. Specifications are written from neutral
+facts by writers who do not see GemRB; [CLEAN_ROOM.md](CLEAN_ROOM.md) describes the process
+and its limits. An implementer should work from `specs/` and fixtures only.
 
 ## Questions for a human or lawyer
 
 1. What does the specific BG2:EE licence say about testing, modding and analysis?
-2. Does the planned engine need a clean-room separation from GemRB's code?
-3. Which licence should the published specifications use?
+2. Is the process in [CLEAN_ROOM.md](CLEAN_ROOM.md) enough for the planned engine, given that
+   an AI model did both the reading and the writing?

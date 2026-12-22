@@ -7,164 +7,164 @@ are placeholders without findings.
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Action execution](ai/action-execution.md) | `NOT_RESEARCHED` | none |
-| [Action interruption](ai/action-interruption.md) | `NOT_RESEARCHED` | none |
+| [Action execution](ai/action-execution.md) | `DOCUMENTED` | low |
+| [Action interruption](ai/action-interruption.md) | `DOCUMENTED` | low |
 | [Enemy AI](ai/enemy-ai.md) | `NOT_RESEARCHED` | none |
-| [Global and local variables](ai/global-and-local-variables.md) | `NOT_RESEARCHED` | none |
-| [Hostility](ai/hostility.md) | `NOT_RESEARCHED` | none |
+| [Global and local variables](ai/global-and-local-variables.md) | `DOCUMENTED` | low |
+| [Hostility](ai/hostility.md) | `DOCUMENTED` | low |
 | [Party AI](ai/party-ai.md) | `NOT_RESEARCHED` | none |
 | [Perception](ai/perception.md) | `NOT_RESEARCHED` | none |
-| [Script execution](ai/script-execution.md) | `NOT_RESEARCHED` | none |
+| [Script execution](ai/script-execution.md) | `DOCUMENTED` | low |
 | [Script priority](ai/script-priority.md) | `NOT_RESEARCHED` | none |
 | [Target selection](ai/target-selection.md) | `NOT_RESEARCHED` | none |
-| [Trigger evaluation](ai/trigger-evaluation.md) | `NOT_RESEARCHED` | none |
+| [Trigger evaluation](ai/trigger-evaluation.md) | `DOCUMENTED` | low |
 
 ## characters
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Ability scores](characters/ability-scores.md) | `NOT_RESEARCHED` | none |
+| [Ability scores](characters/ability-scores.md) | `DOCUMENTED` | low |
 | [Alignment](characters/alignment.md) | `NOT_RESEARCHED` | none |
-| [Classes](characters/classes.md) | `NOT_RESEARCHED` | none |
-| [Death and resurrection](characters/death-and-resurrection.md) | `NOT_RESEARCHED` | none |
-| [Derived stats](characters/derived-stats.md) | `NOT_RESEARCHED` | none |
-| [Dual classing](characters/dual-classing.md) | `NOT_RESEARCHED` | none |
-| [Encumbrance](characters/encumbrance.md) | `NOT_RESEARCHED` | none |
-| [Experience and leveling](characters/experience-and-leveling.md) | `NOT_RESEARCHED` | none |
-| [Fatigue](characters/fatigue.md) | `NOT_RESEARCHED` | none |
-| [Kits](characters/kits.md) | `NOT_RESEARCHED` | none |
-| [Morale](characters/morale.md) | `NOT_RESEARCHED` | none |
-| [Multiclassing](characters/multiclassing.md) | `NOT_RESEARCHED` | none |
+| [Classes](characters/classes.md) | `DOCUMENTED` | low |
+| [Death and resurrection](characters/death-and-resurrection.md) | `DOCUMENTED` | low |
+| [Derived statistics](characters/derived-stats.md) | `DOCUMENTED` | low |
+| [Dual-classing](characters/dual-classing.md) | `DOCUMENTED` | low |
+| [Encumbrance](characters/encumbrance.md) | `DOCUMENTED` | low |
+| [Experience and levelling](characters/experience-and-leveling.md) | `DOCUMENTED` | low |
+| [Fatigue](characters/fatigue.md) | `DOCUMENTED` | low |
+| [Kits](characters/kits.md) | `DOCUMENTED` | low |
+| [Morale](characters/morale.md) | `DOCUMENTED` | low |
+| [Multiclassing](characters/multiclassing.md) | `DOCUMENTED` | low |
 | [Polymorph](characters/polymorph.md) | `NOT_RESEARCHED` | none |
-| [Proficiencies](characters/proficiencies.md) | `NOT_RESEARCHED` | none |
+| [Proficiencies](characters/proficiencies.md) | `DOCUMENTED` | low |
 | [Races](characters/races.md) | `NOT_RESEARCHED` | none |
 | [Regeneration](characters/regeneration.md) | `NOT_RESEARCHED` | none |
-| [Reputation](characters/reputation.md) | `NOT_RESEARCHED` | none |
-| [Thief skills](characters/thief-skills.md) | `NOT_RESEARCHED` | none |
+| [Reputation](characters/reputation.md) | `DOCUMENTED` | low |
+| [Thief skills](characters/thief-skills.md) | `DOCUMENTED` | low |
 
 ## combat
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Ammunition](combat/ammunition.md) | `NOT_RESEARCHED` | none |
-| [Armor class](combat/armor-class.md) | `NOT_RESEARCHED` | none |
-| [Attack resolution](combat/attack-resolution.md) | `NOT_RESEARCHED` | none |
-| [Attack scheduling](combat/attack-scheduling.md) | `NOT_RESEARCHED` | none |
-| [Attacks per round](combat/attacks-per-round.md) | `NOT_RESEARCHED` | none |
-| [Backstab](combat/backstab.md) | `NOT_RESEARCHED` | none |
-| [Combat feedback](combat/combat-feedback.md) | `NOT_RESEARCHED` | none |
-| [Combat interruptions](combat/combat-interruptions.md) | `NOT_RESEARCHED` | none |
-| [Combat state machine](combat/combat-state-machine.md) | `NOT_RESEARCHED` | none |
-| [Critical hits](combat/critical-hits.md) | `NOT_RESEARCHED` | none |
-| [Critical misses](combat/critical-misses.md) | `NOT_RESEARCHED` | none |
-| [Damage calculation](combat/damage-calculation.md) | `NOT_RESEARCHED` | none |
-| [Damage rounding](combat/damage-rounding.md) | `NOT_RESEARCHED` | none |
-| [Damage types](combat/damage-types.md) | `NOT_RESEARCHED` | none |
-| [Dual wielding](combat/dual-wielding.md) | `NOT_RESEARCHED` | none |
-| [Haste and slow](combat/haste-and-slow.md) | `NOT_RESEARCHED` | none |
-| [Immunities](combat/immunities.md) | `NOT_RESEARCHED` | none |
-| [Initiative](combat/initiative.md) | `NOT_RESEARCHED` | none |
-| [Luck](combat/luck.md) | `NOT_RESEARCHED` | none |
-| [Ranged combat](combat/ranged-combat.md) | `NOT_RESEARCHED` | none |
-| [Resistances](combat/resistances.md) | `NOT_RESEARCHED` | none |
-| [Saving throws](combat/saving-throws.md) | `NOT_RESEARCHED` | none |
-| [Sneak attack](combat/sneak-attack.md) | `NOT_RESEARCHED` | none |
+| [Ammunition](combat/ammunition.md) | `DOCUMENTED` | low |
+| [Armour class](combat/armor-class.md) | `DOCUMENTED` | low |
+| [Attack resolution](combat/attack-resolution.md) | `DOCUMENTED` | low |
+| [Attack scheduling](combat/attack-scheduling.md) | `DOCUMENTED` | low |
+| [Attacks per round](combat/attacks-per-round.md) | `DOCUMENTED` | low |
+| [Backstab](combat/backstab.md) | `DOCUMENTED` | low |
+| [Combat feedback](combat/combat-feedback.md) | `DOCUMENTED` | low |
+| [Combat interruptions](combat/combat-interruptions.md) | `DOCUMENTED` | low |
+| [Combat states](combat/combat-state-machine.md) | `DOCUMENTED` | low |
+| [Critical hits](combat/critical-hits.md) | `DOCUMENTED` | low |
+| [Critical misses](combat/critical-misses.md) | `DOCUMENTED` | low |
+| [Damage calculation](combat/damage-calculation.md) | `DOCUMENTED` | low |
+| [Damage rounding](combat/damage-rounding.md) | `DOCUMENTED` | low |
+| [Damage types](combat/damage-types.md) | `DOCUMENTED` | low |
+| [Dual wielding](combat/dual-wielding.md) | `DOCUMENTED` | low |
+| [Haste and slow](combat/haste-and-slow.md) | `DOCUMENTED` | low |
+| [Weapon immunity](combat/immunities.md) | `DOCUMENTED` | low |
+| [Initiative](combat/initiative.md) | `DOCUMENTED` | low |
+| [Luck](combat/luck.md) | `DOCUMENTED` | medium |
+| [Ranged combat](combat/ranged-combat.md) | `DOCUMENTED` | low |
+| [Damage resistance](combat/resistances.md) | `DOCUMENTED` | low |
+| [Saving throws](combat/saving-throws.md) | `DOCUMENTED` | low |
+| [Sneak attack](combat/sneak-attack.md) | `DOCUMENTED` | low |
 | [Target selection](combat/target-selection.md) | `NOT_RESEARCHED` | none |
-| [THAC0](combat/thac0.md) | `NOT_RESEARCHED` | none |
-| [Weapon speed](combat/weapon-speed.md) | `NOT_RESEARCHED` | none |
+| [THAC0 and the to-hit test](combat/thac0.md) | `DOCUMENTED` | low |
+| [Weapon speed](combat/weapon-speed.md) | `DOCUMENTED` | low |
 
 ## dialogue
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
 | [Cutscene transitions](dialogue/cutscene-transitions.md) | `NOT_RESEARCHED` | none |
-| [Dialogue actions](dialogue/dialogue-actions.md) | `NOT_RESEARCHED` | none |
-| [Dialogue state machine](dialogue/dialogue-state-machine.md) | `NOT_RESEARCHED` | none |
-| [Dialogue triggers](dialogue/dialogue-triggers.md) | `NOT_RESEARCHED` | none |
-| [Journal updates](dialogue/journal-updates.md) | `NOT_RESEARCHED` | none |
-| [Response selection](dialogue/response-selection.md) | `NOT_RESEARCHED` | none |
+| [Dialogue actions](dialogue/dialogue-actions.md) | `DOCUMENTED` | low |
+| [Dialogue state machine](dialogue/dialogue-state-machine.md) | `DOCUMENTED` | low |
+| [Dialogue triggers](dialogue/dialogue-triggers.md) | `DOCUMENTED` | low |
+| [Journal updates](dialogue/journal-updates.md) | `DOCUMENTED` | low |
+| [Response selection](dialogue/response-selection.md) | `DOCUMENTED` | low |
 
 ## effects
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Conditional effects](effects/conditional-effects.md) | `NOT_RESEARCHED` | none |
-| [Effect application order](effects/effect-application-order.md) | `NOT_RESEARCHED` | none |
+| [Conditional effects](effects/conditional-effects.md) | `DOCUMENTED` | low |
+| [Effect application order](effects/effect-application-order.md) | `DOCUMENTED` | low |
 | [Effect data model](effects/effect-data-model.md) | `NOT_RESEARCHED` | none |
-| [Effect duration](effects/effect-duration.md) | `NOT_RESEARCHED` | none |
-| [Effect expiration](effects/effect-expiration.md) | `NOT_RESEARCHED` | none |
-| [Effect immunities](effects/effect-immunities.md) | `NOT_RESEARCHED` | none |
-| [Effect lifecycle](effects/effect-lifecycle.md) | `NOT_RESEARCHED` | none |
-| [Effect removal](effects/effect-removal.md) | `NOT_RESEARCHED` | none |
+| [Effect duration](effects/effect-duration.md) | `DOCUMENTED` | low |
+| [Effect expiration](effects/effect-expiration.md) | `DOCUMENTED` | low |
+| [Effect immunities](effects/effect-immunities.md) | `DOCUMENTED` | low |
+| [Effect lifecycle](effects/effect-lifecycle.md) | `DOCUMENTED` | low |
+| [Effect removal](effects/effect-removal.md) | `DOCUMENTED` | low |
 | [Effect replacement](effects/effect-replacement.md) | `NOT_RESEARCHED` | none |
-| [Effect stacking](effects/effect-stacking.md) | `NOT_RESEARCHED` | none |
-| [Effect timing modes](effects/effect-timing-modes.md) | `NOT_RESEARCHED` | none |
+| [Effect stacking](effects/effect-stacking.md) | `DOCUMENTED` | low |
+| [Effect timing modes](effects/effect-timing-modes.md) | `DOCUMENTED` | low |
 | [Opcode dispatch](effects/opcode-dispatch.md) | `NOT_RESEARCHED` | none |
-| [Periodic effects](effects/periodic-effects.md) | `NOT_RESEARCHED` | none |
-| [Persistent effects](effects/persistent-effects.md) | `NOT_RESEARCHED` | none |
+| [Periodic effects](effects/periodic-effects.md) | `DOCUMENTED` | low |
+| [Persistent effects](effects/persistent-effects.md) | `DOCUMENTED` | low |
 
 ## gameplay
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Dice and probability](gameplay/dice-and-probability.md) | `NOT_RESEARCHED` | none |
-| [Difficulty settings](gameplay/difficulty-settings.md) | `NOT_RESEARCHED` | none |
+| [Dice and probability](gameplay/dice-and-probability.md) | `DOCUMENTED` | low |
+| [Difficulty settings](gameplay/difficulty-settings.md) | `DOCUMENTED` | low |
 | [Game state transitions](gameplay/game-state-transitions.md) | `NOT_RESEARCHED` | none |
-| [Game time](gameplay/game-time.md) | `NOT_RESEARCHED` | none |
+| [Game time](gameplay/game-time.md) | `DOCUMENTED` | low |
 | [Multiplayer behaviour](gameplay/multiplayer-behaviour.md) | `NOT_RESEARCHED` | none |
-| [Pause and resume](gameplay/pause-and-resume.md) | `NOT_RESEARCHED` | none |
-| [Random number behaviour](gameplay/random-number-behaviour.md) | `NOT_RESEARCHED` | none |
-| [Rounds and turns](gameplay/rounds-and-turns.md) | `NOT_RESEARCHED` | none |
+| [Pause and resume](gameplay/pause-and-resume.md) | `DOCUMENTED` | low |
+| [Random number behaviour](gameplay/random-number-behaviour.md) | `DOCUMENTED` | low |
+| [Rounds and turns](gameplay/rounds-and-turns.md) | `DOCUMENTED` | low |
 
 ## inventory
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Containers](inventory/containers.md) | `NOT_RESEARCHED` | none |
+| [Containers](inventory/containers.md) | `DOCUMENTED` | low |
 | [Drag and drop](inventory/drag-and-drop.md) | `NOT_RESEARCHED` | none |
-| [Equipment slots](inventory/equipment-slots.md) | `NOT_RESEARCHED` | none |
-| [Inventory state](inventory/inventory-state.md) | `NOT_RESEARCHED` | none |
+| [Equipment slots](inventory/equipment-slots.md) | `DOCUMENTED` | low |
+| [Inventory state](inventory/inventory-state.md) | `DOCUMENTED` | low |
 | [Item activation](inventory/item-activation.md) | `NOT_RESEARCHED` | none |
-| [Item charges](inventory/item-charges.md) | `NOT_RESEARCHED` | none |
-| [Item identification](inventory/item-identification.md) | `NOT_RESEARCHED` | none |
-| [Item restrictions](inventory/item-restrictions.md) | `NOT_RESEARCHED` | none |
+| [Item charges](inventory/item-charges.md) | `DOCUMENTED` | low |
+| [Item identification](inventory/item-identification.md) | `DOCUMENTED` | low |
+| [Item restrictions](inventory/item-restrictions.md) | `DOCUMENTED` | low |
 | [Item stacking](inventory/item-stacking.md) | `NOT_RESEARCHED` | none |
-| [Pricing](inventory/pricing.md) | `NOT_RESEARCHED` | none |
-| [Trading](inventory/trading.md) | `NOT_RESEARCHED` | none |
+| [Pricing](inventory/pricing.md) | `DOCUMENTED` | low |
+| [Trading](inventory/trading.md) | `DOCUMENTED` | low |
 
 ## magic
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
-| [Area of effect](magic/area-of-effect.md) | `NOT_RESEARCHED` | none |
-| [Caster level](magic/caster-level.md) | `NOT_RESEARCHED` | none |
-| [Casting interruption](magic/casting-interruption.md) | `NOT_RESEARCHED` | none |
-| [Casting time](magic/casting-time.md) | `NOT_RESEARCHED` | none |
-| [Contingencies](magic/contingencies.md) | `NOT_RESEARCHED` | none |
-| [Dispel magic](magic/dispel-magic.md) | `NOT_RESEARCHED` | none |
-| [Magic resistance](magic/magic-resistance.md) | `NOT_RESEARCHED` | none |
-| [Sequencers](magic/sequencers.md) | `NOT_RESEARCHED` | none |
-| [Spell deflection](magic/spell-deflection.md) | `NOT_RESEARCHED` | none |
-| [Spell immunity](magic/spell-immunity.md) | `NOT_RESEARCHED` | none |
-| [Spell memorization](magic/spell-memorization.md) | `NOT_RESEARCHED` | none |
-| [Spell projectiles](magic/spell-projectiles.md) | `NOT_RESEARCHED` | none |
-| [Spell protection order](magic/spell-protection-order.md) | `NOT_RESEARCHED` | none |
+| [Area of effect](magic/area-of-effect.md) | `DOCUMENTED` | low |
+| [Caster level](magic/caster-level.md) | `DOCUMENTED` | low |
+| [Casting interruption](magic/casting-interruption.md) | `DOCUMENTED` | low |
+| [Casting time](magic/casting-time.md) | `DOCUMENTED` | low |
+| [Contingencies](magic/contingencies.md) | `DOCUMENTED` | low |
+| [Dispel magic](magic/dispel-magic.md) | `DOCUMENTED` | low |
+| [Magic resistance](magic/magic-resistance.md) | `DOCUMENTED` | low |
+| [Sequencers](magic/sequencers.md) | `DOCUMENTED` | low |
+| [Spell deflection](magic/spell-deflection.md) | `DOCUMENTED` | low |
+| [Spell immunity](magic/spell-immunity.md) | `DOCUMENTED` | low |
+| [Spell memorization](magic/spell-memorization.md) | `DOCUMENTED` | low |
+| [Spell projectiles](magic/spell-projectiles.md) | `DOCUMENTED` | low |
+| [Spell protection order](magic/spell-protection-order.md) | `DOCUMENTED` | low |
 | [Spell range](magic/spell-range.md) | `NOT_RESEARCHED` | none |
-| [Spell selection](magic/spell-selection.md) | `NOT_RESEARCHED` | none |
-| [Spell targeting](magic/spell-targeting.md) | `NOT_RESEARCHED` | none |
-| [Spell trap](magic/spell-trap.md) | `NOT_RESEARCHED` | none |
-| [Spell turning](magic/spell-turning.md) | `NOT_RESEARCHED` | none |
-| [Spellcasting state machine](magic/spellcasting-state-machine.md) | `NOT_RESEARCHED` | none |
+| [Spell selection](magic/spell-selection.md) | `DOCUMENTED` | low |
+| [Spell targeting](magic/spell-targeting.md) | `DOCUMENTED` | low |
+| [Spell trap](magic/spell-trap.md) | `DOCUMENTED` | low |
+| [Spell turning](magic/spell-turning.md) | `DOCUMENTED` | low |
+| [Spellcasting state machine](magic/spellcasting-state-machine.md) | `DOCUMENTED` | low |
 | [Summoning](magic/summoning.md) | `NOT_RESEARCHED` | none |
-| [Time stop](magic/time-stop.md) | `NOT_RESEARCHED` | none |
-| [Wild magic](magic/wild-magic.md) | `NOT_RESEARCHED` | none |
+| [Time stop](magic/time-stop.md) | `DOCUMENTED` | low |
+| [Wild magic](magic/wild-magic.md) | `DOCUMENTED` | low |
 
 ## quirks
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
 | [AI quirks](quirks/ai-quirks.md) | `NOT_RESEARCHED` | none |
-| [Combat quirks](quirks/combat-quirks.md) | `NOT_RESEARCHED` | none |
+| [Combat quirks](quirks/combat-quirks.md) | `DOCUMENTED` | low |
 | [Effect stacking quirks](quirks/effect-stacking-quirks.md) | `NOT_RESEARCHED` | none |
 | [Inventory quirks](quirks/inventory-quirks.md) | `NOT_RESEARCHED` | none |
 | [Movement quirks](quirks/movement-quirks.md) | `NOT_RESEARCHED` | none |
@@ -179,16 +179,16 @@ are placeholders without findings.
 | Specification | Status | Confidence |
 | --- | --- | --- |
 | [Animation states](rendering/animation-states.md) | `NOT_RESEARCHED` | none |
-| [Animation timing](rendering/animation-timing.md) | `NOT_RESEARCHED` | none |
+| [Animation timing](rendering/animation-timing.md) | `DOCUMENTED` | low |
 | [Animation transitions](rendering/animation-transitions.md) | `NOT_RESEARCHED` | none |
 | [Camera](rendering/camera.md) | `NOT_RESEARCHED` | none |
-| [Coordinate systems](rendering/coordinate-systems.md) | `NOT_RESEARCHED` | none |
+| [Coordinate systems](rendering/coordinate-systems.md) | `DOCUMENTED` | low |
 | [Directional animation](rendering/directional-animation.md) | `NOT_RESEARCHED` | none |
-| [Fog of war rendering](rendering/fog-of-war-rendering.md) | `NOT_RESEARCHED` | none |
+| [Fog of war rendering](rendering/fog-of-war-rendering.md) | `DOCUMENTED` | low |
 | [Hit testing](rendering/hit-testing.md) | `NOT_RESEARCHED` | none |
 | [Lighting behaviour](rendering/lighting-behaviour.md) | `NOT_RESEARCHED` | none |
 | [Occlusion](rendering/occlusion.md) | `NOT_RESEARCHED` | none |
-| [Projectile rendering](rendering/projectile-rendering.md) | `NOT_RESEARCHED` | none |
+| [Projectile rendering](rendering/projectile-rendering.md) | `DOCUMENTED` | low |
 | [Selection indicators](rendering/selection-indicators.md) | `NOT_RESEARCHED` | none |
 | [Sprite depth order](rendering/sprite-depth-order.md) | `NOT_RESEARCHED` | none |
 | [Sprite positioning](rendering/sprite-positioning.md) | `NOT_RESEARCHED` | none |
@@ -203,32 +203,32 @@ are placeholders without findings.
 | --- | --- | --- |
 | [Action queues](simulation/action-queues.md) | `NOT_RESEARCHED` | none |
 | [Actor lifecycle](simulation/actor-lifecycle.md) | `NOT_RESEARCHED` | none |
-| [Actor update order](simulation/actor-update-order.md) | `NOT_RESEARCHED` | none |
-| [Collision](simulation/collision.md) | `NOT_RESEARCHED` | none |
-| [Event ordering](simulation/event-ordering.md) | `NOT_RESEARCHED` | none |
-| [Formations](simulation/formations.md) | `NOT_RESEARCHED` | none |
-| [Movement](simulation/movement.md) | `NOT_RESEARCHED` | none |
-| [Pathfinding](simulation/pathfinding.md) | `NOT_RESEARCHED` | none |
-| [Personal space](simulation/personal-space.md) | `NOT_RESEARCHED` | none |
-| [Projectile lifecycle](simulation/projectile-lifecycle.md) | `NOT_RESEARCHED` | none |
-| [Save load state](simulation/save-load-state.md) | `NOT_RESEARCHED` | none |
-| [Simulation clock](simulation/simulation-clock.md) | `NOT_RESEARCHED` | none |
+| [Actor update order](simulation/actor-update-order.md) | `HYPOTHESIS` | low |
+| [Collision](simulation/collision.md) | `DOCUMENTED` | low |
+| [Event ordering](simulation/event-ordering.md) | `HYPOTHESIS` | low |
+| [Formations](simulation/formations.md) | `DOCUMENTED` | low |
+| [Movement](simulation/movement.md) | `DOCUMENTED` | low |
+| [Pathfinding](simulation/pathfinding.md) | `DOCUMENTED` | low |
+| [Personal space](simulation/personal-space.md) | `DOCUMENTED` | low |
+| [Projectile lifecycle](simulation/projectile-lifecycle.md) | `DOCUMENTED` | low |
+| [Save and load state](simulation/save-load-state.md) | `DOCUMENTED` | low |
+| [Simulation clock](simulation/simulation-clock.md) | `DOCUMENTED` | low |
 
 ## ui
 
 | Specification | Status | Confidence |
 | --- | --- | --- |
 | [Accessibility](ui/accessibility.md) | `NOT_RESEARCHED` | none |
-| [Action bar](ui/action-bar.md) | `NOT_RESEARCHED` | none |
+| [Action bar](ui/action-bar.md) | `DOCUMENTED` | low |
 | [Application state](ui/application-state.md) | `NOT_RESEARCHED` | none |
-| [Area map](ui/area-map.md) | `NOT_RESEARCHED` | none |
+| [Area map](ui/area-map.md) | `DOCUMENTED` | low |
 | [Camera controls](ui/camera-controls.md) | `NOT_RESEARCHED` | none |
 | [Character creation](ui/character-creation.md) | `NOT_RESEARCHED` | none |
 | [Character record](ui/character-record.md) | `NOT_RESEARCHED` | none |
-| [Combat log](ui/combat-log.md) | `NOT_RESEARCHED` | none |
+| [Combat log](ui/combat-log.md) | `DOCUMENTED` | low |
 | [Command dispatch](ui/command-dispatch.md) | `NOT_RESEARCHED` | none |
 | [Container window](ui/container-window.md) | `NOT_RESEARCHED` | none |
-| [Contextual actions](ui/contextual-actions.md) | `NOT_RESEARCHED` | none |
+| [Contextual actions](ui/contextual-actions.md) | `DOCUMENTED` | low |
 | [Cursor state](ui/cursor-state.md) | `NOT_RESEARCHED` | none |
 | [Dialogue window](ui/dialogue-window.md) | `NOT_RESEARCHED` | none |
 | [Equipment screen](ui/equipment-screen.md) | `NOT_RESEARCHED` | none |
@@ -237,14 +237,14 @@ are placeholders without findings.
 | [Group selection](ui/group-selection.md) | `NOT_RESEARCHED` | none |
 | [Health indicators](ui/health-indicators.md) | `NOT_RESEARCHED` | none |
 | [Input routing](ui/input-routing.md) | `NOT_RESEARCHED` | none |
-| [Inventory screen](ui/inventory-screen.md) | `NOT_RESEARCHED` | none |
-| [Journal](ui/journal.md) | `NOT_RESEARCHED` | none |
+| [Inventory screen](ui/inventory-screen.md) | `DOCUMENTED` | low |
+| [Journal](ui/journal.md) | `DOCUMENTED` | low |
 | [Keyboard shortcuts](ui/keyboard-shortcuts.md) | `NOT_RESEARCHED` | none |
 | [Level up screen](ui/level-up-screen.md) | `NOT_RESEARCHED` | none |
 | [Message filtering](ui/message-filtering.md) | `NOT_RESEARCHED` | none |
 | [Minimap](ui/minimap.md) | `NOT_RESEARCHED` | none |
 | [Modal behaviour](ui/modal-behaviour.md) | `NOT_RESEARCHED` | none |
-| [Mouse interactions](ui/mouse-interactions.md) | `NOT_RESEARCHED` | none |
+| [Mouse interactions](ui/mouse-interactions.md) | `DOCUMENTED` | low |
 | [Panel lifecycle](ui/panel-lifecycle.md) | `NOT_RESEARCHED` | none |
 | [Party selection](ui/party-selection.md) | `NOT_RESEARCHED` | none |
 | [Pause indicators](ui/pause-indicators.md) | `NOT_RESEARCHED` | none |
@@ -269,16 +269,16 @@ are placeholders without findings.
 | Specification | Status | Confidence |
 | --- | --- | --- |
 | [Area lifecycle](world/area-lifecycle.md) | `NOT_RESEARCHED` | none |
-| [Area transitions](world/area-transitions.md) | `NOT_RESEARCHED` | none |
-| [Containers](world/containers.md) | `NOT_RESEARCHED` | none |
-| [Day night cycle](world/day-night-cycle.md) | `NOT_RESEARCHED` | none |
-| [Doors](world/doors.md) | `NOT_RESEARCHED` | none |
-| [Encounters](world/encounters.md) | `NOT_RESEARCHED` | none |
-| [Exploration](world/exploration.md) | `NOT_RESEARCHED` | none |
-| [Fog of war](world/fog-of-war.md) | `NOT_RESEARCHED` | none |
-| [Line of sight](world/line-of-sight.md) | `NOT_RESEARCHED` | none |
-| [Resting](world/resting.md) | `NOT_RESEARCHED` | none |
-| [Traps](world/traps.md) | `NOT_RESEARCHED` | none |
-| [Travel](world/travel.md) | `NOT_RESEARCHED` | none |
-| [Visibility](world/visibility.md) | `NOT_RESEARCHED` | none |
-| [Weather](world/weather.md) | `NOT_RESEARCHED` | none |
+| [Area transitions](world/area-transitions.md) | `DOCUMENTED` | low |
+| [Containers](world/containers.md) | `DOCUMENTED` | low |
+| [Day and night cycle](world/day-night-cycle.md) | `DOCUMENTED` | low |
+| [Doors](world/doors.md) | `DOCUMENTED` | low |
+| [Encounters](world/encounters.md) | `DOCUMENTED` | low |
+| [Exploration](world/exploration.md) | `DOCUMENTED` | low |
+| [Fog of war](world/fog-of-war.md) | `DOCUMENTED` | low |
+| [Line of sight](world/line-of-sight.md) | `DOCUMENTED` | low |
+| [Resting](world/resting.md) | `DOCUMENTED` | low |
+| [Traps](world/traps.md) | `DOCUMENTED` | low |
+| [Travel](world/travel.md) | `DOCUMENTED` | low |
+| [Visibility](world/visibility.md) | `DOCUMENTED` | low |
+| [Weather](world/weather.md) | `DOCUMENTED` | low |

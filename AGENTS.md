@@ -14,8 +14,10 @@ Read this file and [RESEARCH_POLICY.md](RESEARCH_POLICY.md) before starting work
    reads like a line-by-line account of a function, rewrite it as inputs and outputs.
 6. **Do not open tainted sources** (listed in [SOURCES.md](SOURCES.md)).
 7. **No game files in the repository.** Private material belongs in `.private/`.
-8. **Restricted methods are off** until a human approves the specific request.
-9. Run `npm run check` before calling work finished.
+8. **Readers do not write specs.** If you have opened GemRB or the GemRB.js documentation,
+   record evidence only. Follow [CLEAN_ROOM.md](CLEAN_ROOM.md).
+9. **Restricted methods are off** until a human approves the specific request.
+10. Run `npm run check` before calling work finished.
 
 ## Status changes
 
@@ -39,7 +41,7 @@ One agent may hold several roles, but should not review its own claims.
 | Researcher | Public sources | `research/evidence/`, `research/hypotheses/`, `research/contradictions/` |
 | Experiment designer | Specs, contradictions | `scenarios/` |
 | Experiment operator | `scenarios/` | `research/observations/` |
-| Specification author | Evidence, observations | `specs/` |
+| Specification author | A writing packet only | `specs/` |
 | Verification reviewer | Everything public | `research/contradictions/`, `research/unresolved/` |
 | Legal boundary reviewer | Methods, publications | Escalates to a human; never grants authorization |
 | Compatibility reviewer | `specs/` only | `research/unresolved/` |
@@ -51,5 +53,5 @@ Agents hand work over through Markdown and JSON files here, not through chat his
 1. Read the spec, its evidence and any linked contradiction.
 2. Add evidence records before editing the spec.
 3. Write down competing explanations, then the smallest experiment that separates them.
-4. Update the spec. Keep disagreements visible.
+4. Hand a writing packet to a clean writer, who updates the spec. Keep disagreements visible.
 5. Run `npm run check`.

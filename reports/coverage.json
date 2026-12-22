@@ -1,14 +1,14 @@
 {
   "specifications": {
     "total": 215,
-    "researched": 0,
+    "researched": 130,
     "observed": 0,
     "verified": 0
   },
   "byStatus": {
-    "NOT_RESEARCHED": 215,
-    "HYPOTHESIS": 0,
-    "DOCUMENTED": 0,
+    "NOT_RESEARCHED": 85,
+    "HYPOTHESIS": 2,
+    "DOCUMENTED": 128,
     "OBSERVED": 0,
     "EXPERIMENTALLY_VERIFIED": 0,
     "CONTRADICTED": 0,
@@ -17,79 +17,79 @@
   "bySubsystem": {
     "ai": {
       "total": 11,
-      "researched": 0,
+      "researched": 6,
       "observed": 0,
       "verified": 0
     },
     "characters": {
       "total": 18,
-      "researched": 0,
+      "researched": 14,
       "observed": 0,
       "verified": 0
     },
     "combat": {
       "total": 26,
-      "researched": 0,
+      "researched": 25,
       "observed": 0,
       "verified": 0
     },
     "dialogue": {
       "total": 6,
-      "researched": 0,
+      "researched": 5,
       "observed": 0,
       "verified": 0
     },
     "effects": {
       "total": 14,
-      "researched": 0,
+      "researched": 11,
       "observed": 0,
       "verified": 0
     },
     "gameplay": {
       "total": 8,
-      "researched": 0,
+      "researched": 6,
       "observed": 0,
       "verified": 0
     },
     "inventory": {
       "total": 11,
-      "researched": 0,
+      "researched": 8,
       "observed": 0,
       "verified": 0
     },
     "magic": {
       "total": 22,
-      "researched": 0,
+      "researched": 20,
       "observed": 0,
       "verified": 0
     },
     "quirks": {
       "total": 10,
-      "researched": 0,
+      "researched": 1,
       "observed": 0,
       "verified": 0
     },
     "rendering": {
       "total": 18,
-      "researched": 0,
+      "researched": 4,
       "observed": 0,
       "verified": 0
     },
     "simulation": {
       "total": 12,
-      "researched": 0,
+      "researched": 10,
       "observed": 0,
       "verified": 0
     },
     "ui": {
       "total": 45,
-      "researched": 0,
+      "researched": 7,
       "observed": 0,
       "verified": 0
     },
     "world": {
       "total": 14,
-      "researched": 0,
+      "researched": 13,
       "observed": 0,
       "verified": 0
     }
@@ -158,6 +158,26 @@
       "file": "research/contradictions/CON-012.md",
       "title": "CON-012: Is there a minimum chance to dispel?",
       "open": true
+    },
+    {
+      "file": "research/contradictions/CON-013.md",
+      "title": "CON-013: How much does slow lengthen casting time?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-014.md",
+      "title": "CON-014: Can an attack on a helpless target miss?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-015.md",
+      "title": "CON-015: How often is rest tested for interruption?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-016.md",
+      "title": "CON-016: Does luck affect saving throws?",
+      "open": true
     }
   ],
   "unresolvedFiles": [
@@ -186,29 +206,24 @@
     }
   ],
   "nextSpecs": [
-    "specs/combat/combat-state-machine.md",
-    "specs/effects/effect-stacking.md",
-    "specs/magic/spell-protection-order.md",
     "specs/ui/selection-model.md",
     "specs/ui/command-dispatch.md",
-    "specs/ui/targeting-mode.md",
-    "specs/ui/action-bar.md",
-    "specs/inventory/inventory-state.md"
+    "specs/ui/targeting-mode.md"
   ],
   "specs": [
     {
       "file": "specs/ai/action-execution.md",
       "title": "Action execution",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ai/action-interruption.md",
       "title": "Action interruption",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ai/enemy-ai.md",
@@ -221,15 +236,15 @@
       "file": "specs/ai/global-and-local-variables.md",
       "title": "Global and local variables",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ai/hostility.md",
       "title": "Hostility",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ai/party-ai.md",
@@ -249,8 +264,8 @@
       "file": "specs/ai/script-execution.md",
       "title": "Script execution",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ai/script-priority.md",
@@ -270,15 +285,15 @@
       "file": "specs/ai/trigger-evaluation.md",
       "title": "Trigger evaluation",
       "subsystem": "ai",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/ability-scores.md",
       "title": "Ability scores",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/alignment.md",
@@ -291,71 +306,71 @@
       "file": "specs/characters/classes.md",
       "title": "Classes",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/death-and-resurrection.md",
       "title": "Death and resurrection",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/derived-stats.md",
-      "title": "Derived stats",
+      "title": "Derived statistics",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/dual-classing.md",
-      "title": "Dual classing",
+      "title": "Dual-classing",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/encumbrance.md",
       "title": "Encumbrance",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/experience-and-leveling.md",
-      "title": "Experience and leveling",
+      "title": "Experience and levelling",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/fatigue.md",
       "title": "Fatigue",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/kits.md",
       "title": "Kits",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/morale.md",
       "title": "Morale",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/multiclassing.md",
       "title": "Multiclassing",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/polymorph.md",
@@ -368,8 +383,8 @@
       "file": "specs/characters/proficiencies.md",
       "title": "Proficiencies",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/races.md",
@@ -389,176 +404,176 @@
       "file": "specs/characters/reputation.md",
       "title": "Reputation",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/characters/thief-skills.md",
       "title": "Thief skills",
       "subsystem": "characters",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/ammunition.md",
       "title": "Ammunition",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/armor-class.md",
-      "title": "Armor class",
+      "title": "Armour class",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/attack-resolution.md",
       "title": "Attack resolution",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/attack-scheduling.md",
       "title": "Attack scheduling",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/attacks-per-round.md",
       "title": "Attacks per round",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/backstab.md",
       "title": "Backstab",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/combat-feedback.md",
       "title": "Combat feedback",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/combat-interruptions.md",
       "title": "Combat interruptions",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/combat-state-machine.md",
-      "title": "Combat state machine",
+      "title": "Combat states",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/critical-hits.md",
       "title": "Critical hits",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/critical-misses.md",
       "title": "Critical misses",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/damage-calculation.md",
       "title": "Damage calculation",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/damage-rounding.md",
       "title": "Damage rounding",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/damage-types.md",
       "title": "Damage types",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/dual-wielding.md",
       "title": "Dual wielding",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/haste-and-slow.md",
       "title": "Haste and slow",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/immunities.md",
-      "title": "Immunities",
+      "title": "Weapon immunity",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/initiative.md",
       "title": "Initiative",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/luck.md",
       "title": "Luck",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "medium"
     },
     {
       "file": "specs/combat/ranged-combat.md",
       "title": "Ranged combat",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/resistances.md",
-      "title": "Resistances",
+      "title": "Damage resistance",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/saving-throws.md",
       "title": "Saving throws",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/sneak-attack.md",
       "title": "Sneak attack",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/target-selection.md",
@@ -569,17 +584,17 @@
     },
     {
       "file": "specs/combat/thac0.md",
-      "title": "THAC0",
+      "title": "THAC0 and the to-hit test",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/combat/weapon-speed.md",
       "title": "Weapon speed",
       "subsystem": "combat",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/dialogue/cutscene-transitions.md",
@@ -592,50 +607,50 @@
       "file": "specs/dialogue/dialogue-actions.md",
       "title": "Dialogue actions",
       "subsystem": "dialogue",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/dialogue/dialogue-state-machine.md",
       "title": "Dialogue state machine",
       "subsystem": "dialogue",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/dialogue/dialogue-triggers.md",
       "title": "Dialogue triggers",
       "subsystem": "dialogue",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/dialogue/journal-updates.md",
       "title": "Journal updates",
       "subsystem": "dialogue",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/dialogue/response-selection.md",
       "title": "Response selection",
       "subsystem": "dialogue",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/conditional-effects.md",
       "title": "Conditional effects",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-application-order.md",
       "title": "Effect application order",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-data-model.md",
@@ -648,36 +663,36 @@
       "file": "specs/effects/effect-duration.md",
       "title": "Effect duration",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-expiration.md",
       "title": "Effect expiration",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-immunities.md",
       "title": "Effect immunities",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-lifecycle.md",
       "title": "Effect lifecycle",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-removal.md",
       "title": "Effect removal",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-replacement.md",
@@ -690,15 +705,15 @@
       "file": "specs/effects/effect-stacking.md",
       "title": "Effect stacking",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/effect-timing-modes.md",
       "title": "Effect timing modes",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/opcode-dispatch.md",
@@ -711,29 +726,29 @@
       "file": "specs/effects/periodic-effects.md",
       "title": "Periodic effects",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/effects/persistent-effects.md",
       "title": "Persistent effects",
       "subsystem": "effects",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/dice-and-probability.md",
       "title": "Dice and probability",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/difficulty-settings.md",
       "title": "Difficulty settings",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/game-state-transitions.md",
@@ -746,8 +761,8 @@
       "file": "specs/gameplay/game-time.md",
       "title": "Game time",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/multiplayer-behaviour.md",
@@ -760,29 +775,29 @@
       "file": "specs/gameplay/pause-and-resume.md",
       "title": "Pause and resume",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/random-number-behaviour.md",
       "title": "Random number behaviour",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/gameplay/rounds-and-turns.md",
       "title": "Rounds and turns",
       "subsystem": "gameplay",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/containers.md",
       "title": "Containers",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/drag-and-drop.md",
@@ -795,15 +810,15 @@
       "file": "specs/inventory/equipment-slots.md",
       "title": "Equipment slots",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/inventory-state.md",
       "title": "Inventory state",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/item-activation.md",
@@ -816,22 +831,22 @@
       "file": "specs/inventory/item-charges.md",
       "title": "Item charges",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/item-identification.md",
       "title": "Item identification",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/item-restrictions.md",
       "title": "Item restrictions",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/item-stacking.md",
@@ -844,106 +859,106 @@
       "file": "specs/inventory/pricing.md",
       "title": "Pricing",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/inventory/trading.md",
       "title": "Trading",
       "subsystem": "inventory",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/area-of-effect.md",
       "title": "Area of effect",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/caster-level.md",
       "title": "Caster level",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/casting-interruption.md",
       "title": "Casting interruption",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/casting-time.md",
       "title": "Casting time",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/contingencies.md",
       "title": "Contingencies",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/dispel-magic.md",
       "title": "Dispel magic",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/magic-resistance.md",
       "title": "Magic resistance",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/sequencers.md",
       "title": "Sequencers",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-deflection.md",
       "title": "Spell deflection",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-immunity.md",
       "title": "Spell immunity",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-memorization.md",
       "title": "Spell memorization",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-projectiles.md",
       "title": "Spell projectiles",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-protection-order.md",
       "title": "Spell protection order",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-range.md",
@@ -956,36 +971,36 @@
       "file": "specs/magic/spell-selection.md",
       "title": "Spell selection",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-targeting.md",
       "title": "Spell targeting",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-trap.md",
       "title": "Spell trap",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spell-turning.md",
       "title": "Spell turning",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/spellcasting-state-machine.md",
       "title": "Spellcasting state machine",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/summoning.md",
@@ -998,15 +1013,15 @@
       "file": "specs/magic/time-stop.md",
       "title": "Time stop",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/magic/wild-magic.md",
       "title": "Wild magic",
       "subsystem": "magic",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/quirks/ai-quirks.md",
@@ -1019,8 +1034,8 @@
       "file": "specs/quirks/combat-quirks.md",
       "title": "Combat quirks",
       "subsystem": "quirks",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/quirks/effect-stacking-quirks.md",
@@ -1089,8 +1104,8 @@
       "file": "specs/rendering/animation-timing.md",
       "title": "Animation timing",
       "subsystem": "rendering",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/rendering/animation-transitions.md",
@@ -1110,8 +1125,8 @@
       "file": "specs/rendering/coordinate-systems.md",
       "title": "Coordinate systems",
       "subsystem": "rendering",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/rendering/directional-animation.md",
@@ -1124,8 +1139,8 @@
       "file": "specs/rendering/fog-of-war-rendering.md",
       "title": "Fog of war rendering",
       "subsystem": "rendering",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/rendering/hit-testing.md",
@@ -1152,8 +1167,8 @@
       "file": "specs/rendering/projectile-rendering.md",
       "title": "Projectile rendering",
       "subsystem": "rendering",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/rendering/selection-indicators.md",
@@ -1222,71 +1237,71 @@
       "file": "specs/simulation/actor-update-order.md",
       "title": "Actor update order",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "HYPOTHESIS",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/collision.md",
       "title": "Collision",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/event-ordering.md",
       "title": "Event ordering",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "HYPOTHESIS",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/formations.md",
       "title": "Formations",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/movement.md",
       "title": "Movement",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/pathfinding.md",
       "title": "Pathfinding",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/personal-space.md",
       "title": "Personal space",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/projectile-lifecycle.md",
       "title": "Projectile lifecycle",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/save-load-state.md",
-      "title": "Save load state",
+      "title": "Save and load state",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/simulation/simulation-clock.md",
       "title": "Simulation clock",
       "subsystem": "simulation",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/accessibility.md",
@@ -1299,8 +1314,8 @@
       "file": "specs/ui/action-bar.md",
       "title": "Action bar",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/application-state.md",
@@ -1313,8 +1328,8 @@
       "file": "specs/ui/area-map.md",
       "title": "Area map",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/camera-controls.md",
@@ -1341,8 +1356,8 @@
       "file": "specs/ui/combat-log.md",
       "title": "Combat log",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/command-dispatch.md",
@@ -1362,8 +1377,8 @@
       "file": "specs/ui/contextual-actions.md",
       "title": "Contextual actions",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/cursor-state.md",
@@ -1425,15 +1440,15 @@
       "file": "specs/ui/inventory-screen.md",
       "title": "Inventory screen",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/journal.md",
       "title": "Journal",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/keyboard-shortcuts.md",
@@ -1474,8 +1489,8 @@
       "file": "specs/ui/mouse-interactions.md",
       "title": "Mouse interactions",
       "subsystem": "ui",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/ui/panel-lifecycle.md",
@@ -1614,92 +1629,92 @@
       "file": "specs/world/area-transitions.md",
       "title": "Area transitions",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/containers.md",
       "title": "Containers",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/day-night-cycle.md",
-      "title": "Day night cycle",
+      "title": "Day and night cycle",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/doors.md",
       "title": "Doors",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/encounters.md",
       "title": "Encounters",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/exploration.md",
       "title": "Exploration",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/fog-of-war.md",
       "title": "Fog of war",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/line-of-sight.md",
       "title": "Line of sight",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/resting.md",
       "title": "Resting",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/traps.md",
       "title": "Traps",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/travel.md",
       "title": "Travel",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/visibility.md",
       "title": "Visibility",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     },
     {
       "file": "specs/world/weather.md",
       "title": "Weather",
       "subsystem": "world",
-      "status": "NOT_RESEARCHED",
-      "confidence": "none"
+      "status": "DOCUMENTED",
+      "confidence": "low"
     }
   ]
 }

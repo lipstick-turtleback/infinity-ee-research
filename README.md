@@ -12,6 +12,7 @@ It is not an engine, a port, or a decompilation project, and contains no game fi
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Working rules for every human or AI contributor |
 | [RESEARCH_POLICY.md](RESEARCH_POLICY.md) | What methods and sources are allowed |
+| [CLEAN_ROOM.md](CLEAN_ROOM.md) | How specifications stay separate from GemRB's GPL code |
 | [LEGAL.md](LEGAL.md) | Legal orientation (not legal advice) |
 | [METHODOLOGY.md](METHODOLOGY.md) | How a claim becomes a specification |
 | [PROGRESS.md](PROGRESS.md) | Generated dashboard of real coverage |
@@ -39,6 +40,7 @@ npm run check
 | `npm run validate` | Check specs, evidence, experiments, links and forbidden files |
 | `npm run coverage` | Regenerate `PROGRESS.md`, `specs/INDEX.md` and `reports/coverage.json` |
 | `npm run scaffold` | Create placeholders for inventory entries that have no file |
+| `npm run packet -- <folder>` | Export the facts a clean specification writer may read |
 | `npm run experiment -- list` | List experiments; `plan <ID>` prints an operator checklist |
 | `npm run scenarios -- <ID>` | Expand an experiment's parameters into scenarios |
 | `npm run observe -- --help` | Record what you saw in the game |
@@ -52,5 +54,5 @@ Copy `config/game.example.json` to `config/game.local.json`, or set
 
 ## Licence
 
-No licence has been chosen, so no reuse rights are granted yet. See the open decisions
-in [ROADMAP.md](ROADMAP.md).
+[MIT](LICENSE), for this project's own specifications, data and tools. It grants no rights
+to the game, GemRB, IESDP or any other cited work. See [LEGAL.md](LEGAL.md).

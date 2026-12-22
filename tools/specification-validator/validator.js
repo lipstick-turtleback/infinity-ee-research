@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { listFiles, loadEvidence, loadExperiments, parseJsonl, readJson } from '../lib/project.js';
+import { findCodeNames } from '../lib/leaks.js';
 import { validate } from '../lib/schema.js';
 import { CONFIDENCES, SECTIONS, STATUSES, isSpec, parseSpec, specIdFor } from '../lib/spec.js';
 
@@ -16,6 +17,7 @@ function checkSpec(file, text, evidence, experiments) {
   const { title, meta, sections, omitted } = parseSpec(text);
   const errors = [];
   if (!title) errors.push('missing title');
+  for (const name of findCodeNames(text)) errors.push(`code name "${name}" does not belong in a specification`);
   if (meta.id !== specIdFor(file)) errors.push(`Specification ID must be ${specIdFor(file)}`);
   if (!STATUSES.includes(meta.status)) errors.push(`invalid Status "${meta.status}"`);
   if (!CONFIDENCES.includes(meta.confidence)) errors.push(`invalid Confidence "${meta.confidence}"`);
@@ -66,6 +68,8 @@ export async function validateProject(root) {
     add(file, validate(evidenceSchema, data).map((m) => `${data.id}: ${m}`));
     if (evidence.has(data.id)) add(file, [`duplicate evidence ${data.id}`]);
     if (!sourceIds.has(data.sourceId)) add(file, [`${data.id}: unknown source ${data.sourceId}`]);
+    for (const name of findCodeNames(`${data.claim} ${data.caveats ?? ''}`)) add(file, [`${data.id}: code name "${name}" in the claim`]);
+    for (const topic of data.topics ?? []) if (!known.has(`specs/${topic}.md`)) add(file, [`${data.id}: unknown topic ${topic}`]);
     if (['E3', 'E4', 'E5'].includes(data.level)) {
       const ids = data.experimentIds ?? [];
       if (!ids.length || ids.some((id) => experimentIds.get(id)?.status !== 'executed')) {
