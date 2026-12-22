@@ -13,8 +13,8 @@
     "The roll must exceed the save value."
   ],
   "environment": {
-    "gameVersion": null,
-    "platform": null,
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
     "difficulty": "core-rules",
     "mods": []
   },
@@ -60,7 +60,9 @@
       "interpretation": "Strictly greater is required"
     }
   ],
-  "contradictions": [],
+  "contradictions": [
+    "CON-016"
+  ],
   "observations": [],
   "evidence": []
 }

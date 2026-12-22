@@ -43,7 +43,8 @@ npm run check
 | `npm run packet -- <folder>` | Export the facts a clean specification writer may read |
 | `npm run experiment -- list` | List experiments; `plan <ID>` prints an operator checklist |
 | `npm run scenarios -- <ID>` | Expand an experiment's parameters into scenarios |
-| `npm run observe -- --help` | Record what you saw in the game |
+| `npm run observe -- --help` | Record what you saw in the game ([guide](scenarios/OPERATOR_GUIDE.md)) |
+| `npm run test-mod` | Build the original test items and creatures into `.private/test-mod` |
 | `npm run compare -- a.jsonl b.jsonl` | Report the first divergence between two traces |
 | `npm run inspect -- <file>` | Show a resource's header metadata, never its content |
 

@@ -69,11 +69,15 @@ A base of 2 cannot tell the two rules apart. A base of 5 can.
 
 ## Synthetic examples
 
-All use the GemRB rules.
+The spells and values are made up. All use the GemRB rules.
 
 - Base 4 with a bonus of 1 gives 3 units: 27 ticks, or 1.8 seconds. [EV-GJS-CASTMOD, EV-GJS-CASTTIME]
 - Base 2 with a bonus of 5 would give -3, so it becomes 0. [EV-GJS-CASTMOD, EV-GJS-CASTTIME]
 - A spell starts at tick 0. An order for another arrives at tick 40. It waits a further 60 ticks and can start at tick 100. [EV-GJS-AURA]
+
+## Experiment scenarios
+
+- [MAGIC-CASTTIME-001](../../scenarios/magic/MAGIC-CASTTIME-001.json) asks whether slow doubles casting time or adds 2 units. It has not been executed. Its third possible answer, that slow changes nothing, has no support in the cited facts. For a made-up spell of base 5 the three answers give 10, 7 and 5 units. [EV-IESDP-OP40, EV-GJS-CASTMOD]
 
 ## Evidence
 
@@ -88,7 +92,7 @@ All use the GemRB rules.
 
 ## Unresolved questions
 
-- Does slow double casting time or add 2 units in BG2:EE?
+- Does slow double casting time, add 2 units, or change nothing in BG2:EE?
 - If slow doubles the time, is that done before or after bonuses, and does the limit of 10 still apply?
 - Does haste on its own change casting time?
 - With an upper-limit effect active, do penalties and slow still count?
@@ -106,7 +110,6 @@ All use the GemRB rules.
 - **Timing behaviour**: the facts collected so far do not cover it.
 - **Special cases**: the facts collected so far do not cover it.
 - **Known quirks**: the facts collected so far do not cover it.
-- **Experiment scenarios**: the facts collected so far do not cover it.
 - **Acceptance criteria**: the facts collected so far do not cover it.
 - **Comparison with GemRB**: the facts collected so far do not cover it.
 - **Version differences**: the facts collected so far do not cover it.

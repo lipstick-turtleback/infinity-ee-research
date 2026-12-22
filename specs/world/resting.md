@@ -74,7 +74,7 @@ How a fraction is rounded is not known.
 
 ## Synthetic examples
 
-Healing. [EV-GJS-RESTHEALFIELD, EV-GJS-RESTPARTIAL]
+Healing, with made-up numbers of hours slept. [EV-GJS-RESTHEALFIELD, EV-GJS-RESTPARTIAL]
 
 | Place | Base healing | Hours slept | Healing | Spells restored |
 | --- | --- | --- | --- | --- |
@@ -90,6 +90,10 @@ Interruption at a 30% chance over 8 hours, under the two readings in [CON-015](.
 
 - One test for the rest: 30%. [EV-GJS-RESTINTONCE]
 - A separate test each hour: 1 - 0.7^8, about 94%. [EV-GJS-RESTINTHOUR]
+
+## Experiment scenarios
+
+- [WORLD-REST-001](../../scenarios/world/WORLD-REST-001.json) asks whether one test decides if a rest is interrupted, or each hour is tested separately. It has not been executed. [EV-GJS-RESTINTONCE, EV-GJS-RESTINTHOUR]
 
 ## Evidence
 
@@ -131,7 +135,6 @@ Interruption at a 30% chance over 8 hours, under the two readings in [CON-015](.
 - **Special cases**: the facts collected so far do not cover it.
 - **Known quirks**: the facts collected so far do not cover it.
 - **Decision tables**: the facts collected so far do not cover it.
-- **Experiment scenarios**: the facts collected so far do not cover it.
 - **Acceptance criteria**: the facts collected so far do not cover it.
 - **Comparison with GemRB**: the facts collected so far do not cover it.
 - **Version differences**: the facts collected so far do not cover it.

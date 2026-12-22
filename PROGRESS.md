@@ -10,39 +10,39 @@ the same as verification in BG2:EE. They are counted separately.
 | Measure | Count |
 | --- | --- |
 | Specification files | 215 |
-| Researched from public sources | 130 |
+| Researched from public sources | 205 |
 | Observed in BG2:EE | 0 |
 | **Experimentally verified** | **0** |
-| Experiments designed | 20 |
+| Experiments designed | 26 |
 | **Experiments executed** | **0** |
-| Open contradictions | 16 |
+| Open contradictions | 19 |
 | Unresolved-question files | 1 |
 
 ## Coverage by subsystem
 
 | Subsystem | Files | Researched | Observed | Verified |
 | --- | --- | --- | --- | --- |
-| ai | 11 | 6 | 0 | 0 |
-| characters | 18 | 14 | 0 | 0 |
-| combat | 26 | 25 | 0 | 0 |
-| dialogue | 6 | 5 | 0 | 0 |
-| effects | 14 | 11 | 0 | 0 |
-| gameplay | 8 | 6 | 0 | 0 |
-| inventory | 11 | 8 | 0 | 0 |
-| magic | 22 | 20 | 0 | 0 |
-| quirks | 10 | 1 | 0 | 0 |
-| rendering | 18 | 4 | 0 | 0 |
-| simulation | 12 | 10 | 0 | 0 |
-| ui | 45 | 7 | 0 | 0 |
-| world | 14 | 13 | 0 | 0 |
+| ai | 11 | 11 | 0 | 0 |
+| characters | 18 | 18 | 0 | 0 |
+| combat | 26 | 26 | 0 | 0 |
+| dialogue | 6 | 6 | 0 | 0 |
+| effects | 14 | 13 | 0 | 0 |
+| gameplay | 8 | 7 | 0 | 0 |
+| inventory | 11 | 11 | 0 | 0 |
+| magic | 22 | 22 | 0 | 0 |
+| quirks | 10 | 10 | 0 | 0 |
+| rendering | 18 | 18 | 0 | 0 |
+| simulation | 12 | 12 | 0 | 0 |
+| ui | 45 | 37 | 0 | 0 |
+| world | 14 | 14 | 0 | 0 |
 
 ## Specifications by status
 
 | Status | Count |
 | --- | --- |
-| `NOT_RESEARCHED` | 85 |
+| `NOT_RESEARCHED` | 10 |
 | `HYPOTHESIS` | 2 |
-| `DOCUMENTED` | 128 |
+| `DOCUMENTED` | 203 |
 | `OBSERVED` | 0 |
 | `EXPERIMENTALLY_VERIFIED` | 0 |
 | `CONTRADICTED` | 0 |
@@ -66,6 +66,9 @@ the same as verification in BG2:EE. They are counted separately.
 - [CON-014: Can an attack on a helpless target miss?](research/contradictions/CON-014.md)
 - [CON-015: How often is rest tested for interruption?](research/contradictions/CON-015.md)
 - [CON-016: Does luck affect saving throws?](research/contradictions/CON-016.md)
+- [CON-017: Do neutral creatures run scripts off screen?](research/contradictions/CON-017.md)
+- [CON-018: Who must be selected for infravision to show?](research/contradictions/CON-018.md)
+- [CON-019: How does haste make attacks come sooner?](research/contradictions/CON-019.md)
 
 ## Highest-priority work
 
@@ -79,6 +82,4 @@ Experiments to run first:
 
 Specifications to research next:
 
-- [specs/ui/selection-model.md](specs/ui/selection-model.md)
-- [specs/ui/command-dispatch.md](specs/ui/command-dispatch.md)
-- [specs/ui/targeting-mode.md](specs/ui/targeting-mode.md)
+None.

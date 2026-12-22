@@ -12,8 +12,8 @@
     "The number of dice increases at levels 5, 9 and 13."
   ],
   "environment": {
-    "gameVersion": null,
-    "platform": null,
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
     "difficulty": "core-rules",
     "mods": []
   },

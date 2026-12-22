@@ -1,0 +1,59 @@
+{
+  "id": "WORLD-REST-001",
+  "title": "Is rest tested for interruption once or every hour?",
+  "mechanic": "resting",
+  "spec": "specs/world/resting.md",
+  "status": "not-executed",
+  "priority": 23,
+  "method": "statistical",
+  "trials": 40,
+  "hypothesis": "One test decides whether a rest is interrupted.",
+  "competingHypotheses": [
+    "Each hour of rest is tested separately."
+  ],
+  "environment": {
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "area": {
+      "description": "original test area with a weak creature as its rest encounter",
+      "interruptionChance": "30%"
+    },
+    "party": {
+      "restLengthHours": 8
+    }
+  },
+  "parameters": {},
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Save before resting, then rest and record whether the rest was interrupted and the game time when it stopped."
+    },
+    {
+      "type": "operator-step",
+      "description": "Return to the save and repeat. If the results never vary, wait a different time before each rest."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "interrupted": "about 12 of 40",
+      "interpretation": "One test for each rest"
+    },
+    {
+      "interrupted": "about 38 of 40",
+      "interpretation": "One test for each hour (1 - 0.7^8 is about 94%)"
+    },
+    {
+      "stopTimes": "spread over the 8 hours, with early hours most common",
+      "interpretation": "Supports hourly tests"
+    }
+  ],
+  "contradictions": [
+    "CON-015"
+  ],
+  "observations": [],
+  "evidence": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "RENDERING-INFRA-001",
+  "title": "Who must be selected for infravision to show?",
+  "mechanic": "lighting-behaviour",
+  "spec": "specs/rendering/lighting-behaviour.md",
+  "status": "not-executed",
+  "priority": 25,
+  "method": "deterministic",
+  "trials": 3,
+  "hypothesis": "One selected character with infravision is enough.",
+  "competingHypotheses": [
+    "Every selected character must have infravision.",
+    "One party member with infravision is enough, selected or not."
+  ],
+  "environment": {
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "party": [
+      "one character with infravision",
+      "one character without it"
+    ],
+    "scene": "a warm-blooded creature standing in a dark part of an area"
+  },
+  "parameters": {
+    "selected": [
+      "with only",
+      "without only",
+      "both",
+      "none"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Select the listed characters and record whether the creature has a red tint."
+    },
+    {
+      "type": "operator-step",
+      "description": "Repeat with any infravision option in the settings on and off."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "both": "tinted",
+      "withoutOnly": "not tinted",
+      "interpretation": "One selected character is enough"
+    },
+    {
+      "both": "not tinted",
+      "withOnly": "tinted",
+      "interpretation": "All selected characters must have it"
+    },
+    {
+      "withoutOnly": "tinted",
+      "interpretation": "Selection does not matter"
+    }
+  ],
+  "contradictions": [
+    "CON-018"
+  ],
+  "observations": [],
+  "evidence": []
+}
