@@ -10,39 +10,39 @@ the same as verification in BG2:EE. They are counted separately.
 | Measure | Count |
 | --- | --- |
 | Specification files | 215 |
-| Researched from public sources | 0 |
+| Researched from public sources | 130 |
 | Observed in BG2:EE | 0 |
 | **Experimentally verified** | **0** |
 | Experiments designed | 20 |
 | **Experiments executed** | **0** |
-| Open contradictions | 12 |
+| Open contradictions | 16 |
 | Unresolved-question files | 1 |
 
 ## Coverage by subsystem
 
 | Subsystem | Files | Researched | Observed | Verified |
 | --- | --- | --- | --- | --- |
-| ai | 11 | 0 | 0 | 0 |
-| characters | 18 | 0 | 0 | 0 |
-| combat | 26 | 0 | 0 | 0 |
-| dialogue | 6 | 0 | 0 | 0 |
-| effects | 14 | 0 | 0 | 0 |
-| gameplay | 8 | 0 | 0 | 0 |
-| inventory | 11 | 0 | 0 | 0 |
-| magic | 22 | 0 | 0 | 0 |
-| quirks | 10 | 0 | 0 | 0 |
-| rendering | 18 | 0 | 0 | 0 |
-| simulation | 12 | 0 | 0 | 0 |
-| ui | 45 | 0 | 0 | 0 |
-| world | 14 | 0 | 0 | 0 |
+| ai | 11 | 6 | 0 | 0 |
+| characters | 18 | 14 | 0 | 0 |
+| combat | 26 | 25 | 0 | 0 |
+| dialogue | 6 | 5 | 0 | 0 |
+| effects | 14 | 11 | 0 | 0 |
+| gameplay | 8 | 6 | 0 | 0 |
+| inventory | 11 | 8 | 0 | 0 |
+| magic | 22 | 20 | 0 | 0 |
+| quirks | 10 | 1 | 0 | 0 |
+| rendering | 18 | 4 | 0 | 0 |
+| simulation | 12 | 10 | 0 | 0 |
+| ui | 45 | 7 | 0 | 0 |
+| world | 14 | 13 | 0 | 0 |
 
 ## Specifications by status
 
 | Status | Count |
 | --- | --- |
-| `NOT_RESEARCHED` | 215 |
-| `HYPOTHESIS` | 0 |
-| `DOCUMENTED` | 0 |
+| `NOT_RESEARCHED` | 85 |
+| `HYPOTHESIS` | 2 |
+| `DOCUMENTED` | 128 |
 | `OBSERVED` | 0 |
 | `EXPERIMENTALLY_VERIFIED` | 0 |
 | `CONTRADICTED` | 0 |
@@ -62,6 +62,10 @@ the same as verification in BG2:EE. They are counted separately.
 - [CON-010: Does invisibility protect the defender?](research/contradictions/CON-010.md)
 - [CON-011: How often does the off hand attack?](research/contradictions/CON-011.md)
 - [CON-012: Is there a minimum chance to dispel?](research/contradictions/CON-012.md)
+- [CON-013: How much does slow lengthen casting time?](research/contradictions/CON-013.md)
+- [CON-014: Can an attack on a helpless target miss?](research/contradictions/CON-014.md)
+- [CON-015: How often is rest tested for interruption?](research/contradictions/CON-015.md)
+- [CON-016: Does luck affect saving throws?](research/contradictions/CON-016.md)
 
 ## Highest-priority work
 
@@ -75,11 +79,6 @@ Experiments to run first:
 
 Specifications to research next:
 
-- [specs/combat/combat-state-machine.md](specs/combat/combat-state-machine.md)
-- [specs/effects/effect-stacking.md](specs/effects/effect-stacking.md)
-- [specs/magic/spell-protection-order.md](specs/magic/spell-protection-order.md)
 - [specs/ui/selection-model.md](specs/ui/selection-model.md)
 - [specs/ui/command-dispatch.md](specs/ui/command-dispatch.md)
 - [specs/ui/targeting-mode.md](specs/ui/targeting-mode.md)
-- [specs/ui/action-bar.md](specs/ui/action-bar.md)
-- [specs/inventory/inventory-state.md](specs/inventory/inventory-state.md)

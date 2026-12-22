@@ -7,7 +7,10 @@
     "accessed": "2026-12-22",
     "claim": "Base THAC0 depends on class and level, from 20 down to a class-group floor.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-IESDP-CLSWPBON",
@@ -17,7 +20,13 @@
     "accessed": "2026-12-22",
     "claim": "The to-hit penalty for a weapon with no proficiency is 2 for warriors, 5 for pure arcane casters and 3 for most others. The same table decides who gets proficiency attacks.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/classes",
+      "characters/proficiencies",
+      "combat/attacks-per-round",
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-IESDP-WSPECIAL",
@@ -27,7 +36,14 @@
     "accessed": "2026-12-22",
     "claim": "Weapon proficiency rank grants to-hit and damage bonuses. The table also lists speed improvements for ranks 4 and 5, but the engine ignores them.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/proficiencies",
+      "combat/damage-calculation",
+      "combat/thac0",
+      "combat/weapon-speed",
+      "quirks/combat-quirks"
+    ]
   },
   {
     "id": "EV-IESDP-WSPATCK",
@@ -37,7 +53,10 @@
     "accessed": "2026-12-22",
     "claim": "Extra attacks depend on weapon rank and level, with steps at levels 7 and 13.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attacks-per-round"
+    ]
   },
   {
     "id": "EV-IESDP-STYLBONU",
@@ -47,7 +66,14 @@
     "accessed": "2026-12-22",
     "claim": "Weapon styles modify damage, to-hit, AC, speed and critical range. Styles ignore ranged weapons, and all but two-weapon style ignore fists.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class",
+      "combat/critical-hits",
+      "combat/damage-calculation",
+      "combat/dual-wielding",
+      "combat/weapon-speed"
+    ]
   },
   {
     "id": "EV-IESDP-ABILITY",
@@ -57,7 +83,12 @@
     "accessed": "2026-12-22",
     "claim": "Strength changes melee to-hit and damage; dexterity changes missile to-hit and AC.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/ability-scores",
+      "combat/armor-class",
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-IESDP-BACKSTAB",
@@ -67,7 +98,10 @@
     "accessed": "2026-12-22",
     "claim": "The backstab multiplier depends on class or kit and on level.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/backstab"
+    ]
   },
   {
     "id": "EV-IESDP-SNEAKATT",
@@ -77,7 +111,10 @@
     "accessed": "2026-12-22",
     "claim": "With the optional third-edition sneak attack rule, sneak dice come from a table indexed by class and level. Its first column is numbered 0.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/sneak-attack"
+    ]
   },
   {
     "id": "EV-IESDP-OP0",
@@ -87,7 +124,11 @@
     "accessed": "2026-12-22",
     "claim": "AC modifiers can target overall AC or one of four physical damage types. A separate mode sets base AC, but only if that improves it. Single modifiers are limited to 20 in either direction.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class",
+      "combat/damage-types"
+    ]
   },
   {
     "id": "EV-IESDP-OP1",
@@ -97,7 +138,11 @@
     "accessed": "2026-12-22",
     "claim": "In the Enhanced Editions, stacked attack-rate effects add their numbers of attacks. In original BG2 they add encoded key values instead. A final-value mode exists only in the Enhanced Editions.",
     "gameVersions": "BG2:EE and original BG2, described separately",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attacks-per-round",
+      "effects/effect-timing-modes"
+    ]
   },
   {
     "id": "EV-IESDP-OP12",
@@ -105,9 +150,14 @@
     "sourceId": "iesdp",
     "locator": "_opcodes/op012-bgee.html at 50e3d19334",
     "accessed": "2026-12-22",
-    "claim": "Defines damage types, calculation modes, save-for-half and fail-for-half flags, difficulty and mirror-image bypass flags, and the extra-damage threshold for special deaths.",
+    "claim": "Defines damage types, ways to calculate damage, options for half damage after a passed or a failed save, options that skip difficulty and mirror images, and how much extra damage causes a special death.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-types",
+      "combat/saving-throws",
+      "gameplay/difficulty-settings"
+    ]
   },
   {
     "id": "EV-IESDP-OP16",
@@ -117,7 +167,12 @@
     "accessed": "2026-12-22",
     "claim": "Normal haste adds one attack, rounded down, up to 6. Improved haste doubles attacks up to 10. Weak haste rounds a half attack up, up to 5. Haste halves the round timer used by attacks.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-scheduling",
+      "combat/haste-and-slow",
+      "combat/weapon-speed"
+    ]
   },
   {
     "id": "EV-IESDP-OP20",
@@ -127,7 +182,12 @@
     "accessed": "2026-12-22",
     "claim": "Normal invisibility gives +4 to melee attacks. An unseen non-ranged attacker with a backstab multiplier of at least 2 ignores the target's dexterity AC. Improved invisibility gives +4 to saves in the Enhanced Editions.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class",
+      "combat/backstab",
+      "combat/saving-throws"
+    ]
   },
   {
     "id": "EV-IESDP-OP22",
@@ -138,7 +198,11 @@
     "claim": "Luck shifts individual die rolls but keeps them within the limits of the die. Affected rolls include the attack roll, weapon damage dealt, non-weapon damage taken and attack initiative, which is a six-sided roll minus 4.",
     "gameVersions": "BG2:EE (exact version not stated)",
     "provenanceRisk": "none",
-    "caveats": "Some formulas on this page may come from reverse engineering. Only the general description is used."
+    "caveats": "Some formulas on this page may come from reverse engineering. Only the general description is used.",
+    "topics": [
+      "combat/initiative",
+      "combat/luck"
+    ]
   },
   {
     "id": "EV-IESDP-OP40",
@@ -148,7 +212,11 @@
     "accessed": "2026-12-22",
     "claim": "Slow and haste cancel each other. Slow doubles casting time.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/haste-and-slow",
+      "magic/casting-time"
+    ]
   },
   {
     "id": "EV-IESDP-OP54",
@@ -158,7 +226,11 @@
     "accessed": "2026-12-22",
     "claim": "One effect changes base THAC0, another changes the final to-hit value, and two more act on the off hand or main hand only.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/dual-wielding",
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-IESDP-OP58",
@@ -168,7 +240,10 @@
     "accessed": "2026-12-22",
     "claim": "In the Enhanced Editions, level-based dispelling has a base chance of 49%, changed by +5% per level above and -10% per level below the effect's caster. The maximum is 99%. There is no minimum: at 5 or more levels below it always fails.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/dispel-magic"
+    ]
   },
   {
     "id": "EV-IESDP-OP58BG2",
@@ -178,7 +253,10 @@
     "accessed": "2026-12-22",
     "claim": "In original BG2, dispelling has a base chance of 50%, changed by +5% per level above and -10% per level below, with at least a 1% chance of success and of failure.",
     "gameVersions": "Original BG2, not the Enhanced Edition",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/dispel-magic"
+    ]
   },
   {
     "id": "EV-IESDP-OP120",
@@ -186,9 +264,14 @@
     "sourceId": "iesdp",
     "locator": "_opcodes/op120.html at 50e3d19334",
     "accessed": "2026-12-22",
-    "claim": "Weapon immunity blocks weapon damage and on-hit effects. A blocked hit does not use up mirror images or stoneskins. Area projectiles test only the attacked target and use that result for everyone in the area.",
+    "claim": "Weapon immunity blocks weapon damage and on-hit effects. A blocked hit does not use up mirror images or stoneskins. For an area projectile the check is made once, against the creature aimed at, and its outcome counts for everyone in the area.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-calculation",
+      "combat/immunities",
+      "quirks/combat-quirks"
+    ]
   },
   {
     "id": "EV-IESDP-OP178",
@@ -198,7 +281,13 @@
     "accessed": "2026-12-22",
     "claim": "Several to-hit or damage bonuses against the same creature type do not add up: the oldest match is used, with equipped effects first. The damage bonus is multiplied by critical hits. Both bonuses affect all of the attacker's attacks, not only those with the weapon that carries them.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/dual-wielding",
+      "combat/thac0",
+      "quirks/combat-quirks"
+    ]
   },
   {
     "id": "EV-IESDP-OP190",
@@ -208,7 +297,11 @@
     "accessed": "2026-12-22",
     "claim": "Physical speed effects do not add up; the last one applied wins. Attack speed ranges from 0 (best) to 10 (worst).",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/initiative",
+      "combat/weapon-speed"
+    ]
   },
   {
     "id": "EV-IESDP-OP250",
@@ -218,7 +311,10 @@
     "accessed": "2026-12-22",
     "claim": "Damage luck acts like luck, stacks with it, and affects only base weapon damage.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/luck"
+    ]
   },
   {
     "id": "EV-IESDP-OP292",
@@ -228,7 +324,10 @@
     "accessed": "2026-12-22",
     "claim": "An effect can make a creature immune to backstab.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/backstab"
+    ]
   },
   {
     "id": "EV-IESDP-OP301",
@@ -238,7 +337,13 @@
     "accessed": "2026-12-22",
     "claim": "Effects can widen the critical hit and critical miss ranges. When the ranges overlap, the hit wins. Up to version 2.3 only the latest such effect applies; from version 2.5 they stack.",
     "gameVersions": "BG2:EE up to 2.3, and 2.5 or later",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/critical-hits",
+      "combat/critical-misses",
+      "quirks/combat-quirks"
+    ]
   },
   {
     "id": "EV-IESDP-OP361",
@@ -248,7 +353,10 @@
     "accessed": "2026-12-22",
     "claim": "Effects can cast a spell when their owner scores a critical hit or suffers a critical miss, optionally for one weapon or attack type only.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-misses"
+    ]
   },
   {
     "id": "EV-IESDP-OP324",
@@ -258,7 +366,11 @@
     "accessed": "2026-12-22",
     "claim": "Immunity to a named resource can depend on a condition comparing a target statistic, state or relationship with a value.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/conditional-effects",
+      "magic/spell-immunity"
+    ]
   },
   {
     "id": "EV-IESDP-OP325",
@@ -268,7 +380,10 @@
     "accessed": "2026-12-22",
     "claim": "Save bonuses can be ordinary or immediate. An immediate bonus counts for later effects of the same spell; an ordinary one does not.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/saving-throws"
+    ]
   },
   {
     "id": "EV-IESDP-ITMEXT",
@@ -278,7 +393,15 @@
     "accessed": "2026-12-22",
     "claim": "Weapon abilities define to-hit bonus, dice, damage bonus, speed and damage type. Mixed damage types choose a type by the target's resistance. Helpless and time-stopped targets are always hit.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class",
+      "combat/attack-resolution",
+      "combat/damage-calculation",
+      "combat/damage-types",
+      "combat/weapon-speed",
+      "inventory/equipment-slots"
+    ]
   },
   {
     "id": "EV-IESDP-PROB",
@@ -289,7 +412,10 @@
     "claim": "Effect probability appears to be rolled once for each kind of target, not once per effect.",
     "gameVersions": "BG2:EE (exact version not stated)",
     "provenanceRisk": "none",
-    "caveats": "The page itself says \"appears to\"."
+    "caveats": "The page itself says \"appears to\".",
+    "topics": [
+      "gameplay/dice-and-probability"
+    ]
   },
   {
     "id": "EV-IESDP-ORDER",
@@ -299,7 +425,11 @@
     "accessed": "2026-12-22",
     "claim": "When all effects are reloaded, equipment effects apply in a fixed slot order before spell effects, which follow casting order. Power and duration do not matter. For some effects a fixed value is set first and cumulative ones are then added.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-application-order",
+      "effects/effect-stacking"
+    ]
   },
   {
     "id": "EV-IESDP-TIMING",
@@ -309,7 +439,13 @@
     "accessed": "2026-12-22",
     "claim": "Creatures have base and modified statistics. Timing mode 1 usually changes the base value and disappears; mode 9 stays attached and survives resurrection.",
     "gameVersions": "BG2:EE (exact version not stated)",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-duration",
+      "effects/effect-lifecycle",
+      "effects/effect-timing-modes",
+      "effects/persistent-effects"
+    ]
   },
   {
     "id": "EV-IESDP-TIMERS",
@@ -319,7 +455,13 @@
     "accessed": "2026-12-22",
     "claim": "Time is counted at 15 ticks per second. A BG2 round is described as 6 seconds, but a combat round as 100 ticks. Game time advances during rest; real time does not.",
     "gameVersions": "BG2; the page does not mention the Enhanced Edition separately",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-scheduling",
+      "gameplay/game-time",
+      "gameplay/rounds-and-turns",
+      "world/resting"
+    ]
   },
   {
     "id": "EV-GEMRB-TOHIT",
@@ -329,7 +471,11 @@
     "accessed": "2026-12-22",
     "claim": "The effective to-hit value combines base THAC0, weapon, proficiency, ability, armor penalty, attack-style and situational bonuses.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-calculation",
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-GEMRB-DEFENSE",
@@ -340,7 +486,10 @@
     "claim": "Defence combines overall AC with the modifier for the incoming damage type and weapon-style AC. An invisible defender's AC value is changed by +4.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
     "provenanceRisk": "none",
-    "caveats": "With descending AC, a higher value is worse for the defender, so the direction of the +4 looks wrong. See CON-010."
+    "caveats": "With descending AC, a higher value is worse for the defender, so the direction of the +4 looks wrong. See CON-010.",
+    "topics": [
+      "combat/armor-class"
+    ]
   },
   {
     "id": "EV-GEMRB-ATTACK",
@@ -350,7 +499,12 @@
     "accessed": "2026-12-22",
     "claim": "A natural 1 misses, the critical range hits, helpless targets are hit unless a critical decides first, and otherwise roll plus AC must strictly exceed the to-hit value.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/critical-misses",
+      "gameplay/dice-and-probability"
+    ]
   },
   {
     "id": "EV-GEMRB-CRITMISS",
@@ -358,9 +512,13 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/Scriptable/Actor.cpp#L7606-L7640 at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "The critical miss check happens after the hit decision and takes precedence when ranges overlap. Only one critical-miss modifier is considered.",
+    "claim": "When the critical hit and critical miss ranges overlap, the miss wins. Only one critical-miss modifier is considered.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/critical-misses"
+    ]
   },
   {
     "id": "EV-GEMRB-ROUND",
@@ -370,7 +528,12 @@
     "accessed": "2026-12-22",
     "claim": "Half attacks appear in alternate rounds. The first attack is delayed by initiative scaled to a 100-tick round; later ones are spaced by a 90-tick round divided by attacks.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-scheduling",
+      "combat/attacks-per-round",
+      "gameplay/rounds-and-turns"
+    ]
   },
   {
     "id": "EV-GEMRB-OFFHAND",
@@ -380,7 +543,10 @@
     "accessed": "2026-12-22",
     "claim": "Outside third-edition rules, attacks alternate between main hand and off hand throughout the round.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/dual-wielding"
+    ]
   },
   {
     "id": "EV-GEMRB-INIT",
@@ -391,7 +557,10 @@
     "claim": "Initiative is weapon speed after modifiers plus a luck-adjusted value from -3 to +2, limited to 0 to 10.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
     "provenanceRisk": "re-derived",
-    "caveats": "A comment compares the roll with details of the original implementation."
+    "caveats": "A comment compares the roll with details of the original implementation.",
+    "topics": [
+      "combat/initiative"
+    ]
   },
   {
     "id": "EV-GEMRB-LUCK",
@@ -401,7 +570,12 @@
     "accessed": "2026-12-22",
     "claim": "Luck shifts each die but stays within its limits. On attack rolls only a natural 1 or 20 counts as the extreme, so positive luck cannot create a critical hit or remove a natural 1.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/luck",
+      "gameplay/dice-and-probability"
+    ]
   },
   {
     "id": "EV-GEMRB-WEAPONDMG",
@@ -411,7 +585,14 @@
     "accessed": "2026-12-22",
     "claim": "Backstab multiplies dice and weapon bonuses. Strength damage is added after that, and a critical hit multiplies the total. Third-edition sneak dice are added last.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/backstab",
+      "combat/critical-hits",
+      "combat/damage-calculation",
+      "combat/immunities",
+      "combat/sneak-attack"
+    ]
   },
   {
     "id": "EV-GEMRB-BACKSTAB",
@@ -421,7 +602,10 @@
     "accessed": "2026-12-22",
     "claim": "Backstab needs invisibility, a position behind the target and a suitable weapon, unless an effect waives one of these. Protected targets take normal damage.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/backstab"
+    ]
   },
   {
     "id": "EV-GEMRB-RESIST",
@@ -431,7 +615,13 @@
     "accessed": "2026-12-22",
     "claim": "The resisted share is computed as a percentage, rounded toward zero, and subtracted. At or above 100% resistance the damage may become healing, depending on a per-game setting that is on for BG2:EE.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-rounding",
+      "combat/damage-types",
+      "combat/resistances",
+      "quirks/combat-quirks"
+    ]
   },
   {
     "id": "EV-GEMRB-DAMAGE",
@@ -439,9 +629,16 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/Scriptable/Actor.cpp#L4301-L4430 at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "Damage passes creature-type bonus, mirror images, difficulty, then stoneskin and resistance. Damage at or beyond a threshold below zero hit points causes a special death.",
+    "claim": "Bonuses against a creature type and the difficulty setting change damage before stoneskin and resistance do. Mirror images can take the hit instead. Damage at or beyond a threshold below zero hit points causes a special death.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/damage-calculation",
+      "combat/damage-rounding",
+      "combat/damage-types",
+      "gameplay/difficulty-settings"
+    ]
   },
   {
     "id": "EV-GEMRB-STONESKIN",
@@ -451,7 +648,12 @@
     "accessed": "2026-12-22",
     "claim": "A remaining stoneskin absorbs a whole physical hit and loses one layer, before resistance is considered.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-calculation",
+      "combat/resistances",
+      "magic/spell-protection-order"
+    ]
   },
   {
     "id": "EV-GEMRB-DIFFICULTY",
@@ -461,7 +663,10 @@
     "accessed": "2026-12-22",
     "claim": "Hostile creatures' damage changes by -50% on Easy, -25% on Normal, 0 on Core, +50% on Hard and +100% on Insane. The Easy setting also has a luck value of 6.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/difficulty-settings"
+    ]
   },
   {
     "id": "EV-GEMRB-SAVES",
@@ -469,9 +674,14 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/Scriptable/Actor.cpp#L3231-L3315 at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "A creature's save rolls persist until used and are then rerolled, so effects tested together share a roll. A save succeeds when roll, modifiers and luck reach or exceed the save value.",
+    "claim": "A creature's save rolls persist until used and are then rerolled, so effects tested together share a roll. A save succeeds when roll plus modifiers plus luck reaches or exceeds the save value.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/luck",
+      "combat/saving-throws",
+      "gameplay/dice-and-probability"
+    ]
   },
   {
     "id": "EV-GEMRB-SAVEPIPE",
@@ -481,7 +691,11 @@
     "accessed": "2026-12-22",
     "claim": "If an effect allows several save types, any success is enough. Specialist mages impose -2 and receive +2 for their own school. Save-for-half halves damage, rounding down.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-rounding",
+      "combat/saving-throws"
+    ]
   },
   {
     "id": "EV-GEMRB-MAGICRES",
@@ -491,7 +705,11 @@
     "accessed": "2026-12-22",
     "claim": "Magic resistance succeeds when a 0-99 roll is below the resistance value. It is the same roll that decides effect probability. Self-cast and equipped effects are not resisted.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/dice-and-probability",
+      "magic/magic-resistance"
+    ]
   },
   {
     "id": "EV-GEMRB-FXAPPLY",
@@ -499,9 +717,14 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/EffectQueue.cpp#L1078-L1300 at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "A new effect is tested for probability, target level, opcode immunity, magic resistance and saving throw, in that order.",
+    "claim": "An effect can be stopped by its probability, by a limit on the target's level, by an immunity, by magic resistance or by a saving throw. Magic resistance is checked before the saving throw.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-lifecycle",
+      "gameplay/dice-and-probability",
+      "magic/magic-resistance"
+    ]
   },
   {
     "id": "EV-GEMRB-FXTIMING",
@@ -511,7 +734,12 @@
     "accessed": "2026-12-22",
     "claim": "Timing modes are grouped as limited, permanent or delayed. Delayed effects change mode when they trigger; which modes can be removed differs.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-duration",
+      "effects/effect-expiration",
+      "effects/effect-timing-modes"
+    ]
   },
   {
     "id": "EV-GEMRB-FXORDER",
@@ -521,7 +749,10 @@
     "accessed": "2026-12-22",
     "claim": "Active effects are re-applied in queue order.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-application-order"
+    ]
   },
   {
     "id": "EV-GEMRB-DISPEL",
@@ -529,9 +760,12 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/EffectQueue.cpp#L1697-L1729 at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "Each dispellable effect is tested separately. A roll of 1 fails, 100 succeeds, and otherwise the roll must be strictly below the chance.",
+    "claim": "Each effect that can be dispelled is tested separately with a percentile roll. Rolling 1 never works and rolling 100 never misses. Any other roll has to be lower than the chance.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/dispel-magic"
+    ]
   },
   {
     "id": "EV-GEMRB-WEAPIMM",
@@ -541,7 +775,11 @@
     "accessed": "2026-12-22",
     "claim": "Weapon immunity compares the weapon's enchantment or item properties with those protected against.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/immunities",
+      "effects/effect-immunities"
+    ]
   },
   {
     "id": "EV-GEMRB-VSCREATURE",
@@ -551,7 +789,10 @@
     "accessed": "2026-12-22",
     "claim": "All matching bonuses against a creature type are added together.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-GEMRB-HASTE",
@@ -559,9 +800,12 @@
     "sourceId": "gemrb",
     "locator": "gemrb/core/Scriptable/Actor.cpp#L2840-L2858 and plugins/FXOpcodes/FXOpcodes.cpp at 1203328459",
     "accessed": "2026-12-22",
-    "claim": "Normal haste adds one attack and drops a half, improved haste doubles, weak haste rounds up. No cap is applied at this point. Normal and improved haste add 2 to physical speed; slow halves attacks.",
+    "claim": "Normal haste adds one attack and drops a half, improved haste doubles, weak haste rounds up. No cap is applied at this point. Normal and improved haste make attacks faster by 2 speed points; slow halves attacks.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/haste-and-slow"
+    ]
   },
   {
     "id": "EV-GEMRB-PROFSPEED",
@@ -571,7 +815,10 @@
     "accessed": "2026-12-22",
     "claim": "The speed column of the weapon proficiency table is added to attack speed.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/weapon-speed"
+    ]
   },
   {
     "id": "EV-GEMRB-SNEAK",
@@ -581,7 +828,10 @@
     "accessed": "2026-12-22",
     "claim": "Sneak dice are read from the table one column below the character's level.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/sneak-attack"
+    ]
   },
   {
     "id": "EV-GEMRB-TIME",
@@ -591,7 +841,12 @@
     "accessed": "2026-12-22",
     "claim": "Uses 15 ticks per second, 6-second rounds (90 ticks), 60-second turns, a separate 100-tick attack round, and 300 seconds per game hour.",
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-scheduling",
+      "gameplay/game-time",
+      "gameplay/rounds-and-turns"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-EFFECTS",
@@ -601,7 +856,13 @@
     "accessed": "2026-12-22",
     "claim": "Outlines an effect's life: tests on application, delay handling, re-application each cycle in original order, expiry and removal. Equipment effects are not saved.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-expiration",
+      "effects/effect-lifecycle",
+      "effects/effect-timing-modes",
+      "effects/periodic-effects"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-DOORS",
@@ -611,7 +872,10 @@
     "accessed": "2026-12-22",
     "claim": "Doors have open and closed shapes, blocking areas, locks, traps, keys, secret status and two approach points. Changing state runs the door's script.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-CONTAINERS",
@@ -621,7 +885,10 @@
     "accessed": "2026-12-22",
     "claim": "Containers have lock, trap and key data plus an approach point. Ground piles are a container type that shows item icons.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "world/containers"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-PROJECTILE",
@@ -632,7 +899,11 @@
     "claim": "Lists extended projectile behaviours such as bouncing, curved or absent travel, falling paths, lines, walls and repeated launches.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
     "provenanceRisk": "none",
-    "caveats": "These are GemRB extension flags."
+    "caveats": "These are GemRB extension flags.",
+    "topics": [
+      "magic/spell-projectiles",
+      "simulation/projectile-lifecycle"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-TRIGGERS",
@@ -642,7 +913,10 @@
     "accessed": "2026-12-22",
     "claim": "Doors, containers, traps, regions and actors remember the last creature involved in particular kinds of event.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/trigger-evaluation"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-SPLPROT",
@@ -652,7 +926,11 @@
     "accessed": "2026-12-22",
     "claim": "Conditional immunity compares a target property with a value using one of twelve relations. Conditions can be combined.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/conditional-effects",
+      "magic/spell-immunity"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-SPLSPEC",
@@ -662,7 +940,11 @@
     "accessed": "2026-12-22",
     "claim": "Some spells have special properties: usable while silenced, excluded during wild surges, or cast automatically on rest.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic",
+      "world/resting"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-WILDMAG",
@@ -673,7 +955,10 @@
     "claim": "Wild surges map a d100 result to outcomes such as another spell, repeated casts, a changed target or projectile, or a save modifier. A result of 100 or more is a normal cast.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
     "provenanceRisk": "re-derived",
-    "caveats": "The document says the original table was embedded in the executable, so how it was obtained is unclear."
+    "caveats": "The document says the original table was embedded in the executable, so how it was obtained is unclear.",
+    "topics": [
+      "magic/wild-magic"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-SLOTTYPE",
@@ -683,7 +968,10 @@
     "accessed": "2026-12-22",
     "claim": "Each equipment slot accepts a set of item types and defines whether items in it are active and whether they can be stolen.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/equipment-slots"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-RESTMOV",
@@ -693,7 +981,11 @@
     "accessed": "2026-12-22",
     "claim": "Rest and day/night movies depend on area type. Day/night changes occur only in areas flagged for them.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "world/day-night-cycle",
+      "world/resting"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-AREAPRO",
@@ -703,7 +995,11 @@
     "accessed": "2026-12-22",
     "claim": "Area projectiles can spread or fill at once, tile, repeat, limit victims by total hit dice, or trigger a fallback spell when nobody is hit.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/area-of-effect",
+      "simulation/projectile-lifecycle"
+    ]
   },
   {
     "id": "EV-GEMRBDOC-PATHFIND",
@@ -714,7 +1010,11 @@
     "claim": "GemRB computes paths asynchronously, so movement can start a tick or more after the request.",
     "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
     "provenanceRisk": "none",
-    "caveats": "A GemRB design choice. Not evidence of original behaviour."
+    "caveats": "A GemRB design choice. Not evidence of original behaviour.",
+    "topics": [
+      "simulation/movement",
+      "simulation/pathfinding"
+    ]
   },
   {
     "id": "EV-FORUM-TOHITLOG",
@@ -725,7 +1025,11 @@
     "claim": "A player's combat log showed a total of 8 hitting and a total of 7 missing where base THAC0 minus target AC was 8. This fits a \"greater than or equal\" test. Situational bonuses appeared as an addition to the roll.",
     "gameVersions": "BG2:EE 1.2 (iPad)",
     "provenanceRisk": "none",
-    "caveats": "Two log lines, with THAC0 components inferred during the discussion."
+    "caveats": "Two log lines, with THAC0 components inferred during the discussion.",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/thac0"
+    ]
   },
   {
     "id": "EV-FORUM-LUCKCRIT",
@@ -735,7 +1039,12 @@
     "accessed": "2026-12-22",
     "claim": "Player tests with screenshots indicate that luck changes the effective attack roll within 1 to 20, but not which natural rolls count as critical hits or misses.",
     "gameVersions": "Baldur's Gate series, Enhanced Editions implied",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/critical-misses",
+      "combat/luck"
+    ]
   },
   {
     "id": "EV-FORUM-LUCKDICE",
@@ -745,7 +1054,11 @@
     "accessed": "2026-12-22",
     "claim": "Luck applies to each die separately and is limited to the die's range. It raises physical damage dealt and lowers spell damage taken, but does not affect saves or physical damage taken.",
     "gameVersions": "Baldur's Gate series, Enhanced Editions implied",
-    "provenanceRisk": "none"
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/luck",
+      "combat/saving-throws"
+    ]
   },
   {
     "id": "EV-FORUM-INVIS",
@@ -756,7 +1069,10 @@
     "claim": "A player under heavy bad luck reported that becoming improved-invisible made a strong enemy miss far more often, consistent with invisibility improving the defender's position.",
     "gameVersions": "Baldur's Gate series, version not stated",
     "provenanceRisk": "none",
-    "caveats": "Anecdotal, and confounded by luck."
+    "caveats": "Anecdotal, and confounded by luck.",
+    "topics": [
+      "combat/armor-class"
+    ]
   },
   {
     "id": "EV-FORUM-OFFHAND",
@@ -767,6 +1083,3672 @@
     "claim": "The off-hand weapon attacks once per round regardless of proficiency, unless the weapon itself grants an extra attack.",
     "gameVersions": "BG2:EE (version not stated)",
     "provenanceRisk": "none",
-    "caveats": "Advice without test data."
+    "caveats": "Advice without test data.",
+    "topics": [
+      "combat/dual-wielding"
+    ]
+  },
+  {
+    "id": "EV-GJS-STATRECALC",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature's current statistics are worked out afresh from its base statistics and the effects active at that moment. When an effect ends, its contribution disappears without a separate reversal.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/derived-stats",
+      "effects/effect-lifecycle",
+      "effects/effect-stacking"
+    ]
+  },
+  {
+    "id": "EV-GJS-STATMODES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A statistic-changing effect can add to the value, set it, or set it to a percentage of the base value. The percentage form replaces the current value rather than adding to it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/derived-stats",
+      "effects/effect-stacking"
+    ]
+  },
+  {
+    "id": "EV-GJS-STATCAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Most statistics have an upper limit applied when they change. No lower limit is applied in general.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Whether BG2:EE has lower limits is unknown.",
+    "topics": [
+      "characters/derived-stats"
+    ]
+  },
+  {
+    "id": "EV-GJS-HASTESLOW",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Haste applied to a slowed creature ends the slow. Slow applied to a hasted creature ends the haste, and the slow then takes hold a moment later.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/haste-and-slow"
+    ]
+  },
+  {
+    "id": "EV-GJS-HASTEMOVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "All kinds of haste double movement rate. Slow halves movement rate and attacks per round.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/haste-and-slow",
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-HASTERANK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "When several kinds of haste are active, the strongest decides the attack bonus: improved, then normal, then movement-only.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/haste-and-slow"
+    ]
+  },
+  {
+    "id": "EV-GJS-HASTECAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "The attack bonus from haste is applied after every other change to attacks per round and may exceed the usual limit of 5.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attacks-per-round",
+      "combat/haste-and-slow"
+    ]
+  },
+  {
+    "id": "EV-GJS-APRMIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature with a nonzero attack rate always gets at least one attack each round. A creature with a rate of exactly zero never attacks.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attacks-per-round"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESISTIMMUNE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "When resistance reduces damage to zero or below, feedback reports immunity. Damage types with no matching resistance, such as stunning, are never reduced.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/resistances"
+    ]
+  },
+  {
+    "id": "EV-GJS-MIXEDTYPE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Weapons with two damage types use whichever of the two the target resists less.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-types"
+    ]
+  },
+  {
+    "id": "EV-GJS-STRHIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Strength affects to-hit and damage only for weapons marked to use it. In the Enhanced Editions the two can be marked separately.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/ability-scores",
+      "combat/thac0"
+    ]
+  },
+  {
+    "id": "EV-GJS-STR18",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Exceptional strength adds to the ordinary strength 18 bonus and has no meaning for other scores. Reported damage totals are +2 at 18, +3 at 18/50, +6 at 18/100, +7 at 19 and +8 at 20.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/ability-scores",
+      "combat/damage-calculation"
+    ]
+  },
+  {
+    "id": "EV-GJS-LARGEDICE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A weapon can define different dice and a different own bonus for large targets. All other damage bonuses still apply.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-calculation"
+    ]
+  },
+  {
+    "id": "EV-GJS-LUCKCAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Luck can raise a to-hit die to 19 at most: only a natural 20 is treated as a 20.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/luck"
+    ]
+  },
+  {
+    "id": "EV-GJS-LUCKSOURCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Fatigue and intoxication lower luck.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/fatigue",
+      "combat/luck"
+    ]
+  },
+  {
+    "id": "EV-GJS-STUNDMG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Stunning damage that would kill leaves the target at 1 hit point and unconscious instead. The time unconscious grows with the amount of excess damage; further blows extend it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection",
+      "combat/damage-types"
+    ]
+  },
+  {
+    "id": "EV-GJS-FATIGUE4H",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Party members gain one point of fatigue for every four game hours without rest. Dialogue and cutscenes do not add fatigue.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/fatigue"
+    ]
+  },
+  {
+    "id": "EV-GJS-FATIGUECON",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "High constitution lowers effective fatigue, never below zero. Reported adjustments are none for 7 to 14, 1 for 15 to 16, 2 for 17 to 18 and 3 for 19 to 20. Very low constitution raises it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/fatigue"
+    ]
+  },
+  {
+    "id": "EV-GJS-FATIGUECOMPLAIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Once fatigue lowers luck, the character shows a fatigue icon and complains at intervals. There is no point at which the party is forced to rest.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/fatigue"
+    ]
+  },
+  {
+    "id": "EV-GJS-FATIGUEJUMP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "When a script moves the clock forward, that skipped time does not count toward fatigue.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/fatigue"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACSTYLE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Single-weapon style improves armor class against everything by 1 or 2. Sword-and-shield style improves it only against missiles, by 2 or 4. Single-weapon style needs an empty off hand.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACBYPASS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "Some attacks ignore part of armor class. In second-edition rules GemRB ignores the magical deflection part and keeps armor and shield.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "This looks inverted compared with what such attacks are meant to do.",
+    "topics": [
+      "combat/armor-class"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACUNSEEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A target loses its dexterity bonus to armor class against an unseen melee attacker whose backstab multiplier is above 1.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/armor-class",
+      "combat/backstab"
+    ]
+  },
+  {
+    "id": "EV-GJS-CHARMBREAK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A charm ends when the charmed creature is hurt by the side that charmed it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/hostility",
+      "characters/morale"
+    ]
+  },
+  {
+    "id": "EV-GJS-MORALE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/stat-modifiers.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature panics when its morale falls to its breaking value or below, and recovers when morale rises above it again. Base morale is limited to 20.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/morale"
+    ]
+  },
+  {
+    "id": "EV-GJS-IMMOBILE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/conditions.md",
+    "accessed": "2026-12-22",
+    "claim": "Stunned, held, frozen, petrified and time-stopped creatures cannot move or act and are hit automatically. Sleeping creatures are also hit automatically.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/combat-interruptions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CHARMONE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/conditions.md",
+    "accessed": "2026-12-22",
+    "claim": "Only the newest charm on a creature counts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/hostility"
+    ]
+  },
+  {
+    "id": "EV-GJS-HELDSCRIPTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/conditions.md",
+    "accessed": "2026-12-22",
+    "claim": "Scripts of stunned and held creatures keep running, although their movement and attacks fail. Scripts of sleeping and webbed creatures do not run.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/script-execution"
+    ]
+  },
+  {
+    "id": "EV-GJS-PANICMOVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/conditions.md",
+    "accessed": "2026-12-22",
+    "claim": "A panicked creature drops its actions and either runs from the source or wanders at random. The choice is renewed every round.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/morale",
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-FEEBLE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/conditions.md",
+    "accessed": "2026-12-22",
+    "claim": "Feeblemind sets intelligence to 3 while it lasts. Curing it restores the previous value.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/persistent-effects"
+    ]
+  },
+  {
+    "id": "EV-GJS-RAISEHP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/resurrection.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature that is raised returns with 1 hit point. The stronger resurrection also restores full hit points.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection"
+    ]
+  },
+  {
+    "id": "EV-GJS-RAISECOST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/resurrection.md",
+    "accessed": "2026-12-22",
+    "claim": "Being raised costs no constitution, experience or level.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection"
+    ]
+  },
+  {
+    "id": "EV-GJS-RAISEAREA",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/resurrection.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature raised from another area is moved to the caster's area.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection"
+    ]
+  },
+  {
+    "id": "EV-GJS-LEVELDRAIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/resurrection.md",
+    "accessed": "2026-12-22",
+    "claim": "Each drained level lowers maximum and current hit points by 4, but never below 1, worsens all saves by 1, lowers most thief skills by 20 and lore by 1. To-hit worsens by 1 for every two levels. Lock picking is not affected.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection",
+      "characters/derived-stats"
+    ]
+  },
+  {
+    "id": "EV-GJS-LEVELDRAINRAISE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/resurrection.md",
+    "accessed": "2026-12-22",
+    "claim": "Level drain does not change experience, and it survives death and raising. Only a restoration effect removes it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection"
+    ]
+  },
+  {
+    "id": "EV-GJS-LOCKPICK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Picking a lock succeeds when the open-locks skill is at least the lock's difficulty. There is no random part. A difficulty of 100 can never be picked.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "world/containers",
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-BASH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Forcing a lock succeeds when 1d10 plus the character's strength bonus for forcing doors is at least the lock's difficulty. A difficulty of 100 can never be forced.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "world/containers",
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYPARTY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A key carried by any party member opens a matching lock. Creatures outside the party must carry the key themselves.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/containers",
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYKEEP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Opening a container with a key does not use up the key, and the container stays locked for later attempts without it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/containers",
+      "world/containers"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPDETECT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A trap is detected when half the find-traps skill plus a random value from 1 to half the skill is greater than the trap's detection difficulty. Skill above 100 counts as 100.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPDISARM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Disarming needs a detected trap. It succeeds when half the skill plus a random value from 1 to half the skill is greater than the trap's removal difficulty.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPDISARMFAIL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A failed attempt to disarm a trap sets it off on the thief.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPREGION",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A floor trap is set off when a party member enters its area. Some floor traps can also be set off by other creatures. It does not trigger again until the creature has left the area, and a thief who is disarming it can enter safely.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A trap works once unless it is marked to reset.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAPOPEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Opening a trapped container sets off its trap.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/containers",
+      "world/traps"
+    ]
+  },
+  {
+    "id": "EV-GJS-THIEFXP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Picking locks and disarming traps give experience that is divided among the party. The amount depends on the character's level.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling",
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-PICKPOCKET",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Picking pockets compares the thief's skill, minus the victim's own skill, plus 1d100 against a difficulty of 50. Some victims can never be robbed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "re-derived",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-PICKPOCKETRANGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "The thief must stand close to the victim. Hostile creatures cannot be robbed. Equipped items and items that cannot be dropped are never taken.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-PICKPOCKETFAIL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A failed attempt ends invisibility and stealth and may turn the victim hostile. Which of these happens is set by game data.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/hostility",
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-PICKPOCKETGOLD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "A successful attempt can take an item, some of the victim's gold, or both. The gold is a random amount up to all the victim has.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-SHOPSTEAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Stealing from a shop succeeds when the skill is greater than 1d100 plus the shop's own difficulty. Failure closes the shop and may have consequences set by the game.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "inventory/trading"
+    ]
+  },
+  {
+    "id": "EV-GJS-SKILLDEX",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/thieving.md",
+    "accessed": "2026-12-22",
+    "claim": "Dexterity and race modify thief skills.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-MODALTOGGLE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "Selecting an active mode again, such as stealth or bard song, turns it off. Only one mode is active at a time.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills",
+      "ui/contextual-actions"
+    ]
+  },
+  {
+    "id": "EV-GJS-MODALROUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "Modes take effect once per round. Being unable to act, such as when stunned, asleep or panicked, skips that round's effect.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-HIDE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "Hiding fails if 1d100 is greater than the chance, on a natural 1, or while an enemy can see the character. Dark places raise the chance and bright ones lower it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-HIDEROUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "A hidden character must succeed again each round to stay hidden. A failed check ends the mode.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-HIDESHADOWDANCER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "A shadowdancer can hide while seen by enemies.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/kits",
+      "characters/thief-skills"
+    ]
+  },
+  {
+    "id": "EV-GJS-TURNUNDEAD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/modal-states.md",
+    "accessed": "2026-12-22",
+    "claim": "A random value from 0 to 3 is added to the turning level. Undead are destroyed if the result is at least 7 above their level, and flee if it is at least 3 above.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/classes"
+    ]
+  },
+  {
+    "id": "EV-GJS-XPSHARE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "A shared experience award is divided equally among living party members, rounding down. A total of 1,001 for three members gives 333 each. Dead members receive nothing.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling"
+    ]
+  },
+  {
+    "id": "EV-GJS-XPWIS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "Personal experience can be raised by a wisdom bonus and by difficulty or class adjustments.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling"
+    ]
+  },
+  {
+    "id": "EV-GJS-XPCAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "Each class has an experience limit. It is reported as 8,000,000 for every class in BG2:EE.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling"
+    ]
+  },
+  {
+    "id": "EV-GJS-MULTIXP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "A multiclass character has one pool of experience, divided equally among its classes to find each level. The level used for the character as a whole is the average, rounded half up.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling",
+      "characters/multiclassing"
+    ]
+  },
+  {
+    "id": "EV-GJS-DUALCLASS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "After dual-classing, only the new class gains levels. The old class is inactive until the new class's level is greater than the old one's.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/dual-classing"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROFPOINTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "Warriors start with 4 proficiency points and gain one every 3 levels. Clerics, thieves, bards, druids, monks and shamans start with 2 and gain one every 4. Mages and sorcerers start with 1 and gain one every 6.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/proficiencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-HLA",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "High-level abilities depend on class level, one for each level from a starting level. Reported starting levels are 20 for fighters, 18 for mages, 22 for clerics, 24 for thieves and 15 for druids; multiclass characters start earlier.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling"
+    ]
+  },
+  {
+    "id": "EV-GJS-BACKSTABMULT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "The backstab multiplier for a thief is 2 from level 1, 3 from level 5, 4 from level 9 and 5 from level 13. Barbarians cannot be backstabbed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/backstab"
+    ]
+  },
+  {
+    "id": "EV-GJS-REPUTATION",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "Reputation ranges up to 20 and is kept to one decimal place, but rules use the whole number: 13.5 counts as 13. It applies to the whole party.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/reputation"
+    ]
+  },
+  {
+    "id": "EV-GJS-REPUTATIONUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/progression.md",
+    "accessed": "2026-12-22",
+    "claim": "Reputation affects shop prices, reactions in dialogue and whether a paladin or ranger keeps the class's abilities. Killing innocents lowers it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/reputation",
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-REACH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A weapon reaches its listed range plus 1 foot, limited by sight. The sizes of attacker and target add to the distance. Doors and containers can be attacked from 10 feet farther.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/ranged-combat"
+    ]
+  },
+  {
+    "id": "EV-GJS-ATTACKNEEDS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "An attack needs the attacker and target in the same area, a clear line of sight and a target the attacker can see. Otherwise the attacker walks closer first.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "combat/combat-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-ATTACKPERSIST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "An attack order continues until the target dies, is lost or another order replaces it. Repeating the order on the same target has no extra effect.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/combat-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-FISTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "Unarmed creatures attack with fists that have their own dice, reported as 1d2. Monks use better fists that improve with level, starting at 1d6.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/classes",
+      "combat/attack-resolution"
+    ]
+  },
+  {
+    "id": "EV-GJS-MONKAPR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A monk fighting unarmed gains one attack for every 3 monk levels, up to 6.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The unit, whole or half attacks, needs checking.",
+    "topics": [
+      "characters/classes",
+      "combat/attacks-per-round"
+    ]
+  },
+  {
+    "id": "EV-GJS-CRITMISSLATE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A natural 1 against a helpless target is still a critical miss, although the target would otherwise be hit automatically.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-misses"
+    ]
+  },
+  {
+    "id": "EV-GJS-WEAPONBREAK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "If the attacker is a party member with a breakable melee weapon, a critical miss breaks it one time in ten.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Applies only where the game enables breakable weapons.",
+    "topics": [
+      "combat/critical-misses"
+    ]
+  },
+  {
+    "id": "EV-GJS-RANGEDMISS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A ranged attack that misses still uses ammunition and shows the projectile. Hit or miss is decided when the shot is fired, not when it lands.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/ammunition",
+      "combat/ranged-combat"
+    ]
+  },
+  {
+    "id": "EV-GJS-DEATHREWARD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature that kills an enemy gains 3 morale. Death ends poison, holding, stun, movement and modes on the dead creature.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection",
+      "characters/morale"
+    ]
+  },
+  {
+    "id": "EV-GJS-DEATHPARTY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/combat/attack-resolution.md",
+    "accessed": "2026-12-22",
+    "claim": "A party member's death can pause the game automatically and is announced to the party's scripts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJFOLLOW",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "A projectile aimed at a creature follows it as it moves.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-projectiles",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJLOST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "If the target creature no longer exists before arrival, the projectile disappears and its effects are lost.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-projectiles",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJALL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Every spell is delivered by a projectile, even when nothing is shown. Effects reach the target on arrival, not when casting ends.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-projectiles",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJSELF",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Effects of a spell aimed at its own caster do not travel. They take effect as soon as casting ends.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-projectiles"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJMIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Even the fastest projectile needs at least one more tick after launch before it can deliver effects.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJSPEED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "A projectile has a travel speed. GemRB flies at about half the listed value for each tick and stops getting faster above a listed speed of about 34.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "GemRB describes its factor as found by trial. Measure this in BG2:EE.",
+    "topics": [
+      "rendering/projectile-rendering",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJWALL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Projectiles pass over walls unless they are of a kind that bounces.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/projectile-lifecycle",
+      "world/line-of-sight"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJLINE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Line-shaped projectiles affect every creature they pass along the way, and one creature can be affected again after a pause.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/area-of-effect",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJTRAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Some projectiles wait at their destination until a creature comes within a trigger distance, and then take effect.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/area-of-effect",
+      "simulation/projectile-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJREPEAT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "An area can take effect several times with a fixed pause between. Lasting areas such as walls repeat until their time ends.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/periodic-effects",
+      "magic/area-of-effect"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJGROUP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "A projectile can be limited to creatures of a given kind, and can apply a different spell to creatures that do not match.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/area-of-effect"
+    ]
+  },
+  {
+    "id": "EV-GJS-PROJSTATIC",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/projectiles.md",
+    "accessed": "2026-12-22",
+    "claim": "Spells that need a touch or an aimed hit make a to-hit roll. A natural 1 misses, and armor and shield are ignored.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/ranged-combat",
+      "magic/spell-projectiles"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTTIME",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "Casting time is in tenths of a round. After modifiers it is limited to the range 0 to 10. One unit is 9 ticks, or 0.6 seconds.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/casting-time"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTMOD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "A casting speed bonus is subtracted from casting time and a penalty is added. Slowed casters take longer by 2.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/casting-time"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTCAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "An effect can instead limit casting time to a maximum value. Casting speed bonuses are then not applied.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Reported as unused by the spells and items of BG2:EE.",
+    "topics": [
+      "magic/casting-time"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTLEVEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "A spell can have different versions for different caster levels, each with its own casting time. The highest version the caster's level has reached is used.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/caster-level",
+      "magic/casting-time"
+    ]
+  },
+  {
+    "id": "EV-GJS-AURA",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "After starting a spell, a caster must wait 100 ticks, about 6.7 seconds, before starting another. An order given sooner waits and is not lost.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/casting-time",
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-AURACLEAN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "Improved Alacrity removes the wait between spells.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-AURASCRIPT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-time.md",
+    "accessed": "2026-12-22",
+    "claim": "Spells released by scripts, sequencers or other effects need no casting time and do not start the wait.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/sequencers",
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISRUPT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "Damage taken while casting can interrupt the spell. In original BG2 any damage does. The Enhanced Editions let game data choose between always and several kinds of check.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/combat-interruptions",
+      "magic/casting-interruption"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISRUPTCHECKS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "The Enhanced Edition checks compare 1d20 minus 1, in some variants with a constitution bonus, against spell level plus either the damage taken or 15. The spell is lost when the roll is lower.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Which variant BG2:EE uses by default is not established here.",
+    "topics": [
+      "magic/casting-interruption"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISRUPTSLOT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "An interrupted spell is used up. The memorized copy is spent when casting starts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/casting-interruption",
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISRUPTMSG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "An interrupted party caster gets a \"disrupted\" message and other casters a \"failed\" message.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/combat-feedback",
+      "magic/casting-interruption"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTDEADTARGET",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "A spell aimed at a creature that dies during casting fails, unless the spell is meant for corpses.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/casting-interruption",
+      "magic/spell-targeting"
+    ]
+  },
+  {
+    "id": "EV-GJS-SPELLFAIL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-disruption.md",
+    "accessed": "2026-12-22",
+    "claim": "Deafness adds a 50% chance of spell failure.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTSTAGES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "A caster walks into range and line of sight, faces the target, waits if a spell was cast recently, casts for the casting time, and then releases the spell.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTABORT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "A cast order is dropped if the caster cannot act or the target is invisible or hidden. If only distance or a wall is in the way, the caster walks closer instead.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-targeting",
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-CASTMODAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "Starting a spell ends an active mode such as stealth or bard song.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spellcasting-state-machine"
+    ]
+  },
+  {
+    "id": "EV-GJS-MEMSLOTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "Known spells, slots for each spell level and memorized copies are separate. A copy is either ready or spent, and rest makes spent copies ready.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-SORCERER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "Sorcerers memorize nothing. Any known spell of a level can be cast while that level has uses left, and all spells of a level share those uses.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVESCHOOL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellcasting.md",
+    "accessed": "2026-12-22",
+    "claim": "Save bonuses can apply to one spell school only, by adding, setting or scaling the roll.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/saving-throws"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMESTOP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/time-stop.md",
+    "accessed": "2026-12-22",
+    "claim": "During time stop only the creature that owns it can act or move. Creatures with immunity to time stop also act freely.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/time-stop"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMESTOPHALF",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/time-stop.md",
+    "accessed": "2026-12-22",
+    "claim": "Time stop lasts for half the duration given in the spell: a listed 36 seconds gives 18 seconds, or 3 rounds. IESDP reports the same.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/time-stop"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMESTOPREPLACE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/time-stop.md",
+    "accessed": "2026-12-22",
+    "claim": "Only one time stop exists at a time. A new one replaces the current owner and end time, even if that makes it shorter.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/time-stop"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMESTOPCLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/time-stop.md",
+    "accessed": "2026-12-22",
+    "claim": "The game clock and effect durations keep running during time stop. Ordinary projectiles stand still in the air.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-time",
+      "magic/time-stop"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMESTOPHIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/time-stop.md",
+    "accessed": "2026-12-22",
+    "claim": "Attacks against creatures frozen by time stop hit automatically.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/attack-resolution",
+      "magic/time-stop"
+    ]
+  },
+  {
+    "id": "EV-GJS-LEARN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellbook-and-learning.md",
+    "accessed": "2026-12-22",
+    "claim": "Learning a spell from a scroll can fail. A d100 roll must not exceed a chance set by intelligence. In GemRB, specialists add 15 to the roll for their own school and subtract 15 for others. On the easier difficulty settings learning always succeeds.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "This makes a specialist's own school harder to learn, which is the opposite of what one would expect. It may be a mistake in GemRB. Test it in BG2:EE.",
+    "topics": [
+      "characters/ability-scores",
+      "magic/spell-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-LEARNXP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellbook-and-learning.md",
+    "accessed": "2026-12-22",
+    "claim": "Learning a spell gives experience that depends on the spell's level. A spell already known cannot be learned again.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/experience-and-leveling",
+      "magic/spell-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SPECIALSLOT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellbook-and-learning.md",
+    "accessed": "2026-12-22",
+    "claim": "Specialist mages get one more slot for each spell level they can cast.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-MEMFULL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellbook-and-learning.md",
+    "accessed": "2026-12-22",
+    "claim": "Memorizing is refused when all slots of a level are taken.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAINSPELL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spellbook-and-learning.md",
+    "accessed": "2026-12-22",
+    "claim": "An effect that drains spells takes ready copies of the highest spell level first.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGECHANCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "A caster with a wild magic modifier surges when a d100 roll is 5 or less. Casters without one never surge, unless an effect forces a surge check. A forced check ignores the limit of 5, so every roll counts. The same roll also decides the outcome.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGEROLL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "The outcome number is the d100 result that caused the surge, plus the wild magic modifier, plus caster level. There is no second roll. At 100 or more, or at 0 or less, the spell works normally.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGELEVEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "Because an ordinary surge has a roll of 1 to 5 and caster level is added, higher-level casters surge less often. With a modifier of 5, a level 93 caster surges only on a roll of 1, and from level 94 never.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Follows from the reported formula and needs confirming.",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGEFORCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "A one-time forced surge is used up by the next spell cast.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGESHIELD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "A chaos shield prevents surges, one for each charge, until its charges run out.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGEEXEMPT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "High-level abilities and spells that set up contingencies, sequencers and familiars never surge.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies",
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SURGEFAIL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/wild-surge.md",
+    "accessed": "2026-12-22",
+    "claim": "Some surge outcomes make the spell fail without effect.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/wild-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVESPEED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Walking speed depends on the creature's movement rate or its animation type, and is lowered by carried weight.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/encumbrance",
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEISO",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Distances are measured on the ground, not the screen. One foot is 16 pixels across but 12 pixels up or down.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/coordinate-systems",
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEBLOCKEDGOAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "If the chosen point cannot be stood on, the creature goes to the nearest suitable point.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/pathfinding"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVENOROUTE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "If no route exists, the creature does not move and the order ends.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/pathfinding"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVESIZE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Larger creatures need wider gaps than small ones.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/collision",
+      "simulation/pathfinding"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEDOOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "A closed door blocks a route until it opens.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/pathfinding",
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEBUMP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "A moving party member can push an idle friendly creature aside outside combat. The pushed creature later tries to return to its place.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/collision",
+      "simulation/personal-space"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEBUMPNOT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Creatures that are moving, or are not friendly, are not pushed. The mover waits or finds another way.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/collision"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVECORPSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Dead creatures never block movement.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/collision"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVEREORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "A new move order replaces the current one at once. Ordering a creature to where it already stands ends the movement.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-MOVERUN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Running in the BG2 games changes only the animation, not the speed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/movement"
+    ]
+  },
+  {
+    "id": "EV-GJS-FORMATION",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "A group order gives each member a place in the chosen formation, turned toward the direction of travel. The player keeps five formations ready to pick from.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/formations"
+    ]
+  },
+  {
+    "id": "EV-GJS-FORMATIONBLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "If a member's formation place cannot be reached, a nearby reachable place is used.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/formations"
+    ]
+  },
+  {
+    "id": "EV-GJS-SPACE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "Distance between two creatures for attacks and scripts is measured between the edges of their circles, not their centres, and is never below zero.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/personal-space"
+    ]
+  },
+  {
+    "id": "EV-GJS-LOS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/movement-and-pathfinding.md",
+    "accessed": "2026-12-22",
+    "claim": "A line of sight is blocked by walls and closed doors that are not see-through. A door you can see through blocks movement only.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/line-of-sight"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOOROPENUNLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "Opening a locked door also unlocks it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORCLOSEBLOCKED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "A door does not close while a creature stands in the way, except sliding doors and doors forced by a script.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOOROPENPUSH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "Creatures standing where a door opens are moved aside.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "A character must be close to a door to use it and walks there first when farther away. Using a door ends stealth and other modes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The mode change was reported for script actions.",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORKEYUSED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "Some doors use up their key when it is used.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORPICKOPEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "Trying to pick the lock of a door that is already open does nothing.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORSECRET",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "An undiscovered secret door cannot be selected or used, and hides whatever lies under it from the pointer. It is found when the searcher's skill is greater than its difficulty.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORAUTO",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "Doors do not close by themselves. Only a creature, the player or a script changes them.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-DOORPRIORITY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/doors.md",
+    "accessed": "2026-12-22",
+    "claim": "When a door and another object share a place under the pointer, creatures come first and doors come before exits and piles.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/mouse-interactions",
+      "world/doors"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTBLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "Resting is refused when enemies are near, when the party is scattered, when a member is not under control, or where the area does not allow it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTRANGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "GemRB refuses rest if a member is more than 400 pixels from the leader or a hostile creature is within 400 pixels, and also during combat.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTHEALFIELD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "Resting outdoors heals 1 hit point for 8 hours. An inn heals 1, 2, 3 or 4 points depending on the room, cheapest first.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTSPELLS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "A full rest of 8 hours makes all memorized spells ready, recharges items that recharge daily, and removes fatigue and intoxication.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-memorization",
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTPARTIAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "An interrupted rest does not restore spells or fatigue. It still heals in proportion to the hours slept, at least 1 point if any time was slept.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTHEALCAST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "With the matching option on, healing spells are cast on injured members during rest, the most injured first, and rest repeats until everyone is healed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTDREAM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "A rest can show a dream and may grant an ability that depends on reputation, tied to the story chapter.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTPAYFIRST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/party-rest.md",
+    "accessed": "2026-12-22",
+    "claim": "An inn takes payment before the rest begins.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTINT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/rest-encounters.md",
+    "accessed": "2026-12-22",
+    "claim": "An area can define creatures that interrupt rest, with separate chances for day and night. The day chance applies from 07:00 to 20:59.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/encounters",
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTINTONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/rest-encounters.md",
+    "accessed": "2026-12-22",
+    "claim": "GemRB tests for interruption once for each rest. At a chance of 30%, a rest is interrupted 30% of the time.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/encounters",
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTINTPOWER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/rest-encounters.md",
+    "accessed": "2026-12-22",
+    "claim": "The number of interrupting creatures depends on the total level of the living party members, the area's difficulty value and an upper limit.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/encounters"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTINTSCRIPT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/rest-encounters.md",
+    "accessed": "2026-12-22",
+    "claim": "Scripts can change an area's interruption chances during play.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/encounters"
+    ]
+  },
+  {
+    "id": "EV-GJS-FOGSTATES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/fog-of-war.md",
+    "accessed": "2026-12-22",
+    "claim": "Each part of an area is unexplored, explored but not currently seen, or currently seen. Exploration is remembered in saved games.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/fog-of-war-rendering",
+      "world/exploration",
+      "world/fog-of-war"
+    ]
+  },
+  {
+    "id": "EV-GJS-FOGCELL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/fog-of-war.md",
+    "accessed": "2026-12-22",
+    "claim": "Fog is tracked in squares of 32 by 32 pixels.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/fog-of-war-rendering",
+      "world/fog-of-war"
+    ]
+  },
+  {
+    "id": "EV-GJS-FOGCREATURE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/fog-of-war.md",
+    "accessed": "2026-12-22",
+    "claim": "Creatures outside current sight are not shown, although remembered terrain is.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/fog-of-war",
+      "world/visibility"
+    ]
+  },
+  {
+    "id": "EV-GJS-FOGRANGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/fog-of-war.md",
+    "accessed": "2026-12-22",
+    "claim": "Each party member reveals the area around itself up to its sight range, usually 28 in GemRB units, unless walls block the view. Blindness lowers this to 2.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/fog-of-war",
+      "world/visibility"
+    ]
+  },
+  {
+    "id": "EV-GJS-FOGAUTOPAUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/fog-of-war.md",
+    "accessed": "2026-12-22",
+    "claim": "The game can pause automatically when an enemy comes into sight.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume",
+      "world/visibility"
+    ]
+  },
+  {
+    "id": "EV-GJS-EXPLOREXP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/exploration.md",
+    "accessed": "2026-12-22",
+    "claim": "Exploring an area gives no experience.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/exploration"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPNOTE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/exploration.md",
+    "accessed": "2026-12-22",
+    "claim": "The player can place a note at a point on the area map with a text and one of nine colours. A new note at the same point replaces the old one.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/area-map"
+    ]
+  },
+  {
+    "id": "EV-GJS-EXITRULE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/exploration.md",
+    "accessed": "2026-12-22",
+    "claim": "To leave through an exit, all living party members who can move must be in the area and near the character at the exit, within 400 pixels in GemRB.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/area-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRAVELTIME",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/exploration.md",
+    "accessed": "2026-12-22",
+    "claim": "Travel between areas on the world map takes game time according to distance, and can be interrupted by an encounter.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/travel"
+    ]
+  },
+  {
+    "id": "EV-GJS-TICKORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "In each tick of GemRB, effects are updated first, then projectiles, then the clock advances, and then scripts and actions run.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/actor-update-order",
+      "simulation/event-ordering"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKHOURS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "Day lasts from 06:00 through 20:59. Dusk and dawn colours apply around the change, and night colours from 23:00 to 01:59.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-time",
+      "world/day-night-cycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKHOUREVENT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "When a new hour starts, the weather may change and items with a limited life can expire. Music changes between day and night.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/day-night-cycle",
+      "world/weather"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKSTART",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "A new BG2:EE game starts at 07:00.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-time"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKSAVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "Saved games store the game clock in whole seconds, so up to 14 ticks are lost on saving.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-time",
+      "simulation/save-load-state"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKFPS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "Raising the frame-rate setting makes the whole game run faster. At the default of 30 it runs 15 ticks per second.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/simulation-clock"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLOCKNOCATCHUP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "If the computer is slow, missed ticks are not made up later: the game slows down.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/simulation-clock"
+    ]
+  },
+  {
+    "id": "EV-GJS-FADEBLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/clocks.md",
+    "accessed": "2026-12-22",
+    "claim": "The world stands still while the screen fades or shakes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/simulation-clock"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTPILE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/containers.md",
+    "accessed": "2026-12-22",
+    "claim": "Items on the ground are held in a pile, which works as a container without a lock.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/containers",
+      "world/containers"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTBASH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/containers.md",
+    "accessed": "2026-12-22",
+    "claim": "Forcing a container open compares 1d10 plus a strength bonus with its lock difficulty. Difficulty 100 can never be forced.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/containers"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTRANDOM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/containers.md",
+    "accessed": "2026-12-22",
+    "claim": "Some container contents are picked at random from treasure tables when the area is first loaded.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/containers",
+      "world/containers"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTLIMIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/containers.md",
+    "accessed": "2026-12-22",
+    "claim": "Containers have no limit on the number or weight of items.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Bags are a separate kind of item and do have a capacity.",
+    "topics": [
+      "world/containers"
+    ]
+  },
+  {
+    "id": "EV-GJS-QUICKLOOT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/containers.md",
+    "accessed": "2026-12-22",
+    "claim": "BG2:EE has a quick-loot view that lists items from ground piles near the selected character.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/containers",
+      "ui/action-bar"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEFREEZE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "While paused, game time, scripts, effects, movement, projectiles and weather do not advance.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEORDERS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "The player can give orders while the game is paused. They are carried out after it resumes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Follows from the reported freezing of actions. Confirm in play.",
+    "topics": [
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEREFUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "The player cannot pause during a cutscene or a conversation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEDIALOG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB the end of a conversation clears an earlier pause.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-state-machine",
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSESCREENS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "Opening the inventory, journal, record or spellbook screens pauses the game, and closing them restores the earlier state. Shops pause too.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume",
+      "ui/inventory-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEGREY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "In the Enhanced Editions the scenery turns grey while paused, but creatures keep their colours.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume",
+      "rendering/animation-timing"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEAUTO",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "Automatic pause can be set for: weapon unusable, attacked, hit, badly wounded, dead, target gone, end of round, enemy sighted, spell cast and trap found.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-PAUSEAUTOENEMY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/pause.md",
+    "accessed": "2026-12-22",
+    "claim": "Automatic pause on seeing an enemy happens only when no enemy was in view before, and once for each enemy.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMERLOCAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/script-timers.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature's own numbered timer is not kept in saved games. A deadline kept in a variable is.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/global-and-local-variables"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMERONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/script-timers.md",
+    "accessed": "2026-12-22",
+    "claim": "A numbered timer reports that it has expired only once. A variable deadline keeps reporting it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/global-and-local-variables"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMEREDGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/script-timers.md",
+    "accessed": "2026-12-22",
+    "claim": "At exactly the deadline tick a numbered timer counts as expired, while a variable deadline is neither expired nor unexpired until the next tick.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/global-and-local-variables"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMERRESTART",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/script-timers.md",
+    "accessed": "2026-12-22",
+    "claim": "Starting a timer again with the same number replaces it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/global-and-local-variables"
+    ]
+  },
+  {
+    "id": "EV-GJS-CHARGES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "When its last charge is used, an item is kept, destroyed with or without a sound, or kept until recharged by rest, as its own data says.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-charges"
+    ]
+  },
+  {
+    "id": "EV-GJS-RECHARGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Only items marked for it recharge during rest.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-charges",
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-INVFULL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "When the backpack is full an item cannot be placed there. Weight never prevents picking up an item.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/inventory-state",
+      "ui/inventory-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-STACKSWAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Dropping an item on a full stack swaps the two instead of merging.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/inventory-state"
+    ]
+  },
+  {
+    "id": "EV-GJS-TWOHAND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "A two-handed weapon cannot be used while the off hand is occupied, and cannot go into the off hand.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/dual-wielding",
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAGICWEAPON",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "A weapon created by a spell takes the place of the wielded weapon while it lasts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-AMMO",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "A launcher uses ammunition from the quiver that matches its type.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/ranged-combat",
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-EQUIPEFFECTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Effects of worn items begin when the item is equipped and end when it is removed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-lifecycle",
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "The game refuses to take off a cursed item once it is equipped.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-restrictions"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIMEDITEM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Some items exist for a limited number of days and then disappear or turn into another item. This is checked when the hour changes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-charges"
+    ]
+  },
+  {
+    "id": "EV-GJS-LOREID",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "An item with a lore requirement of zero is always identified. Otherwise a character with enough lore identifies it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/ability-scores",
+      "inventory/item-identification"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELLDEPREC",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "A shop pays a percentage of an item's value. For each one it already has, a step set for that shop is subtracted from the percentage, but it never falls below 20%. Gems, rings and amulets are not affected.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-BUYREP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "Shop prices charged to the party depend on reputation and on charisma.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/reputation",
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELLREP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "The price a shop pays the party is reported without any reputation or charisma adjustment.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Read from a summary only. Weakly supported.",
+    "topics": [
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-PRICEMIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "An item that has a value never costs less than 1 gold.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-PRICEEX",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "Percentages are combined first and the final price is rounded down.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-STEALSELL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "Shops can refuse stolen goods, critical items and kinds of items they do not deal in.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/trading"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRINK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "An inn refuses to serve a character whose intoxication is over 80. A drink adds to intoxication and can bring out a rumour.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/trading"
+    ]
+  },
+  {
+    "id": "EV-GJS-REPMAX",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "At reputation 1 or 2 BG2:EE shops charge ten times the normal price.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/reputation",
+      "inventory/pricing"
+    ]
+  },
+  {
+    "id": "EV-GJS-TEMPLERAISE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "In temples the price of Raise Dead rises with the level of the dead character. Resurrection costs 150% of that.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/death-and-resurrection",
+      "inventory/trading"
+    ]
+  },
+  {
+    "id": "EV-GJS-DONATE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/commerce.md",
+    "accessed": "2026-12-22",
+    "claim": "A larger temple donation gives a better chance of hearing a rumour, up to 100%.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/trading"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISPELWEAPON",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A dispel can also remove a weapon created by magic.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/dispel-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-DISPELROLLEACH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A dispel makes its check separately for each effect that can be dispelled.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/dispel-magic"
+    ]
+  },
+  {
+    "id": "EV-GJS-SPELLTRAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A spell trap absorbs incoming spells up to a total number of spell levels and restores one spent spell of the absorbed level to its owner.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-trap"
+    ]
+  },
+  {
+    "id": "EV-GJS-BOUNCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A reflected spell goes back to its caster and affects that caster instead.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-deflection",
+      "magic/spell-turning"
+    ]
+  },
+  {
+    "id": "EV-GJS-BOUNCEKIND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Some reflection effects cover only one named kind of projectile.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-deflection",
+      "magic/spell-turning"
+    ]
+  },
+  {
+    "id": "EV-GJS-MIRRORIMAGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Mirror Image creates 2 images plus one for each 3 caster levels, up to 8.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/damage-calculation"
+    ]
+  },
+  {
+    "id": "EV-GJS-IMMSPELL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature can be immune to one named spell. All effects of that spell are then ignored.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-immunities",
+      "magic/spell-immunity"
+    ]
+  },
+  {
+    "id": "EV-GJS-IMMORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Immunity to a spell is decided for the spell as a whole, before magic resistance and saves are checked for each effect.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-immunity",
+      "magic/spell-protection-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTEDIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A contingency stores chosen spells and a condition, and releases them when the condition is met. A creature can hold only one contingency from the same spell.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTROUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Conditions are tested once a round for some contingency kinds and continuously for others.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A contingency is used up when it releases its spells.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEQONE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature can have only one sequencer of a kind ready at a time. Making another is refused.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/sequencers"
+    ]
+  },
+  {
+    "id": "EV-GJS-FIREWHEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Effects like Fire Shield use the same kind of condition as a contingency but are not used up: they answer every time the condition is met while they last.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/conditional-effects",
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTCONDS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Conditions include: being hit, being attacked, taking damage, seeing an enemy, an enemy within a given distance, being helpless or poisoned, and hit points below one half, one quarter or one tenth of the maximum.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTSPEND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Memorized spells placed in a contingency or sequencer are spent when it is set up.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies",
+      "magic/sequencers"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTCAST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Stored spells are released together, at once and without casting time. They cannot be interrupted.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies",
+      "magic/sequencers"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTFAR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "A contingency that answers a hit checks that the attacker is within the spell's range. A spell out of range fails with a message.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/contingencies"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTMAX",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "The data format has room for four stored spells.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The limit for each named spell is set by the game's data and was not recorded.",
+    "topics": [
+      "magic/contingencies",
+      "magic/sequencers"
+    ]
+  },
+  {
+    "id": "EV-GJS-IMMEFFECT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Immunity to one kind of effect blocks only that kind. Other effects of the same spell still apply.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-immunities"
+    ]
+  },
+  {
+    "id": "EV-GJS-IMMMESSAGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "An effect can silence one chosen message without blocking the effect that causes it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-immunities"
+    ]
+  },
+  {
+    "id": "EV-GJS-GLOBEOWN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-protection.md",
+    "accessed": "2026-12-22",
+    "claim": "Protection from spell levels never blocks the protected creature's own spells.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-immunity",
+      "magic/spell-protection-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-GLOBEPIERCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-protection.md",
+    "accessed": "2026-12-22",
+    "claim": "Spells made to strip magical protections pass through protections with a limited number of levels, but not through a minor globe.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-deflection",
+      "magic/spell-immunity",
+      "magic/spell-protection-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-GLOBEDRAIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-protection.md",
+    "accessed": "2026-12-22",
+    "claim": "Absorbing a spell subtracts its level from every limited-level protection on the creature, not only from the one that matched.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-deflection",
+      "magic/spell-protection-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-GLOBELISTED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/spell-protection.md",
+    "accessed": "2026-12-22",
+    "claim": "A globe names each protected level separately. Levels it does not name are not affected.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-immunity"
+    ]
+  },
+  {
+    "id": "EV-GJS-EQUIPTWICE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/equipment-effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Two worn copies of the same item both apply their effects.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-stacking",
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-EQUIPLEVEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/equipment-effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Effects of worn items count as cast at level 10 where a level matters.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/equipment-slots",
+      "magic/caster-level"
+    ]
+  },
+  {
+    "id": "EV-GJS-EQUIPREMOVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/equipment-effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Taking off an item ends only the effects that came from that item's slot.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-removal",
+      "inventory/equipment-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-RNGONE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/random-draws.md",
+    "accessed": "2026-12-22",
+    "claim": "GemRB takes all random numbers from one shared sequence seeded from the clock at start-up, so every extra roll changes later results.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "A GemRB design choice. Not evidence of original behaviour.",
+    "topics": [
+      "gameplay/random-number-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-RNGLUCKY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/runtime/random-draws.md",
+    "accessed": "2026-12-22",
+    "claim": "Whole-number rolls are uniform over their range, including both ends.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/dice-and-probability",
+      "gameplay/random-number-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGFIRST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "A conversation opens at the first starting line, in a fixed order, whose condition is true. If none is true, there is no conversation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-state-machine",
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGNOCOND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "A starting line without a condition is always allowed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGREPLY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "A reply can have a condition, player text, script actions and a journal entry. It either leads to another line, possibly in another conversation file, or ends the conversation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-state-machine",
+      "dialogue/response-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGLATE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "Actions attached to a reply are queued and may still be running after the conversation window closes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-actions"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGJOURNAL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "The journal entry of a reply is added when the reply is chosen, before its actions run.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates",
+      "dialogue/response-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-DLGFREEZE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/dialog.md",
+    "accessed": "2026-12-22",
+    "claim": "Conversations in BG2:EE stop the game world while they are open.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Read from settings stored in the conversation files, not from play.",
+    "topics": [
+      "dialogue/dialogue-state-machine",
+      "gameplay/pause-and-resume"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNSECTIONS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "The BG2 journal keeps open quests, finished quests, general entries and the player's own notes apart.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates",
+      "ui/journal"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNDUP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "Adding a text that is already in the same section changes nothing.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNMOVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "Adding a known text to another section moves the existing entry and updates its time and chapter.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates",
+      "ui/journal"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNSTAMP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "Each entry records the game time and chapter in which it was added.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates",
+      "ui/journal"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNMSG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "The player sees a message when a new entry is added, but not when an entry only moves.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/journal-updates",
+      "ui/combat-log"
+    ]
+  },
+  {
+    "id": "EV-GJS-JRNGROUP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/journal.md",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB, finishing a quest entry that has a group removes the other entries of that group.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "A GemRB extension.",
+    "topics": [
+      "dialogue/journal-updates"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "Each creature carries out its queued actions one at a time, in the order they were given.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTLONG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "Actions such as walking or attacking last until they are finished and hold back the actions behind them.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTINSTANT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "Some script actions take effect at once when nothing else is queued. Behind other actions they wait their turn.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution",
+      "ai/script-execution"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTSLEEP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "A sleeping creature drops most actions instead of carrying them out.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution",
+      "ai/action-interruption"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTDEAD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "A dead creature carries out no actions, apart from a few that are allowed for it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution",
+      "ai/action-interruption"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTOTHER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/action-queue.md",
+    "accessed": "2026-12-22",
+    "claim": "A script can give an action to another creature. If that creature does not exist, nothing happens.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/action-execution"
+    ]
+  },
+  {
+    "id": "EV-GJS-BANTER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/banter.md",
+    "accessed": "2026-12-22",
+    "claim": "Party members can start conversations or short remarks with each other. This needs at least two members and does not happen in combat, in a cutscene or during a conversation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-BANTERCUSTOM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/banter.md",
+    "accessed": "2026-12-22",
+    "claim": "Characters made by the player never take part in banter.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-BANTERSCRIPT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/banter.md",
+    "accessed": "2026-12-22",
+    "claim": "Scripts can hold back banter for a time.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREACOMMENT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/banter.md",
+    "accessed": "2026-12-22",
+    "claim": "Every 40 seconds outside combat there is a 16% chance that a member comments on the surroundings, according to the kind of area and time of day.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-BORED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/banter.md",
+    "accessed": "2026-12-22",
+    "claim": "Members complain after the party has been idle for some time. The delay can be set, and zero turns it off.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/dialogue-triggers"
+    ]
+  },
+  {
+    "id": "EV-GJS-RESTINTHOUR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/rest-encounters.md",
+    "accessed": "2026-12-22",
+    "claim": "Community format documentation labels the interruption chances as chances for each hour. With a separate test every hour, 30% would interrupt about 94% of 8-hour rests.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Second-hand: taken from a description of the labels used by IESDP and a resource editor.",
+    "topics": [
+      "world/encounters",
+      "world/resting"
+    ]
+  },
+  {
+    "id": "EV-GJS-CRITMULT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/item-icons-and-trade.md",
+    "accessed": "2026-12-22",
+    "claim": "A weapon scores a critical hit on a natural 20 and doubles its damage, unless the data for its weapon type says otherwise.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/critical-hits",
+      "combat/damage-calculation"
+    ]
   }
 ]

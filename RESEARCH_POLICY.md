@@ -53,8 +53,11 @@ If you meet another such source, stop reading, add it here and to
 | Game installation | Outside the repository | Proprietary files |
 | Private notes | `.private/` (ignored by Git) | Screenshots, saves, raw logs |
 | Research record | `research/`, `scenarios/` | Original observations and test designs |
+| Writing packet | Outside the repository | Neutral facts for specification writers |
 | Publishable specs | `specs/`, `fixtures/synthetic/` | Independent descriptions only |
 | Future engine | A different repository | Receives `specs/` and fixtures only |
+
+[CLEAN_ROOM.md](CLEAN_ROOM.md) keeps readers of GPL code and writers of specifications apart.
 
 Rule values such as a numeric bonus are stated where a mechanic needs them, preferably
 as a formula. Do not reproduce whole game data tables.

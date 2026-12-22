@@ -10,6 +10,7 @@ Individual claims are in [research/evidence/public-sources.json](research/eviden
 | [Infinity Engine Structures Description Project](https://gibberlings3.github.io/iesdp/) | None declared in the repository | reviewed in part | Community documentation. Shares contributors with GemRB. Some pages contain fragments that look decompiled; those are excluded. |
 | [GemRB source code](https://github.com/gemrb/gemrb) | GPL-2.0-or-later | reviewed in part | A comparison implementation, not ground truth. Some comments rely on reverse engineering. |
 | [GemRB written documentation (gemrb/docs/en)](https://github.com/gemrb/gemrb/tree/master/gemrb/docs/en) | GPL-2.0-or-later | reviewed | The project itself describes these documents as old and very specific. Many describe GemRB extensions rather than original behaviour. |
+| [GemRB.js mechanics documentation](https://github.com/lipstick-turtleback/grb-js) | GPL-2.0-or-later | reviewed in part | Describes a JavaScript port of GemRB and follows its code closely, so it is not independent of GemRB. Clean-room readers only. |
 | [Beamdog Forums: Luck, what it is and how it works](https://forums.beamdog.com/discussion/61569/luck-what-it-is-and-how-it-works) | Copyright of the authors | reviewed in part | Player tests without recorded protocols. One contributor cites engine internals; those posts are excluded. |
 | [Beamdog Forums: Attack Roll](https://forums.beamdog.com/discussion/comment/583423) | Copyright of the authors | reviewed | A few combat-log lines from BG2:EE 1.2 on iPad. |
 | [Beamdog Forums: Old timer newbie tips](https://forums.beamdog.com/discussion/comment/427321) | Copyright of the authors | reviewed in part | Player advice without test data. |
@@ -31,5 +32,5 @@ All were accessed on 2026-12-22. Revisions are pinned in the registry.
 
 ## Not independent of each other
 
-GemRB and IESDP share contributors and cite each other. Where they agree, treat that as
-one source, not two.
+GemRB.js is a port of GemRB and repeats its behaviour. GemRB and IESDP share contributors and cite each other. Where they agree, treat that as
+one source, not several.

@@ -3,7 +3,7 @@
   "title": "Evidence record",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "level", "sourceId", "locator", "accessed", "claim", "gameVersions", "provenanceRisk"],
+  "required": ["id", "level", "sourceId", "locator", "accessed", "claim", "gameVersions", "provenanceRisk", "topics"],
   "properties": {
     "id": { "type": "string", "pattern": "^EV-[A-Z0-9]+(-[A-Z0-9]+)*$" },
     "level": { "enum": ["E0", "E1", "E2", "E3", "E4", "E5"] },
@@ -13,6 +13,7 @@
     "claim": { "type": "string", "minLength": 10 },
     "gameVersions": { "type": "string", "minLength": 1 },
     "provenanceRisk": { "enum": ["none", "re-derived"] },
+    "topics": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z-]+(/[a-z0-9-]+)+$" } },
     "caveats": { "type": "string" },
     "experimentIds": { "type": "array", "items": { "type": "string" } }
   }

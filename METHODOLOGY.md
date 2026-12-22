@@ -13,7 +13,8 @@ nothing about how a new engine should be built.
 6. Build synthetic fixtures; run the experiment if a game is available.
 7. Record exactly what was seen, then repeat at boundary values.
 8. Compare with reference implementations.
-9. Update the spec, its evidence, confidence and unresolved questions.
+9. Update the evidence, then have a clean writer update the spec, its confidence and its
+   unresolved questions (see [CLEAN_ROOM.md](CLEAN_ROOM.md)).
 
 ## Evidence levels
 

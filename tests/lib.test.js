@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { findCodeNames } from '../tools/lib/leaks.js';
 import { parseJsonl } from '../tools/lib/project.js';
 import { validate } from '../tools/lib/schema.js';
 import { isSpec, parseSpec, specIdFor } from '../tools/lib/spec.js';
@@ -48,4 +49,9 @@ test('Wilson interval matches published reference values', () => {
 
 test('tally groups equal values', () => {
   assert.deepEqual(tally([{ d: 5 }, { d: 6 }, { d: 5 }]), [{ value: { d: 5 }, count: 2 }, { value: { d: 6 }, count: 1 }]);
+});
+
+test('code names are found, ordinary rule text is not', () => {
+  assert.deepEqual(findCodeNames('IE_HITPOINTS, fx_damage, Actor::Die, Map.cpp and GetStat(x)').length, 5);
+  assert.deepEqual(findCodeNames('THAC0 is 20 (see COMBAT-THAC0-001, EV-GEMRB-TOHIT). BG2:EE uses max(1, damage).'), []);
 });
