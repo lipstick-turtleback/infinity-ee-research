@@ -1,0 +1,1705 @@
+{
+  "specifications": {
+    "total": 215,
+    "researched": 0,
+    "observed": 0,
+    "verified": 0
+  },
+  "byStatus": {
+    "NOT_RESEARCHED": 215,
+    "HYPOTHESIS": 0,
+    "DOCUMENTED": 0,
+    "OBSERVED": 0,
+    "EXPERIMENTALLY_VERIFIED": 0,
+    "CONTRADICTED": 0,
+    "VERSION_DEPENDENT": 0
+  },
+  "bySubsystem": {
+    "ai": {
+      "total": 11,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "characters": {
+      "total": 18,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "combat": {
+      "total": 26,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "dialogue": {
+      "total": 6,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "effects": {
+      "total": 14,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "gameplay": {
+      "total": 8,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "inventory": {
+      "total": 11,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "magic": {
+      "total": 22,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "quirks": {
+      "total": 10,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "rendering": {
+      "total": 18,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "simulation": {
+      "total": 12,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "ui": {
+      "total": 45,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    },
+    "world": {
+      "total": 14,
+      "researched": 0,
+      "observed": 0,
+      "verified": 0
+    }
+  },
+  "experiments": {
+    "designed": 20,
+    "executed": 0
+  },
+  "openContradictions": [
+    {
+      "file": "research/contradictions/CON-001.md",
+      "title": "CON-001: Does meeting the target number hit?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-002.md",
+      "title": "CON-002: Can luck cause critical hits or misses?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-003.md",
+      "title": "CON-003: Do high proficiency ranks improve weapon speed?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-004.md",
+      "title": "CON-004: What limits attacks per round under haste?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-005.md",
+      "title": "CON-005: How long is a combat round?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-006.md",
+      "title": "CON-006: Do bonuses against a creature type stack?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-007.md",
+      "title": "CON-007: Which wins when critical ranges overlap?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-008.md",
+      "title": "CON-008: Which table column gives sneak attack dice?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-009.md",
+      "title": "CON-009: Do physical speed bonuses combine with haste?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-010.md",
+      "title": "CON-010: Does invisibility protect the defender?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-011.md",
+      "title": "CON-011: How often does the off hand attack?",
+      "open": true
+    },
+    {
+      "file": "research/contradictions/CON-012.md",
+      "title": "CON-012: Is there a minimum chance to dispel?",
+      "open": true
+    }
+  ],
+  "unresolvedFiles": [
+    "research/unresolved/UNR-001-unarmed-adjustment.md"
+  ],
+  "nextExperiments": [
+    {
+      "id": "COMBAT-THAC0-001",
+      "title": "Does exactly meeting the target number hit?"
+    },
+    {
+      "id": "COMBAT-DAMAGE-001",
+      "title": "How is damage rounded after percentage resistance?"
+    },
+    {
+      "id": "COMBAT-LUCK-001",
+      "title": "Does luck change critical hits and misses?"
+    },
+    {
+      "id": "COMBAT-ROUND-001",
+      "title": "How long is a combat round?"
+    },
+    {
+      "id": "COMBAT-OFFHAND-001",
+      "title": "How often does the off hand attack?"
+    }
+  ],
+  "nextSpecs": [
+    "specs/combat/combat-state-machine.md",
+    "specs/effects/effect-stacking.md",
+    "specs/magic/spell-protection-order.md",
+    "specs/ui/selection-model.md",
+    "specs/ui/command-dispatch.md",
+    "specs/ui/targeting-mode.md",
+    "specs/ui/action-bar.md",
+    "specs/inventory/inventory-state.md"
+  ],
+  "specs": [
+    {
+      "file": "specs/ai/action-execution.md",
+      "title": "Action execution",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/action-interruption.md",
+      "title": "Action interruption",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/enemy-ai.md",
+      "title": "Enemy AI",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/global-and-local-variables.md",
+      "title": "Global and local variables",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/hostility.md",
+      "title": "Hostility",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/party-ai.md",
+      "title": "Party AI",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/perception.md",
+      "title": "Perception",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/script-execution.md",
+      "title": "Script execution",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/script-priority.md",
+      "title": "Script priority",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/target-selection.md",
+      "title": "Target selection",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ai/trigger-evaluation.md",
+      "title": "Trigger evaluation",
+      "subsystem": "ai",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/ability-scores.md",
+      "title": "Ability scores",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/alignment.md",
+      "title": "Alignment",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/classes.md",
+      "title": "Classes",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/death-and-resurrection.md",
+      "title": "Death and resurrection",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/derived-stats.md",
+      "title": "Derived stats",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/dual-classing.md",
+      "title": "Dual classing",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/encumbrance.md",
+      "title": "Encumbrance",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/experience-and-leveling.md",
+      "title": "Experience and leveling",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/fatigue.md",
+      "title": "Fatigue",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/kits.md",
+      "title": "Kits",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/morale.md",
+      "title": "Morale",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/multiclassing.md",
+      "title": "Multiclassing",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/polymorph.md",
+      "title": "Polymorph",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/proficiencies.md",
+      "title": "Proficiencies",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/races.md",
+      "title": "Races",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/regeneration.md",
+      "title": "Regeneration",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/reputation.md",
+      "title": "Reputation",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/characters/thief-skills.md",
+      "title": "Thief skills",
+      "subsystem": "characters",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/ammunition.md",
+      "title": "Ammunition",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/armor-class.md",
+      "title": "Armor class",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/attack-resolution.md",
+      "title": "Attack resolution",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/attack-scheduling.md",
+      "title": "Attack scheduling",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/attacks-per-round.md",
+      "title": "Attacks per round",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/backstab.md",
+      "title": "Backstab",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/combat-feedback.md",
+      "title": "Combat feedback",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/combat-interruptions.md",
+      "title": "Combat interruptions",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/combat-state-machine.md",
+      "title": "Combat state machine",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/critical-hits.md",
+      "title": "Critical hits",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/critical-misses.md",
+      "title": "Critical misses",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/damage-calculation.md",
+      "title": "Damage calculation",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/damage-rounding.md",
+      "title": "Damage rounding",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/damage-types.md",
+      "title": "Damage types",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/dual-wielding.md",
+      "title": "Dual wielding",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/haste-and-slow.md",
+      "title": "Haste and slow",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/immunities.md",
+      "title": "Immunities",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/initiative.md",
+      "title": "Initiative",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/luck.md",
+      "title": "Luck",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/ranged-combat.md",
+      "title": "Ranged combat",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/resistances.md",
+      "title": "Resistances",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/saving-throws.md",
+      "title": "Saving throws",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/sneak-attack.md",
+      "title": "Sneak attack",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/target-selection.md",
+      "title": "Target selection",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/thac0.md",
+      "title": "THAC0",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/combat/weapon-speed.md",
+      "title": "Weapon speed",
+      "subsystem": "combat",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/cutscene-transitions.md",
+      "title": "Cutscene transitions",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/dialogue-actions.md",
+      "title": "Dialogue actions",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/dialogue-state-machine.md",
+      "title": "Dialogue state machine",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/dialogue-triggers.md",
+      "title": "Dialogue triggers",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/journal-updates.md",
+      "title": "Journal updates",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/dialogue/response-selection.md",
+      "title": "Response selection",
+      "subsystem": "dialogue",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/conditional-effects.md",
+      "title": "Conditional effects",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-application-order.md",
+      "title": "Effect application order",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-data-model.md",
+      "title": "Effect data model",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-duration.md",
+      "title": "Effect duration",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-expiration.md",
+      "title": "Effect expiration",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-immunities.md",
+      "title": "Effect immunities",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-lifecycle.md",
+      "title": "Effect lifecycle",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-removal.md",
+      "title": "Effect removal",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-replacement.md",
+      "title": "Effect replacement",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-stacking.md",
+      "title": "Effect stacking",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/effect-timing-modes.md",
+      "title": "Effect timing modes",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/opcode-dispatch.md",
+      "title": "Opcode dispatch",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/periodic-effects.md",
+      "title": "Periodic effects",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/effects/persistent-effects.md",
+      "title": "Persistent effects",
+      "subsystem": "effects",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/dice-and-probability.md",
+      "title": "Dice and probability",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/difficulty-settings.md",
+      "title": "Difficulty settings",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/game-state-transitions.md",
+      "title": "Game state transitions",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/game-time.md",
+      "title": "Game time",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/multiplayer-behaviour.md",
+      "title": "Multiplayer behaviour",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/pause-and-resume.md",
+      "title": "Pause and resume",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/random-number-behaviour.md",
+      "title": "Random number behaviour",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/gameplay/rounds-and-turns.md",
+      "title": "Rounds and turns",
+      "subsystem": "gameplay",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/containers.md",
+      "title": "Containers",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/drag-and-drop.md",
+      "title": "Drag and drop",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/equipment-slots.md",
+      "title": "Equipment slots",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/inventory-state.md",
+      "title": "Inventory state",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/item-activation.md",
+      "title": "Item activation",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/item-charges.md",
+      "title": "Item charges",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/item-identification.md",
+      "title": "Item identification",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/item-restrictions.md",
+      "title": "Item restrictions",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/item-stacking.md",
+      "title": "Item stacking",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/pricing.md",
+      "title": "Pricing",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/inventory/trading.md",
+      "title": "Trading",
+      "subsystem": "inventory",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/area-of-effect.md",
+      "title": "Area of effect",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/caster-level.md",
+      "title": "Caster level",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/casting-interruption.md",
+      "title": "Casting interruption",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/casting-time.md",
+      "title": "Casting time",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/contingencies.md",
+      "title": "Contingencies",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/dispel-magic.md",
+      "title": "Dispel magic",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/magic-resistance.md",
+      "title": "Magic resistance",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/sequencers.md",
+      "title": "Sequencers",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-deflection.md",
+      "title": "Spell deflection",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-immunity.md",
+      "title": "Spell immunity",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-memorization.md",
+      "title": "Spell memorization",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-projectiles.md",
+      "title": "Spell projectiles",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-protection-order.md",
+      "title": "Spell protection order",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-range.md",
+      "title": "Spell range",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-selection.md",
+      "title": "Spell selection",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-targeting.md",
+      "title": "Spell targeting",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-trap.md",
+      "title": "Spell trap",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spell-turning.md",
+      "title": "Spell turning",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/spellcasting-state-machine.md",
+      "title": "Spellcasting state machine",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/summoning.md",
+      "title": "Summoning",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/time-stop.md",
+      "title": "Time stop",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/magic/wild-magic.md",
+      "title": "Wild magic",
+      "subsystem": "magic",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/ai-quirks.md",
+      "title": "AI quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/combat-quirks.md",
+      "title": "Combat quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/effect-stacking-quirks.md",
+      "title": "Effect stacking quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/inventory-quirks.md",
+      "title": "Inventory quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/movement-quirks.md",
+      "title": "Movement quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/rounding-quirks.md",
+      "title": "Rounding quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/spellcasting-quirks.md",
+      "title": "Spellcasting quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/timing-quirks.md",
+      "title": "Timing quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/ui-quirks.md",
+      "title": "UI quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/quirks/version-specific-quirks.md",
+      "title": "Version specific quirks",
+      "subsystem": "quirks",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/animation-states.md",
+      "title": "Animation states",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/animation-timing.md",
+      "title": "Animation timing",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/animation-transitions.md",
+      "title": "Animation transitions",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/camera.md",
+      "title": "Camera",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/coordinate-systems.md",
+      "title": "Coordinate systems",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/directional-animation.md",
+      "title": "Directional animation",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/fog-of-war-rendering.md",
+      "title": "Fog of war rendering",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/hit-testing.md",
+      "title": "Hit testing",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/lighting-behaviour.md",
+      "title": "Lighting behaviour",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/occlusion.md",
+      "title": "Occlusion",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/projectile-rendering.md",
+      "title": "Projectile rendering",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/selection-indicators.md",
+      "title": "Selection indicators",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/sprite-depth-order.md",
+      "title": "Sprite depth order",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/sprite-positioning.md",
+      "title": "Sprite positioning",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/transparency.md",
+      "title": "Transparency",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/visual-effects.md",
+      "title": "Visual effects",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/wall-covering.md",
+      "title": "Wall covering",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/rendering/world-to-screen.md",
+      "title": "World to screen",
+      "subsystem": "rendering",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/action-queues.md",
+      "title": "Action queues",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/actor-lifecycle.md",
+      "title": "Actor lifecycle",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/actor-update-order.md",
+      "title": "Actor update order",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/collision.md",
+      "title": "Collision",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/event-ordering.md",
+      "title": "Event ordering",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/formations.md",
+      "title": "Formations",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/movement.md",
+      "title": "Movement",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/pathfinding.md",
+      "title": "Pathfinding",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/personal-space.md",
+      "title": "Personal space",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/projectile-lifecycle.md",
+      "title": "Projectile lifecycle",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/save-load-state.md",
+      "title": "Save load state",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/simulation/simulation-clock.md",
+      "title": "Simulation clock",
+      "subsystem": "simulation",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/accessibility.md",
+      "title": "Accessibility",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/action-bar.md",
+      "title": "Action bar",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/application-state.md",
+      "title": "Application state",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/area-map.md",
+      "title": "Area map",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/camera-controls.md",
+      "title": "Camera controls",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/character-creation.md",
+      "title": "Character creation",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/character-record.md",
+      "title": "Character record",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/combat-log.md",
+      "title": "Combat log",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/command-dispatch.md",
+      "title": "Command dispatch",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/container-window.md",
+      "title": "Container window",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/contextual-actions.md",
+      "title": "Contextual actions",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/cursor-state.md",
+      "title": "Cursor state",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/dialogue-window.md",
+      "title": "Dialogue window",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/equipment-screen.md",
+      "title": "Equipment screen",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/error-and-disabled-states.md",
+      "title": "Error and disabled states",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/floating-feedback.md",
+      "title": "Floating feedback",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/group-selection.md",
+      "title": "Group selection",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/health-indicators.md",
+      "title": "Health indicators",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/input-routing.md",
+      "title": "Input routing",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/inventory-screen.md",
+      "title": "Inventory screen",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/journal.md",
+      "title": "Journal",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/keyboard-shortcuts.md",
+      "title": "Keyboard shortcuts",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/level-up-screen.md",
+      "title": "Level up screen",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/message-filtering.md",
+      "title": "Message filtering",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/minimap.md",
+      "title": "Minimap",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/modal-behaviour.md",
+      "title": "Modal behaviour",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/mouse-interactions.md",
+      "title": "Mouse interactions",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/panel-lifecycle.md",
+      "title": "Panel lifecycle",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/party-selection.md",
+      "title": "Party selection",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/pause-indicators.md",
+      "title": "Pause indicators",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/portrait-behaviour.md",
+      "title": "Portrait behaviour",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/priest-scroll.md",
+      "title": "Priest scroll",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/quick-slots.md",
+      "title": "Quick slots",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/save-load-interface.md",
+      "title": "Save load interface",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/screen-navigation.md",
+      "title": "Screen navigation",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/selection-model.md",
+      "title": "Selection model",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/settings.md",
+      "title": "Settings",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/spell-selection.md",
+      "title": "Spell selection",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/spellbook.md",
+      "title": "Spellbook",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/status-indicators.md",
+      "title": "Status indicators",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/targeting-mode.md",
+      "title": "Targeting mode",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/tooltips.md",
+      "title": "Tooltips",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/trading-window.md",
+      "title": "Trading window",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/world-map.md",
+      "title": "World map",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/ui/zoom-and-scaling.md",
+      "title": "Zoom and scaling",
+      "subsystem": "ui",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/area-lifecycle.md",
+      "title": "Area lifecycle",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/area-transitions.md",
+      "title": "Area transitions",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/containers.md",
+      "title": "Containers",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/day-night-cycle.md",
+      "title": "Day night cycle",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/doors.md",
+      "title": "Doors",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/encounters.md",
+      "title": "Encounters",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/exploration.md",
+      "title": "Exploration",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/fog-of-war.md",
+      "title": "Fog of war",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/line-of-sight.md",
+      "title": "Line of sight",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/resting.md",
+      "title": "Resting",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/traps.md",
+      "title": "Traps",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/travel.md",
+      "title": "Travel",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/visibility.md",
+      "title": "Visibility",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    },
+    {
+      "file": "specs/world/weather.md",
+      "title": "Weather",
+      "subsystem": "world",
+      "status": "NOT_RESEARCHED",
+      "confidence": "none"
+    }
+  ]
+}

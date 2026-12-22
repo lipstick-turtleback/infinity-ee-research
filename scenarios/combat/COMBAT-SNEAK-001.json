@@ -1,0 +1,63 @@
+{
+  "id": "COMBAT-SNEAK-001",
+  "title": "At which levels do sneak attack dice increase?",
+  "mechanic": "sneak-attack",
+  "spec": "specs/combat/sneak-attack.md",
+  "status": "not-executed",
+  "priority": 20,
+  "method": "state-transition",
+  "trials": 30,
+  "hypothesis": "The number of dice increases at levels 4, 8 and 12.",
+  "competingHypotheses": [
+    "The number of dice increases at levels 5, 9 and 13."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "setting": "optional third-edition sneak attack enabled",
+    "attacker": {
+      "class": "thief",
+      "weapon": "1d1",
+      "strengthDamageBonus": 0
+    }
+  },
+  "parameters": {
+    "level": [
+      3,
+      4,
+      5,
+      8,
+      9
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Make at least 30 successful sneak attacks at each level."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record damage; the highest value shows the number of six-sided dice."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "maximumAtLevel4": 13,
+      "interpretation": "Two dice at level 4"
+    },
+    {
+      "maximumAtLevel4": 7,
+      "maximumAtLevel5": 13,
+      "interpretation": "Two dice only from level 5"
+    }
+  ],
+  "contradictions": [
+    "CON-008"
+  ],
+  "observations": [],
+  "evidence": []
+}

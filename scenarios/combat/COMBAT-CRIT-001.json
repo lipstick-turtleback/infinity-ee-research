@@ -1,0 +1,64 @@
+{
+  "id": "COMBAT-CRIT-001",
+  "title": "What does a critical hit multiply?",
+  "mechanic": "critical-hits",
+  "spec": "specs/combat/critical-hits.md",
+  "status": "not-executed",
+  "priority": 6,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "A critical hit doubles everything, including strength damage.",
+  "competingHypotheses": [
+    "Strength damage is added after doubling.",
+    "Only the dice are doubled."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "weapon": "1d1 + 9",
+      "criticalRange": "widened so most hits are critical"
+    },
+    "target": {
+      "helmet": false,
+      "resistance": 0
+    }
+  },
+  "parameters": {
+    "strengthDamageBonus": [
+      0,
+      2
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Hit until a normal and a critical hit have been seen for each condition."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record displayed damage and hit points lost."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "criticalWithStrength": 24,
+      "interpretation": "Everything is doubled"
+    },
+    {
+      "criticalWithStrength": 22,
+      "interpretation": "Strength added afterwards"
+    },
+    {
+      "criticalWithStrength": 13,
+      "interpretation": "Only the die is doubled"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

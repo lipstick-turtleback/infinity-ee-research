@@ -1,0 +1,76 @@
+{
+  "id": "MAGIC-DISPEL-001",
+  "title": "What are the exact dispel chances?",
+  "mechanic": "dispel-magic",
+  "spec": "specs/magic/dispel-magic.md",
+  "status": "not-executed",
+  "priority": 18,
+  "method": "statistical",
+  "trials": 435,
+  "hypothesis": "The chance is 49% at equal level, plus 5% per level above and minus 10% per level below, at most 99%, and zero at 5 or more levels below.",
+  "competingHypotheses": [
+    "There is a 1% minimum, so success at 5 or more levels below is rare but possible.",
+    "One roll covers all effects on the target."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "target": {
+      "effects": [
+        "dispellable marker A",
+        "dispellable marker B"
+      ]
+    }
+  },
+  "parameters": {
+    "levelDifference": [
+      -6,
+      -5,
+      -1,
+      0,
+      1,
+      10
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Dispel both markers and record which remain."
+    },
+    {
+      "type": "operator-step",
+      "description": "Test the extremes first: they need the fewest trials."
+    },
+    {
+      "type": "operator-step",
+      "description": "Do not use this run to separate 49% from 50% at equal level: that needs tens of thousands of trials."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "markersIndependent": true,
+      "interpretation": "Each effect is tested separately"
+    },
+    {
+      "atMinus5": "no success in 435 trials",
+      "interpretation": "No minimum (a 1% minimum would give this only about 1.3% of the time)"
+    },
+    {
+      "atMinus5": "any success",
+      "interpretation": "A minimum chance exists"
+    },
+    {
+      "atPlus10": "about 99%",
+      "interpretation": "Upper limit applies"
+    }
+  ],
+  "contradictions": [
+    "CON-012"
+  ],
+  "observations": [],
+  "evidence": []
+}

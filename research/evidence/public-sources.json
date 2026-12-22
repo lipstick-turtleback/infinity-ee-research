@@ -1,0 +1,772 @@
+[
+  {
+    "id": "EV-IESDP-THAC0TAB",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/thac0.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Base THAC0 depends on class and level, from 20 down to a class-group floor.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-CLSWPBON",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/clswpbon.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "The to-hit penalty for a weapon with no proficiency is 2 for warriors, 5 for pure arcane casters and 3 for most others. The same table decides who gets proficiency attacks.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-WSPECIAL",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/wspecial.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Weapon proficiency rank grants to-hit and damage bonuses. The table also lists speed improvements for ranks 4 and 5, but the engine ignores them.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-WSPATCK",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/wspatck.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Extra attacks depend on weapon rank and level, with steps at levels 7 and 13.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-STYLBONU",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/stylbonu.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Weapon styles modify damage, to-hit, AC, speed and critical range. Styles ignore ranged weapons, and all but two-weapon style ignore fists.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-ABILITY",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/strmod.htm and dexmod.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Strength changes melee to-hit and damage; dexterity changes missile to-hit and AC.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-BACKSTAB",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/backstab.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "The backstab multiplier depends on class or kit and on level.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-SNEAKATT",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "files/2da/2da_bgee/sneakatt.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "With the optional third-edition sneak attack rule, sneak dice come from a table indexed by class and level. Its first column is numbered 0.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP0",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op000.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "AC modifiers can target overall AC or one of four physical damage types. A separate mode sets base AC, but only if that improves it. Single modifiers are limited to 20 in either direction.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP1",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op001-bgee.html and op001.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "In the Enhanced Editions, stacked attack-rate effects add their numbers of attacks. In original BG2 they add encoded key values instead. A final-value mode exists only in the Enhanced Editions.",
+    "gameVersions": "BG2:EE and original BG2, described separately",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP12",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op012-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Defines damage types, calculation modes, save-for-half and fail-for-half flags, difficulty and mirror-image bypass flags, and the extra-damage threshold for special deaths.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP16",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op016.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Normal haste adds one attack, rounded down, up to 6. Improved haste doubles attacks up to 10. Weak haste rounds a half attack up, up to 5. Haste halves the round timer used by attacks.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP20",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op020.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Normal invisibility gives +4 to melee attacks. An unseen non-ranged attacker with a backstab multiplier of at least 2 ignores the target's dexterity AC. Improved invisibility gives +4 to saves in the Enhanced Editions.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP22",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op022.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Luck shifts individual die rolls but keeps them within the limits of the die. Affected rolls include the attack roll, weapon damage dealt, non-weapon damage taken and attack initiative, which is a six-sided roll minus 4.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "caveats": "Some formulas on this page may come from reverse engineering. Only the general description is used."
+  },
+  {
+    "id": "EV-IESDP-OP40",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op040.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Slow and haste cancel each other. Slow doubles casting time.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP54",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op054.html, op278-bgee.html, op305.html and op306.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "One effect changes base THAC0, another changes the final to-hit value, and two more act on the off hand or main hand only.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP58",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op058-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "In the Enhanced Editions, level-based dispelling has a base chance of 49%, changed by +5% per level above and -10% per level below the effect's caster. The maximum is 99%. There is no minimum: at 5 or more levels below it always fails.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP58BG2",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op058.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "In original BG2, dispelling has a base chance of 50%, changed by +5% per level above and -10% per level below, with at least a 1% chance of success and of failure.",
+    "gameVersions": "Original BG2, not the Enhanced Edition",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP120",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op120.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Weapon immunity blocks weapon damage and on-hit effects. A blocked hit does not use up mirror images or stoneskins. Area projectiles test only the attacked target and use that result for everyone in the area.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP178",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op178-bgee.html and op179-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Several to-hit or damage bonuses against the same creature type do not add up: the oldest match is used, with equipped effects first. The damage bonus is multiplied by critical hits. Both bonuses affect all of the attacker's attacks, not only those with the weapon that carries them.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP190",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op190.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Physical speed effects do not add up; the last one applied wins. Attack speed ranges from 0 (best) to 10 (worst).",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP250",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op250.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Damage luck acts like luck, stacks with it, and affects only base weapon damage.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP292",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op292.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect can make a creature immune to backstab.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP301",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op301-bgee.html and op362-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Effects can widen the critical hit and critical miss ranges. When the ranges overlap, the hit wins. Up to version 2.3 only the latest such effect applies; from version 2.5 they stack.",
+    "gameVersions": "BG2:EE up to 2.3, and 2.5 or later",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP361",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op361-bgee.html and op341-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Effects can cast a spell when their owner scores a critical hit or suffers a critical miss, optionally for one weapon or attack type only.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP324",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op324-bgee.html and op318-bgee.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Immunity to a named resource can depend on a condition comparing a target statistic, state or relationship with a value.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-OP325",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op325-bgee.html and op037.html at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Save bonuses can be ordinary or immediate. An immediate bonus counts for later effects of the same spell; an ordinary one does not.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-ITMEXT",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_data/file_formats/itm_v1/extended_header.yml at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Weapon abilities define to-hit bonus, dice, damage bonus, speed and damage type. Mixed damage types choose a type by the target's resistance. Helpless and time-stopped targets are always hit.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-PROB",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "file_formats/ie_formats/itm_v1.htm and eff_v2.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Effect probability appears to be rolled once for each kind of target, not once per effect.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "caveats": "The page itself says \"appears to\"."
+  },
+  {
+    "id": "EV-IESDP-ORDER",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "appendices/effect_application_order.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "When all effects are reloaded, equipment effects apply in a fixed slot order before spell effects, which follow casting order. Power and duration do not matter. For some effects a fixed value is set first and cumulative ones are then added.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-TIMING",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "appendices/timing_modes.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Creatures have base and modified statistics. Timing mode 1 usually changes the base value and disappears; mode 9 stays attached and survives resurrection.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-IESDP-TIMERS",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "appendices/timers.htm at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Time is counted at 15 ticks per second. A BG2 round is described as 6 seconds, but a combat round as 100 ticks. Game time advances during rest; real time does not.",
+    "gameVersions": "BG2; the page does not mention the Enhanced Edition separately",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-TOHIT",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L6990-L7170 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The effective to-hit value combines base THAC0, weapon, proficiency, ability, armor penalty, attack-style and situational bonuses.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-DEFENSE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7224-L7323 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Defence combines overall AC with the modifier for the incoming damage type and weapon-style AC. An invisible defender's AC value is changed by +4.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "caveats": "With descending AC, a higher value is worse for the defender, so the direction of the +4 looks wrong. See CON-010."
+  },
+  {
+    "id": "EV-GEMRB-ATTACK",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7510-L7587 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A natural 1 misses, the critical range hits, helpless targets are hit unless a critical decides first, and otherwise roll plus AC must strictly exceed the to-hit value.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-CRITMISS",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7606-L7640 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The critical miss check happens after the hit decision and takes precedence when ranges overlap. Only one critical-miss modifier is considered.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-ROUND",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L6819-L6855 and #L7358-L7500 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Half attacks appear in alternate rounds. The first attack is delayed by initiative scaled to a 100-tick round; later ones are spaced by a 90-tick round divided by attacks.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-OFFHAND",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7420-L7437 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Outside third-edition rules, attacks alternate between main hand and off hand throughout the round.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-INIT",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7450-L7470 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Initiative is weapon speed after modifiers plus a luck-adjusted value from -3 to +2, limited to 0 to 10.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "re-derived",
+    "caveats": "A comment compares the roll with details of the original implementation."
+  },
+  {
+    "id": "EV-GEMRB-LUCK",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L10866-L10925 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Luck shifts each die but stays within its limits. On attack rolls only a natural 1 or 20 counts as the extreme, so positive luck cannot create a critical hit or remove a natural 1.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-WEAPONDMG",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L9622-L9709 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Backstab multiplies dice and weapon bonuses. Strength damage is added after that, and a critical hit multiplies the total. Third-edition sneak dice are added last.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-BACKSTAB",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L9775-L9830 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Backstab needs invisibility, a position behind the target and a suitable weapon, unless an effect waives one of these. Protected targets take normal damage.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-RESIST",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7821-L7890 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The resisted share is computed as a percentage, rounded toward zero, and subtracted. At or above 100% resistance the damage may become healing, depending on a per-game setting that is on for BG2:EE.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-DAMAGE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L4301-L4430 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Damage passes creature-type bonus, mirror images, difficulty, then stoneskin and resistance. Damage at or beyond a threshold below zero hit points causes a special death.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-STONESKIN",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7728-L7800 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A remaining stoneskin absorbs a whole physical hit and loses one layer, before resistance is considered.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-DIFFICULTY",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/unhardcoded/bg2ee/difflvls.2da and Actor.cpp#L4360-L4372 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Hostile creatures' damage changes by -50% on Easy, -25% on Normal, 0 on Core, +50% on Hard and +100% on Insane. The Easy setting also has a luck value of 6.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-SAVES",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L3231-L3315 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A creature's save rolls persist until used and are then rerolled, so effects tested together share a roll. A save succeeds when roll, modifiers and luck reach or exceed the save value.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-SAVEPIPE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L994-L1076 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "If an effect allows several save types, any success is enough. Specialist mages impose -2 and receive +2 for their own school. Save-for-half halves damage, rounding down.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-MAGICRES",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L951-L992 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Magic resistance succeeds when a 0-99 roll is below the resistance value. It is the same roll that decides effect probability. Self-cast and equipped effects are not resisted.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-FXAPPLY",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L1078-L1300 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A new effect is tested for probability, target level, opcode immunity, magic resistance and saving throw, in that order.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-FXTIMING",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L245-L305 and core/Effect.h#L33-L46 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Timing modes are grouped as limited, permanent or delayed. Delayed effects change mode when they trigger; which modes can be removed differs.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-FXORDER",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L432-L444 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Active effects are re-applied in queue order.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-DISPEL",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L1697-L1729 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Each dispellable effect is tested separately. A roll of 1 fails, 100 succeeds, and otherwise the roll must be strictly below the chance.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-WEAPIMM",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L1988-L2018 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Weapon immunity compares the weapon's enchantment or item properties with those protected against.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-VSCREATURE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/EffectQueue.cpp#L1890-L1932 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "All matching bonuses against a creature type are added together.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-HASTE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L2840-L2858 and plugins/FXOpcodes/FXOpcodes.cpp at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Normal haste adds one attack and drops a half, improved haste doubles, weak haste rounds up. No cap is applied at this point. Normal and improved haste add 2 to physical speed; slow halves attacks.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-PROFSPEED",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L7015-L7025 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The speed column of the weapon proficiency table is added to attack speed.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-SNEAK",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L9640-L9655 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Sneak dice are read from the table one column below the character's level.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRB-TIME",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Interface.cpp#L895-L915 and unhardcoded/bg2ee/gametime.2da at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Uses 15 ticks per second, 6-second rounds (90 ticks), 60-second turns, a separate 100-tick attack round, and 300 seconds per game hour.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-EFFECTS",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Effects.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Outlines an effect's life: tests on application, delay handling, re-application each cycle in original order, expiry and removal. Equipment effects are not saved.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-DOORS",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Doors.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Doors have open and closed shapes, blocking areas, locks, traps, keys, secret status and two approach points. Changing state runs the door's script.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-CONTAINERS",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Containers.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Containers have lock, trap and key data plus an approach point. Ground piles are a container type that shows item icons.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-PROJECTILE",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Projectile.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Lists extended projectile behaviours such as bouncing, curved or absent travel, falling paths, lines, walls and repeated launches.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none",
+    "caveats": "These are GemRB extension flags."
+  },
+  {
+    "id": "EV-GEMRBDOC-TRIGGERS",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Triggers.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Doors, containers, traps, regions and actors remember the last creature involved in particular kinds of event.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-SPLPROT",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/splprot.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Conditional immunity compares a target property with a value using one of twelve relations. Conditions can be combined.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-SPLSPEC",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/splspec.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Some spells have special properties: usable while silenced, excluded during wild surges, or cast automatically on rest.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-WILDMAG",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/wildmag.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Wild surges map a d100 result to outcomes such as another spell, repeated casts, a changed target or projectile, or a save modifier. A result of 100 or more is a normal cast.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "re-derived",
+    "caveats": "The document says the original table was embedded in the executable, so how it was obtained is unclear."
+  },
+  {
+    "id": "EV-GEMRBDOC-SLOTTYPE",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/slottype.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Each equipment slot accepts a set of item types and defines whether items in it are active and whether they can be stolen.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-RESTMOV",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/restmov.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Rest and day/night movies depend on area type. Day/night changes occur only in areas flagged for them.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-AREAPRO",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Tables/areapro.txt at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "Area projectiles can spread or fill at once, tile, repeat, limit victims by total hit dice, or trigger a fallback spell when nobody is hit.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-GEMRBDOC-PATHFIND",
+    "level": "E2",
+    "sourceId": "gemrb-docs",
+    "locator": "gemrb/docs/en/Engine/Multithreaded_pathfinding.md at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "GemRB computes paths asynchronously, so movement can start a tick or more after the request.",
+    "gameVersions": "Infinity Engine in general; not specific to BG2:EE",
+    "provenanceRisk": "none",
+    "caveats": "A GemRB design choice. Not evidence of original behaviour."
+  },
+  {
+    "id": "EV-FORUM-TOHITLOG",
+    "level": "E1",
+    "sourceId": "forum-attack-roll",
+    "locator": "Original post and replies",
+    "accessed": "2026-12-22",
+    "claim": "A player's combat log showed a total of 8 hitting and a total of 7 missing where base THAC0 minus target AC was 8. This fits a \"greater than or equal\" test. Situational bonuses appeared as an addition to the roll.",
+    "gameVersions": "BG2:EE 1.2 (iPad)",
+    "provenanceRisk": "none",
+    "caveats": "Two log lines, with THAC0 components inferred during the discussion."
+  },
+  {
+    "id": "EV-FORUM-LUCKCRIT",
+    "level": "E1",
+    "sourceId": "forum-luck",
+    "locator": "Pages 1 and 5",
+    "accessed": "2026-12-22",
+    "claim": "Player tests with screenshots indicate that luck changes the effective attack roll within 1 to 20, but not which natural rolls count as critical hits or misses.",
+    "gameVersions": "Baldur's Gate series, Enhanced Editions implied",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-FORUM-LUCKDICE",
+    "level": "E1",
+    "sourceId": "forum-luck",
+    "locator": "Pages 1 and 2",
+    "accessed": "2026-12-22",
+    "claim": "Luck applies to each die separately and is limited to the die's range. It raises physical damage dealt and lowers spell damage taken, but does not affect saves or physical damage taken.",
+    "gameVersions": "Baldur's Gate series, Enhanced Editions implied",
+    "provenanceRisk": "none"
+  },
+  {
+    "id": "EV-FORUM-INVIS",
+    "level": "E1",
+    "sourceId": "forum-luck",
+    "locator": "Page 5",
+    "accessed": "2026-12-22",
+    "claim": "A player under heavy bad luck reported that becoming improved-invisible made a strong enemy miss far more often, consistent with invisibility improving the defender's position.",
+    "gameVersions": "Baldur's Gate series, version not stated",
+    "provenanceRisk": "none",
+    "caveats": "Anecdotal, and confounded by luck."
+  },
+  {
+    "id": "EV-FORUM-OFFHAND",
+    "level": "E1",
+    "sourceId": "forum-newbie-tips",
+    "locator": "Original post",
+    "accessed": "2026-12-22",
+    "claim": "The off-hand weapon attacks once per round regardless of proficiency, unless the weapon itself grants an extra attack.",
+    "gameVersions": "BG2:EE (version not stated)",
+    "provenanceRisk": "none",
+    "caveats": "Advice without test data."
+  }
+]

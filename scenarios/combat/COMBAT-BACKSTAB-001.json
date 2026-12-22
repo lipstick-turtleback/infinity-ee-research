@@ -1,0 +1,77 @@
+{
+  "id": "COMBAT-BACKSTAB-001",
+  "title": "What does backstab multiply, and how does it combine with a critical?",
+  "mechanic": "backstab",
+  "spec": "specs/combat/backstab.md",
+  "status": "not-executed",
+  "priority": 7,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "Backstab multiplies dice and weapon bonuses but not strength; a critical then doubles the total.",
+  "competingHypotheses": [
+    "Strength damage is multiplied too.",
+    "The multipliers are added rather than multiplied together.",
+    "A backstab cannot be a critical hit."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "weapon": "1d1 + 9, suitable for backstab",
+      "strengthDamageBonus": 2,
+      "invisible": true,
+      "position": "directly behind the target"
+    },
+    "target": {
+      "helmet": false
+    }
+  },
+  "parameters": {
+    "multiplier": [
+      2,
+      3,
+      5
+    ],
+    "critical": [
+      false,
+      true
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Attack from invisibility behind the target."
+    },
+    {
+      "type": "operator-step",
+      "description": "Use a widened critical range for the critical conditions."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record displayed multiplier, damage and hit points lost."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "x2normal": 22,
+      "x2critical": 44,
+      "interpretation": "Strength not multiplied by backstab, total doubled by critical"
+    },
+    {
+      "x2normal": 24,
+      "x2critical": 48,
+      "interpretation": "Strength multiplied as well"
+    },
+    {
+      "x3critical": 42,
+      "interpretation": "Multipliers added"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

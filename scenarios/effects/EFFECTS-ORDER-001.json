@@ -1,0 +1,69 @@
+{
+  "id": "EFFECTS-ORDER-001",
+  "title": "Does reloading change effect order?",
+  "mechanic": "effect-application-order",
+  "spec": "specs/effects/effect-application-order.md",
+  "status": "not-executed",
+  "priority": 19,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "After reloading, equipment effects apply in slot order regardless of the order of equipping.",
+  "competingHypotheses": [
+    "The order of equipping is kept.",
+    "Set-value effects always apply before cumulative ones."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "target": {
+      "baseStatistic": 10
+    },
+    "items": {
+      "helmet": "sets the statistic to 15",
+      "ring": "adds 2"
+    }
+  },
+  "parameters": {
+    "equipOrder": [
+      "helmet then ring",
+      "ring then helmet"
+    ],
+    "phase": [
+      "before reload",
+      "after reload"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Equip in the listed order and read the statistic."
+    },
+    {
+      "type": "operator-step",
+      "description": "Save, reload and read it again."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "ringFirstBefore": 15,
+      "ringFirstAfter": 17,
+      "interpretation": "Reload applies slot order"
+    },
+    {
+      "always": 17,
+      "interpretation": "Set-value effects come first"
+    },
+    {
+      "ringFirstBefore": 15,
+      "ringFirstAfter": 15,
+      "interpretation": "Equipping order is kept"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

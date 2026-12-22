@@ -1,0 +1,75 @@
+{
+  "id": "COMBAT-LUCK-001",
+  "title": "Does luck change critical hits and misses?",
+  "mechanic": "luck",
+  "spec": "specs/combat/luck.md",
+  "status": "not-executed",
+  "priority": 3,
+  "method": "state-transition",
+  "trials": 5,
+  "hypothesis": "Only the natural roll decides criticals; luck changes the hit test alone.",
+  "competingHypotheses": [
+    "Luck-adjusted rolls of 20 are critical hits.",
+    "Positive luck prevents a natural 1 from missing."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "thac0": 10,
+      "criticalRangeModifiers": 0
+    },
+    "target": {
+      "armorClass": 0,
+      "helmet": false
+    }
+  },
+  "parameters": {
+    "luck": [
+      -5,
+      0,
+      5
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Give the attacker the listed luck with an original test item."
+    },
+    {
+      "type": "operator-step",
+      "description": "With luck +5, collect natural rolls of 1 and of 15 to 20. With luck -5, collect natural rolls of 1 to 6 and of 20."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record natural roll, displayed total, hit or miss, and any critical message."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "natural15luck5": "hit, not critical",
+      "interpretation": "Natural roll decides critical hits"
+    },
+    {
+      "natural15luck5": "critical hit",
+      "interpretation": "Adjusted roll decides"
+    },
+    {
+      "natural1luck5": "miss",
+      "interpretation": "Natural 1 always misses"
+    },
+    {
+      "natural1luck5": "normal test",
+      "interpretation": "Luck rescues a natural 1"
+    }
+  ],
+  "contradictions": [
+    "CON-002"
+  ],
+  "observations": [],
+  "evidence": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "COMBAT-DIFFICULTY-001",
+  "title": "Is difficulty applied before resistance?",
+  "mechanic": "difficulty-settings",
+  "spec": "specs/gameplay/difficulty-settings.md",
+  "status": "not-executed",
+  "priority": 17,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "Difficulty changes damage before resistance does.",
+  "competingHypotheses": [
+    "Resistance applies first.",
+    "Both percentages are combined before rounding."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "varied",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "allegiance": "hostile",
+      "damage": 5
+    },
+    "target": {
+      "allegiance": "player character",
+      "resistancePercent": 50
+    }
+  },
+  "parameters": {
+    "difficulty": [
+      "easy",
+      "normal",
+      "core-rules",
+      "hard",
+      "insane"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Let the hostile creature hit with a fixed 5 damage at each difficulty."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record hit points lost."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "normal": 2,
+      "interpretation": "Difficulty first, if the rounding hypothesis of COMBAT-DAMAGE-001 holds"
+    },
+    {
+      "normal": 3,
+      "interpretation": "Resistance first, under the same rounding"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

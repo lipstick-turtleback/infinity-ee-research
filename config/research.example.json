@@ -1,0 +1,7 @@
+{
+  "operator": "initials or pseudonym",
+  "defaultDifficulty": "core-rules",
+  "minimumTrials": 200,
+  "privateDir": ".private",
+  "restrictedMethodsApproved": []
+}

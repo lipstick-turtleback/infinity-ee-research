@@ -1,0 +1,63 @@
+{
+  "id": "COMBAT-APR-001",
+  "title": "How are half attacks distributed?",
+  "mechanic": "attacks-per-round",
+  "spec": "specs/combat/attacks-per-round.md",
+  "status": "not-executed",
+  "priority": 8,
+  "method": "deterministic",
+  "trials": 12,
+  "hypothesis": "A rate of N and a half gives N and N+1 attacks in alternating rounds.",
+  "competingHypotheses": [
+    "The extra attack is random with 50% chance.",
+    "The longer round always comes first."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "immuneToDamage": true
+    }
+  },
+  "parameters": {
+    "attacksPerRound": [
+      0.5,
+      1.5,
+      2.5
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Start a new fight and record attacks in each of the first 12 rounds."
+    },
+    {
+      "type": "operator-step",
+      "description": "Repeat after stopping and restarting the attack."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "at1_5": "1,2,1,2 or 2,1,2,1",
+      "interpretation": "Strict alternation"
+    },
+    {
+      "at1_5": "irregular",
+      "interpretation": "Random"
+    },
+    {
+      "at0_5": "1,1,1,1",
+      "interpretation": "A minimum of one attack applies"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

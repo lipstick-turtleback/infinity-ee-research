@@ -1,0 +1,66 @@
+{
+  "id": "COMBAT-OFFHAND-001",
+  "title": "How often does the off hand attack?",
+  "mechanic": "dual-wielding",
+  "spec": "specs/combat/dual-wielding.md",
+  "status": "not-executed",
+  "priority": 5,
+  "method": "deterministic",
+  "trials": 10,
+  "hypothesis": "The off hand attacks exactly once per round at any attack rate.",
+  "competingHypotheses": [
+    "The hands alternate through the round."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "mainHand": "synthetic blade A, damage 1",
+      "offHand": "synthetic blade B, damage 2"
+    },
+    "target": {
+      "hitPoints": "very high"
+    }
+  },
+  "parameters": {
+    "attacksPerRound": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Give the two weapons different fixed damage, so each hit identifies the hand."
+    },
+    {
+      "type": "operator-step",
+      "description": "Fight for at least 10 full rounds at each rate."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record the sequence of hands in each round."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "at4Apr": "A B A A, or one B anywhere",
+      "interpretation": "One off-hand attack per round"
+    },
+    {
+      "at4Apr": "A B A B",
+      "interpretation": "Hands alternate"
+    }
+  ],
+  "contradictions": [
+    "CON-011"
+  ],
+  "observations": [],
+  "evidence": []
+}

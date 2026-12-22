@@ -1,0 +1,71 @@
+{
+  "id": "COMBAT-ROUND-001",
+  "title": "How long is a combat round?",
+  "mechanic": "attack-scheduling",
+  "spec": "specs/combat/attack-scheduling.md",
+  "status": "not-executed",
+  "priority": 4,
+  "method": "deterministic",
+  "trials": 20,
+  "hypothesis": "A new round of attacks starts every 100 ticks.",
+  "competingHypotheses": [
+    "Attacks repeat every 90 ticks (6 seconds).",
+    "Attacks inside a round use 90-tick spacing while rounds repeat after 100 ticks."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers",
+      "weaponSpeed": 0
+    },
+    "target": {
+      "immuneToDamage": true
+    },
+    "frameRate": "default simulation speed"
+  },
+  "parameters": {
+    "attacksPerRound": [
+      1,
+      2,
+      4
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Record the screen for at least 60 seconds of uninterrupted attacking."
+    },
+    {
+      "type": "operator-step",
+      "description": "Note the time of every attack roll in the log."
+    },
+    {
+      "type": "operator-step",
+      "description": "Compute the mean interval over at least 20 attacks at each rate."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "meanIntervalAt1Apr": "6.67 s",
+      "interpretation": "100-tick rounds"
+    },
+    {
+      "meanIntervalAt1Apr": "6.00 s",
+      "interpretation": "90-tick rounds"
+    },
+    {
+      "at2Apr": "alternating unequal gaps",
+      "interpretation": "Separate spacing inside a round"
+    }
+  ],
+  "contradictions": [
+    "CON-005"
+  ],
+  "observations": [],
+  "evidence": []
+}

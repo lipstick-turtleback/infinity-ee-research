@@ -1,0 +1,75 @@
+{
+  "id": "COMBAT-VSTYPE-001",
+  "title": "Do bonuses against a creature type stack?",
+  "mechanic": "thac0",
+  "spec": "specs/combat/thac0.md",
+  "status": "not-executed",
+  "priority": 14,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "Only one matching bonus applies: the oldest, with equipped effects first.",
+  "competingHypotheses": [
+    "All matching bonuses add up.",
+    "The largest applies."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "bonuses": [
+        "+2 from item A",
+        "+5 from item B"
+      ],
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "type": "matches both bonuses"
+    }
+  },
+  "parameters": {
+    "equipOrder": [
+      "A then B",
+      "B then A"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Equip in the listed order and attack."
+    },
+    {
+      "type": "operator-step",
+      "description": "Read the modifier shown in the to-hit log."
+    },
+    {
+      "type": "operator-step",
+      "description": "Repeat with damage bonuses."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "aThenB": 2,
+      "bThenA": 5,
+      "interpretation": "Oldest wins"
+    },
+    {
+      "aThenB": 7,
+      "bThenA": 7,
+      "interpretation": "Bonuses add"
+    },
+    {
+      "aThenB": 5,
+      "bThenA": 5,
+      "interpretation": "Largest wins"
+    }
+  ],
+  "contradictions": [
+    "CON-006"
+  ],
+  "observations": [],
+  "evidence": []
+}

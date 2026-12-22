@@ -1,0 +1,60 @@
+# Mechanic name
+
+## Metadata
+
+- Specification ID: SPEC-DIRECTORY-FILE-NAME
+- Status: NOT_RESEARCHED
+- Confidence: none
+- Game versions: not established
+- Last verified: never
+- Evidence IDs: none
+
+## Purpose
+
+## Terminology
+
+## Observable behaviour
+
+## Inputs
+
+## Outputs
+
+## Preconditions
+
+## State transitions
+
+## Functional rules
+
+## Mathematical formulas
+
+## Evaluation order
+
+## Timing behaviour
+
+## Boundary conditions
+
+## Special cases
+
+## Known quirks
+
+## Decision tables
+
+## Synthetic examples
+
+## Experiment scenarios
+
+## Acceptance criteria
+
+## Comparison with GemRB
+
+## Version differences
+
+## Evidence
+
+## Unresolved questions
+
+## Implementation considerations
+
+## Omitted sections
+
+- **Section name**: why it does not apply, or why nothing is known yet.

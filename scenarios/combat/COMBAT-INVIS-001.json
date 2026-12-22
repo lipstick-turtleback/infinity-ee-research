@@ -1,0 +1,73 @@
+{
+  "id": "COMBAT-INVIS-001",
+  "title": "How does invisibility change attacks?",
+  "mechanic": "armor-class",
+  "spec": "specs/combat/armor-class.md",
+  "status": "not-executed",
+  "priority": 15,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "An improved-invisible defender is harder to hit by 4, and an invisible melee attacker gains 4.",
+  "competingHypotheses": [
+    "The defender becomes easier to hit.",
+    "Only the attacker bonus exists."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "thac0": 15,
+      "dexterity": 10,
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "armorClass": 5,
+      "dexterity": 10
+    }
+  },
+  "parameters": {
+    "invisible": [
+      "neither",
+      "attacker",
+      "defender"
+    ],
+    "range": [
+      "melee",
+      "ranged"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Make the invisible party targetable with the improved form after it has attacked."
+    },
+    {
+      "type": "operator-step",
+      "description": "Read the displayed modifier for at least 5 attacks per condition."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "defenderInvisible": "modifier 4 lower",
+      "interpretation": "Invisibility protects the defender"
+    },
+    {
+      "defenderInvisible": "modifier 4 higher",
+      "interpretation": "GemRB's apparent direction is right"
+    },
+    {
+      "attackerInvisibleMelee": "modifier 4 higher",
+      "attackerInvisibleRanged": "unchanged",
+      "interpretation": "Attacker bonus is melee only"
+    }
+  ],
+  "contradictions": [
+    "CON-010"
+  ],
+  "observations": [],
+  "evidence": []
+}

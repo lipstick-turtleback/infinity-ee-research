@@ -1,0 +1,74 @@
+{
+  "id": "COMBAT-APR-002",
+  "title": "Which caps apply to attacks per round?",
+  "mechanic": "haste-and-slow",
+  "spec": "specs/combat/haste-and-slow.md",
+  "status": "not-executed",
+  "priority": 9,
+  "method": "deterministic",
+  "trials": 10,
+  "hypothesis": "Normal haste is capped at 6 attacks, improved haste at 10 and weak haste at 5.",
+  "competingHypotheses": [
+    "Haste has no cap.",
+    "The cap applies before haste only."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "immuneToDamage": true
+    }
+  },
+  "parameters": {
+    "baseAttacks": [
+      1,
+      1.5,
+      4.5,
+      5
+    ],
+    "haste": [
+      "none",
+      "normal",
+      "improved",
+      "weak"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Set the attack rate with an original test item, then apply the haste type."
+    },
+    {
+      "type": "operator-step",
+      "description": "Count attacks over 10 rounds and read the character record."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "base5normal": 6,
+      "base5improved": 10,
+      "base4_5weak": 5,
+      "interpretation": "Documented caps are consistent"
+    },
+    {
+      "base1_5normal": 2,
+      "interpretation": "Normal haste rounds down"
+    },
+    {
+      "base1_5weak": 2,
+      "interpretation": "Weak haste rounds up"
+    }
+  ],
+  "contradictions": [
+    "CON-004"
+  ],
+  "observations": [],
+  "evidence": []
+}

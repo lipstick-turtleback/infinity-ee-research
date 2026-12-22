@@ -1,0 +1,112 @@
+[
+  {
+    "id": "iesdp",
+    "name": "Infinity Engine Structures Description Project",
+    "url": "https://gibberlings3.github.io/iesdp/",
+    "revision": "50e3d193344f21af54678c91ccc80b19ef481bfc",
+    "licence": "None declared in the repository",
+    "accessed": "2026-12-22",
+    "status": "reviewed-in-part",
+    "limitations": "Community documentation. Shares contributors with GemRB. Some pages contain fragments that look decompiled; those are excluded."
+  },
+  {
+    "id": "gemrb",
+    "name": "GemRB source code",
+    "url": "https://github.com/gemrb/gemrb",
+    "revision": "12033284597f8c5517e42fd8ea4b3d2c0329fddf",
+    "licence": "GPL-2.0-or-later",
+    "accessed": "2026-12-22",
+    "status": "reviewed-in-part",
+    "limitations": "A comparison implementation, not ground truth. Some comments rely on reverse engineering."
+  },
+  {
+    "id": "gemrb-docs",
+    "name": "GemRB written documentation (gemrb/docs/en)",
+    "url": "https://github.com/gemrb/gemrb/tree/master/gemrb/docs/en",
+    "revision": "12033284597f8c5517e42fd8ea4b3d2c0329fddf",
+    "licence": "GPL-2.0-or-later",
+    "accessed": "2026-12-22",
+    "status": "reviewed",
+    "limitations": "The project itself describes these documents as old and very specific. Many describe GemRB extensions rather than original behaviour."
+  },
+  {
+    "id": "forum-luck",
+    "name": "Beamdog Forums: Luck, what it is and how it works",
+    "url": "https://forums.beamdog.com/discussion/61569/luck-what-it-is-and-how-it-works",
+    "revision": "pages 1, 2 and 5",
+    "licence": "Copyright of the authors",
+    "accessed": "2026-12-22",
+    "status": "reviewed-in-part",
+    "limitations": "Player tests without recorded protocols. One contributor cites engine internals; those posts are excluded."
+  },
+  {
+    "id": "forum-attack-roll",
+    "name": "Beamdog Forums: Attack Roll",
+    "url": "https://forums.beamdog.com/discussion/comment/583423",
+    "revision": null,
+    "licence": "Copyright of the authors",
+    "accessed": "2026-12-22",
+    "status": "reviewed",
+    "limitations": "A few combat-log lines from BG2:EE 1.2 on iPad."
+  },
+  {
+    "id": "forum-newbie-tips",
+    "name": "Beamdog Forums: Old timer newbie tips",
+    "url": "https://forums.beamdog.com/discussion/comment/427321",
+    "revision": null,
+    "licence": "Copyright of the authors",
+    "accessed": "2026-12-22",
+    "status": "reviewed-in-part",
+    "limitations": "Player advice without test data."
+  },
+  {
+    "id": "near-infinity",
+    "name": "Near Infinity",
+    "url": "https://github.com/Argent77/NearInfinity",
+    "revision": "d6be4c8e3a26b80d56eecac459c89ef22a1cf39d",
+    "licence": "LGPL-2.1",
+    "accessed": "2026-12-22",
+    "status": "catalogued",
+    "limitations": "Editor for building synthetic test resources. Not yet used."
+  },
+  {
+    "id": "weidu",
+    "name": "WeiDU",
+    "url": "https://github.com/WeiDUorg/weidu",
+    "revision": "13f207b12833ce9bbbb119625a9b43b287738c52",
+    "licence": "GPL-2.0",
+    "accessed": "2026-12-22",
+    "status": "catalogued",
+    "limitations": "Mod installer useful for packaging test resources. Not yet used."
+  },
+  {
+    "id": "eeex",
+    "name": "EEex",
+    "url": "https://github.com/Bubb13/EEex",
+    "revision": "a6d21abe44e20509f5d0259ccc6c7e7f9d12b285",
+    "licence": "None declared in the repository",
+    "accessed": "2026-12-22",
+    "status": "catalogued",
+    "limitations": "Modifies the running game: using it is a restricted method. Not reviewed."
+  },
+  {
+    "id": "infinityloader",
+    "name": "InfinityLoader",
+    "url": "https://github.com/Bubb13/InfinityLoader",
+    "revision": "817925caab3eb9cf600cfaf38853da8d30c28247",
+    "licence": "None declared in the repository",
+    "accessed": "2026-12-22",
+    "status": "catalogued",
+    "limitations": "As EEex. Not reviewed."
+  },
+  {
+    "id": "beamdog-patch-2.6",
+    "name": "Beamdog patch 2.6 announcement",
+    "url": "https://www.beamdog.com/news/patch-26-launches-today/",
+    "revision": null,
+    "licence": "Copyright Beamdog",
+    "accessed": "2026-12-22",
+    "status": "catalogued",
+    "limitations": "A search of the page found no core combat rule changes. The full forum change list was not reviewed."
+  }
+]

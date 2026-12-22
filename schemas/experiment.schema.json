@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment definition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "mechanic", "spec", "status", "priority", "method", "hypothesis", "competingHypotheses", "environment", "initialState", "actions", "candidateOutcomes", "observations", "evidence"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Z]+(-[A-Z0-9]+)*-\\d{3}$" },
+    "title": { "type": "string", "minLength": 5 },
+    "mechanic": { "type": "string", "minLength": 1 },
+    "spec": { "type": "string", "pattern": "^specs/.+\\.md$" },
+    "status": { "enum": ["not-executed", "executed", "blocked", "abandoned"] },
+    "priority": { "type": "integer", "minimum": 1 },
+    "method": { "enum": ["deterministic", "statistical", "state-transition"] },
+    "trials": { "type": "integer", "minimum": 1 },
+    "hypothesis": { "type": "string", "minLength": 10 },
+    "competingHypotheses": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "environment": {
+      "type": "object",
+      "required": ["gameVersion", "difficulty", "mods"],
+      "properties": {
+        "gameVersion": { "type": ["string", "null"] },
+        "platform": { "type": ["string", "null"] },
+        "difficulty": { "type": "string" },
+        "mods": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "initialState": { "type": "object" },
+    "parameters": { "type": "object" },
+    "actions": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["type"] } },
+    "candidateOutcomes": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "object", "required": ["interpretation"], "properties": { "interpretation": { "type": "string" } } }
+    },
+    "contradictions": { "type": "array", "items": { "type": "string", "pattern": "^CON-\\d{3}$" } },
+    "observations": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "array", "items": { "type": "string" } }
+  }
+}

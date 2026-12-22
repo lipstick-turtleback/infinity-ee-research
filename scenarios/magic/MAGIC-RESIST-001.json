@@ -1,0 +1,57 @@
+{
+  "id": "MAGIC-RESIST-001",
+  "title": "Do probability and magic resistance share a roll?",
+  "mechanic": "magic-resistance",
+  "spec": "specs/magic/magic-resistance.md",
+  "status": "not-executed",
+  "priority": 13,
+  "method": "statistical",
+  "trials": 200,
+  "hypothesis": "One 0-99 roll decides both effect probability and magic resistance.",
+  "competingHypotheses": [
+    "The two rolls are independent."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "target": {
+      "magicResistance": 50
+    },
+    "source": {
+      "effects": [
+        "marker A, probability 0-49",
+        "marker B, probability 50-99"
+      ],
+      "resistible": true
+    }
+  },
+  "parameters": {
+    "magicResistance": [
+      0,
+      50
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Apply the synthetic spell and record which marker, if any, appears."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "at50": "A never appears, B always when rolled",
+      "interpretation": "Shared roll"
+    },
+    {
+      "at50": "A and B each about 25%",
+      "interpretation": "Independent rolls"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

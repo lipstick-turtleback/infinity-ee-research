@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "level", "sourceId", "locator", "accessed", "claim", "gameVersions", "provenanceRisk"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^EV-[A-Z0-9]+(-[A-Z0-9]+)*$" },
+    "level": { "enum": ["E0", "E1", "E2", "E3", "E4", "E5"] },
+    "sourceId": { "type": "string", "minLength": 1 },
+    "locator": { "type": "string", "minLength": 1 },
+    "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "claim": { "type": "string", "minLength": 10 },
+    "gameVersions": { "type": "string", "minLength": 1 },
+    "provenanceRisk": { "enum": ["none", "re-derived"] },
+    "caveats": { "type": "string" },
+    "experimentIds": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "COMBAT-THAC0-001",
+  "title": "Does exactly meeting the target number hit?",
+  "mechanic": "thac0",
+  "spec": "specs/combat/thac0.md",
+  "status": "not-executed",
+  "priority": 1,
+  "method": "state-transition",
+  "trials": 5,
+  "hypothesis": "An attack hits when roll plus modifiers is greater than or equal to THAC0 minus target AC.",
+  "competingHypotheses": [
+    "The sum must be strictly greater than the target number."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "thac0": 14,
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "armorClass": 4,
+      "damageTypeModifiers": 0,
+      "hitPoints": "high enough to survive"
+    },
+    "needed": 10
+  },
+  "parameters": {
+    "naturalRoll": [
+      9,
+      10,
+      11
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Turn on to-hit roll feedback."
+    },
+    {
+      "type": "operator-step",
+      "description": "Attack until each natural roll of 9, 10 and 11 has appeared at least 5 times."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record the natural roll, the displayed modifier, the displayed total and hit or miss."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "roll9": "miss",
+      "roll10": "hit",
+      "roll11": "hit",
+      "interpretation": "Equal is enough"
+    },
+    {
+      "roll9": "miss",
+      "roll10": "miss",
+      "roll11": "hit",
+      "interpretation": "Strictly greater is required"
+    }
+  ],
+  "contradictions": [
+    "CON-001"
+  ],
+  "observations": [],
+  "evidence": []
+}

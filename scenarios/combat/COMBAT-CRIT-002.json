@@ -1,0 +1,69 @@
+{
+  "id": "COMBAT-CRIT-002",
+  "title": "Which wins when critical ranges overlap?",
+  "mechanic": "critical-misses",
+  "spec": "specs/combat/critical-misses.md",
+  "status": "not-executed",
+  "priority": 10,
+  "method": "state-transition",
+  "trials": 5,
+  "hypothesis": "A roll in both ranges is a critical hit.",
+  "competingHypotheses": [
+    "A roll in both ranges is a critical miss."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "criticalHitModifier": 10,
+      "criticalMissModifier": 10
+    },
+    "target": {
+      "helmet": false,
+      "armorClass": 0
+    }
+  },
+  "parameters": {
+    "naturalRoll": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Apply both modifiers with original test items."
+    },
+    {
+      "type": "operator-step",
+      "description": "Collect each listed natural roll at least 5 times."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record the outcome message."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "roll10": "critical hit",
+      "roll11": "critical hit",
+      "interpretation": "Hit takes precedence"
+    },
+    {
+      "roll10": "critical miss",
+      "roll11": "critical miss",
+      "interpretation": "Miss takes precedence"
+    }
+  ],
+  "contradictions": [
+    "CON-007"
+  ],
+  "observations": [],
+  "evidence": []
+}

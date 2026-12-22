@@ -1,0 +1,88 @@
+{
+  "id": "COMBAT-DAMAGE-001",
+  "title": "How is damage rounded after percentage resistance?",
+  "mechanic": "damage-rounding",
+  "spec": "specs/combat/damage-rounding.md",
+  "status": "not-executed",
+  "priority": 2,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "The resisted part is rounded toward zero and subtracted, so 11 damage at 50% resistance deals 6.",
+  "competingHypotheses": [
+    "The final damage is rounded down, so the same hit deals 5.",
+    "The result is rounded to nearest."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "weapon": "synthetic weapon, 1d1 plus a fixed bonus",
+      "modifiers": "no luck, fatigue, style, proficiency, ability or situational modifiers"
+    },
+    "target": {
+      "hitPoints": 100,
+      "stoneskin": 0
+    }
+  },
+  "parameters": {
+    "damage": [
+      1,
+      3,
+      11
+    ],
+    "resistancePercent": [
+      -50,
+      0,
+      1,
+      50,
+      99,
+      100,
+      125
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Create a weapon whose damage is exactly the listed value."
+    },
+    {
+      "type": "operator-step",
+      "description": "Set the target's resistance to that damage type."
+    },
+    {
+      "type": "operator-step",
+      "description": "Hit once per condition without a critical."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record hit points before and after, and the displayed damage."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "damage11at50": 6,
+      "interpretation": "Resisted part rounded toward zero"
+    },
+    {
+      "damage11at50": 5,
+      "interpretation": "Final damage rounded down"
+    },
+    {
+      "damage3at50": 2,
+      "damage11at50": 6,
+      "damage11at1": 11,
+      "interpretation": "Round to nearest also fits; compare 1 damage at 50% and 3 at -50%"
+    },
+    {
+      "damage11at125": "target heals",
+      "interpretation": "Resistance above 100% heals"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

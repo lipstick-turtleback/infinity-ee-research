@@ -1,0 +1,61 @@
+{
+  "id": "COMBAT-SAVE-002",
+  "title": "Do effects of one spell share a save roll?",
+  "mechanic": "saving-throws",
+  "spec": "specs/combat/saving-throws.md",
+  "status": "not-executed",
+  "priority": 12,
+  "method": "statistical",
+  "trials": 100,
+  "hypothesis": "All effects of one spell that use the same save type share one roll.",
+  "competingHypotheses": [
+    "Every effect rolls separately."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "target": {
+      "saveVersusSpell": 11,
+      "magicResistance": 0
+    },
+    "source": {
+      "effects": [
+        "marker A, save negates",
+        "marker B, save negates"
+      ]
+    }
+  },
+  "parameters": {
+    "spacing": [
+      "same spell",
+      "two spells one round apart"
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Apply a synthetic spell with two visible harmless markers, both with the same save."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record which markers appear."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "sameSpell": "A and B always together",
+      "interpretation": "Shared roll"
+    },
+    {
+      "sameSpell": "only one marker about half the time",
+      "interpretation": "Separate rolls"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}

@@ -1,0 +1,8 @@
+{
+  "installDir": "/absolute/path/to/your/lawfully/acquired/BG2EE",
+  "gameVersion": "read this from the in-game main menu",
+  "platform": "macos",
+  "store": "steam | gog | beamdog | app-store",
+  "language": "en_US",
+  "mods": []
+}

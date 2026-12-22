@@ -1,0 +1,75 @@
+{
+  "id": "COMBAT-SPEED-001",
+  "title": "Which modifiers change weapon speed?",
+  "mechanic": "weapon-speed",
+  "spec": "specs/combat/weapon-speed.md",
+  "status": "not-executed",
+  "priority": 16,
+  "method": "statistical",
+  "trials": 60,
+  "hypothesis": "Proficiency rank does not change attack speed, and haste adds to other speed effects.",
+  "competingHypotheses": [
+    "Ranks 4 and 5 are faster by 1 and 3.",
+    "Haste replaces other speed effects."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "weaponSpeed": 7,
+      "attacksPerRound": 1
+    },
+    "target": {
+      "immuneToDamage": true
+    }
+  },
+  "parameters": {
+    "proficiencyRank": [
+      3,
+      4,
+      5
+    ],
+    "hasted": [
+      false,
+      true
+    ],
+    "speedItem": [
+      0,
+      3
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Record the screen from giving the attack order to the first attack, with both parties already in range."
+    },
+    {
+      "type": "operator-step",
+      "description": "Repeat each condition at least 60 times and compare the mean delay."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "rank3vs5": "same mean delay",
+      "interpretation": "Proficiency speed ignored"
+    },
+    {
+      "rank5": "about 2 s shorter",
+      "interpretation": "Proficiency speed applied"
+    },
+    {
+      "hasteWithItem": "faster than either alone",
+      "interpretation": "Bonuses combine"
+    }
+  ],
+  "contradictions": [
+    "CON-003",
+    "CON-009"
+  ],
+  "observations": [],
+  "evidence": []
+}

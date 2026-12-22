@@ -1,0 +1,66 @@
+{
+  "id": "COMBAT-SAVE-001",
+  "title": "How is a saving throw compared, and does luck count?",
+  "mechanic": "saving-throws",
+  "spec": "specs/combat/saving-throws.md",
+  "status": "not-executed",
+  "priority": 11,
+  "method": "state-transition",
+  "trials": 435,
+  "hypothesis": "A save succeeds when roll plus bonuses is at least the save value, and luck does not count.",
+  "competingHypotheses": [
+    "Luck is added to the roll.",
+    "The roll must exceed the save value."
+  ],
+  "environment": {
+    "gameVersion": null,
+    "platform": null,
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "target": {
+      "saveVersusSpell": 11,
+      "magicResistance": 0
+    },
+    "source": {
+      "effect": "harmless synthetic effect, save negates, level 0 modifier"
+    }
+  },
+  "parameters": {
+    "luck": [
+      -5,
+      0,
+      5
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Apply the effect repeatedly with save feedback turned on."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record the displayed save roll when shown, and whether the effect took hold."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "successRateLuck0": "50%",
+      "successRateLuck5": "50%",
+      "interpretation": "Equal succeeds and luck is ignored"
+    },
+    {
+      "successRateLuck0": "50%",
+      "successRateLuck5": "75%",
+      "interpretation": "Equal succeeds and luck is added"
+    },
+    {
+      "successRateLuck0": "45%",
+      "interpretation": "Strictly greater is required"
+    }
+  ],
+  "contradictions": [],
+  "observations": [],
+  "evidence": []
+}
