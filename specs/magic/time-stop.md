@@ -29,7 +29,8 @@ The rules below describe GemRB.
 3. At most one time stop is in force. A new one takes over, bringing its own owner and end time, even when it ends earlier than the old one would have. [EV-GJS-TIMESTOPREPLACE]
 4. The game clock does not stop, and the durations of effects keep counting down. [EV-GJS-TIMESTOPCLOCK]
 5. Ordinary projectiles in flight hang motionless. [EV-GJS-TIMESTOPCLOCK]
-6. An attack on a frozen creature hits without needing a successful roll. [EV-GJS-TIMESTOPHIT]
+6. An attack on a frozen creature hits automatically. [EV-GJS-TIMESTOPHIT]
+   - Whether an attack on a helpless target can still miss is disputed and open as [CON-014](../../research/contradictions/CON-014.md). The fact behind this rule names no exception. No fact cited here gives the other side.
 
 ## Mathematical formulas
 
@@ -45,9 +46,11 @@ end time = start time of the newest time stop + its real length
 | --- | --- | --- | --- |
 | Owner | Yes | Not covered by the facts | [EV-GJS-TIMESTOP] |
 | Immune to time stop | Yes | Not covered by the facts | [EV-GJS-TIMESTOP] |
-| Any other | No | Hit automatically | [EV-GJS-TIMESTOP, EV-GJS-TIMESTOPHIT] |
+| Any other | No | Hit automatically (disputed, CON-014) | [EV-GJS-TIMESTOP, EV-GJS-TIMESTOPHIT] |
 
 ## Synthetic examples
+
+The creatures and times are made up.
 
 - Creature A starts a time stop at second 0 with a listed duration of 36 seconds. It is due to end at second 18. At second 4, creature B, which is immune, starts one with a listed duration of 12 seconds. B becomes the owner, and time stop ends at 4 + 6 = 10 seconds. From second 4, A is frozen unless A is also immune. [EV-GJS-TIMESTOP, EV-GJS-TIMESTOPHALF, EV-GJS-TIMESTOPREPLACE]
 - A frozen creature has an effect with 25 seconds left when an 18 second time stop begins. When it ends, 25 - 18 = 7 seconds remain. [EV-GJS-TIMESTOPCLOCK]
@@ -67,7 +70,7 @@ end time = start time of the newest time stop + its real length
 - Does BG2:EE behave as GemRB does on each of these rules?
 - Which projectiles are not ordinary, and how do they behave while time is stopped?
 - Do waiting projectiles resume their old path when time stop ends, even if the target has moved?
-- Do automatic hits still allow critical hits or critical misses?
+- Can an attack on a frozen creature miss in BG2:EE, and can it be a critical hit?
 - Does time stop cover only the current area, or the whole game?
 - What happens if the owner dies or leaves the area?
 

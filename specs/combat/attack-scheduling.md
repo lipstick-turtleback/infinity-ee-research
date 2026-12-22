@@ -44,7 +44,8 @@ IESDP gives the following. What limits the hasted rate is disputed: see
 8. Normal haste adds one attack and rounds down, to at most 6. [EV-IESDP-OP16]
 9. Improved haste doubles the attacks, to at most 10. [EV-IESDP-OP16]
 10. Weak haste rounds a half attack up, to at most 5. [EV-IESDP-OP16]
-11. Haste halves the round timer that attacks use. [EV-IESDP-OP16]
+11. Haste halves the round timer that attacks use. [EV-IESDP-OP16] How haste makes attacks come sooner
+    is disputed: [CON-019](../../research/contradictions/CON-019.md).
 
 ## Mathematical formulas
 
@@ -90,6 +91,7 @@ round. It has not been executed.
 
 - Do rounds of attacks repeat every 90 or every 100 ticks in BG2:EE?
 - Does haste both raise the number of attacks and halve the timer, or do these describe one change?
+- If haste halves the timer, does that shorten the delay before the first attack, the gaps, or both?
 - How is initiative converted into a delay in ticks?
 - How is a gap rounded when it is not a whole number, such as 22.5 ticks for 4 attacks?
 - Does a round restart when the attacker changes target?

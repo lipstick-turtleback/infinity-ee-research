@@ -12,8 +12,8 @@
     "The hands alternate through the round."
   ],
   "environment": {
-    "gameVersion": null,
-    "platform": null,
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
     "difficulty": "core-rules",
     "mods": []
   },

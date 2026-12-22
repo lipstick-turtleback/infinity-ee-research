@@ -67,7 +67,7 @@ First matching row applies. The order of the rows is GemRB's. [EV-GEMRB-ATTACK, 
 
 ## Synthetic examples
 
-To-hit value 10 and target AC 2 give *needed* = 8. No critical or helpless rule applies.
+The numbers are made up. To-hit value 10 and target AC 2 give *needed* = 8. No critical or helpless rule applies.
 
 | Total | Strict test (GemRB) | Player log |
 | --- | --- | --- |
@@ -78,8 +78,15 @@ To-hit value 10 and target AC 2 give *needed* = 8. No critical or helpless rule 
 The two readings differ on one total only, which is one face of a d20, or 5 percentage points.
 [EV-GEMRB-ATTACK, EV-FORUM-TOHITLOG]
 
-Reach in GemRB: a listed range of 4 feet reaches 4 + 1 = 5 feet, before creature sizes are
+Reach in GemRB, with a made-up weapon: a listed range of 4 feet reaches 4 + 1 = 5 feet, before creature sizes are
 added. Against a door, 5 + 10 = 15 feet, if sight allows. [EV-GJS-REACH]
+
+## Experiment scenarios
+
+- [COMBAT-HELPLESS-001](../../scenarios/combat/COMBAT-HELPLESS-001.json) asks whether a natural 1 can miss a helpless target. It has not been executed. The competing answers are:
+  - every attack on a helpless target hits, as IESDP says; [EV-IESDP-ITMEXT]
+  - a natural 1 misses, as in GemRB; [EV-GEMRB-ATTACK]
+  - helpless targets are only easier to hit, so other low rolls can miss too. No cited fact supports this one.
 
 ## Version differences
 
@@ -122,7 +129,6 @@ Up to version 2.3, only the latest effect that widens a critical range applies. 
 - **Boundary conditions**: the facts collected so far do not cover it.
 - **Special cases**: the facts collected so far do not cover it.
 - **Known quirks**: the facts collected so far do not cover it.
-- **Experiment scenarios**: the facts collected so far do not cover it.
 - **Acceptance criteria**: the facts collected so far do not cover it.
 - **Comparison with GemRB**: the facts collected so far do not cover it.
 - **Implementation considerations**: the facts collected so far do not cover it.

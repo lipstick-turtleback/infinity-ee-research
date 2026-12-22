@@ -15,6 +15,7 @@
     "experiment": "node tools/experiment-runner/cli.js",
     "scenarios": "node tools/scenario-generator/cli.js",
     "observe": "node tools/observation-recorder/cli.js",
+    "test-mod": "node tools/test-mod/cli.js",
     "compare": "node tools/trace-comparator/cli.js",
     "inspect": "node tools/resource-inspector/cli.js",
     "check": "npm test && npm run validate && npm run coverage -- --check"

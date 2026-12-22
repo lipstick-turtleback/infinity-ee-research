@@ -1,0 +1,81 @@
+{
+  "id": "MAGIC-CASTTIME-001",
+  "title": "Does slow double casting time or add 2?",
+  "mechanic": "casting-time",
+  "spec": "specs/magic/casting-time.md",
+  "status": "not-executed",
+  "priority": 21,
+  "method": "deterministic",
+  "trials": 5,
+  "hypothesis": "Slow doubles the casting time.",
+  "competingHypotheses": [
+    "Slow adds 2 units, and the result is limited to 10.",
+    "Slow does not change the casting time."
+  ],
+  "environment": {
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "caster": {
+      "castingSpeedBonus": 0,
+      "hasted": false
+    },
+    "spell": {
+      "description": "original test spell with a visible effect at the moment casting ends"
+    }
+  },
+  "parameters": {
+    "baseCastingTime": [
+      1,
+      5,
+      9
+    ],
+    "slowed": [
+      false,
+      true
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Record the screen at a known, constant frame rate."
+    },
+    {
+      "type": "operator-step",
+      "description": "Cast the spell at the caster and count frames from the start of casting to its effect."
+    },
+    {
+      "type": "operator-step",
+      "description": "Use the unslowed runs to measure the length of one unit and any fixed delay. Subtract the delay before comparing."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "base1Slowed": "2 units",
+      "base5Slowed": "10 units",
+      "interpretation": "Slow doubles casting time"
+    },
+    {
+      "base1Slowed": "3 units",
+      "base5Slowed": "7 units",
+      "interpretation": "Slow adds 2"
+    },
+    {
+      "base1Slowed": "1 unit",
+      "base5Slowed": "5 units",
+      "interpretation": "Slow has no effect on casting time"
+    },
+    {
+      "base9Slowed": "10 units",
+      "interpretation": "A limit of 10 applies, whichever rule holds"
+    }
+  ],
+  "contradictions": [
+    "CON-013"
+  ],
+  "observations": [],
+  "evidence": []
+}

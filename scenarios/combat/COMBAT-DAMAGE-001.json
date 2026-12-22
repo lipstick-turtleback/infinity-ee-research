@@ -13,10 +13,12 @@
     "The result is rounded to nearest."
   ],
   "environment": {
-    "gameVersion": null,
-    "platform": null,
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
     "difficulty": "core-rules",
-    "mods": []
+    "mods": [
+      "zr-test-mod"
+    ]
   },
   "initialState": {
     "attacker": {

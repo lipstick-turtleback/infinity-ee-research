@@ -29,13 +29,14 @@ effects, proficiency and haste. The last two are disputed.
    - IESDP: the proficiency table lists improvements for ranks 4 and 5, but the game ignores them.
      [EV-IESDP-WSPECIAL]
    - GemRB: the table's speed column is added to attack speed. [EV-GEMRB-PROFSPEED]
-6. Haste halves the round timer that attacks use. It also changes the number of attacks: normal haste
+6. According to IESDP, haste halves the round timer that attacks use. [EV-IESDP-OP16] How haste makes
+   attacks come sooner is disputed: [CON-019](../../research/contradictions/CON-019.md).
+   Haste also changes the number of attacks: normal haste
    adds one and rounds down, improved haste doubles, and weak haste rounds a half up. IESDP gives
    caps of 6, 10 and 5 in that order. [EV-IESDP-OP16] The caps are disputed:
    [CON-004](../../research/contradictions/CON-004.md).
 7. Whether physical speed bonuses combine with haste is an open question:
    [CON-009](../../research/contradictions/CON-009.md).
-
 8. The source for rule 1 also covers hitting. It says that a helpless or time-stopped target
    is always hit. [EV-IESDP-ITMEXT] For helpless targets this is disputed:
    [CON-014](../../research/contradictions/CON-014.md).
@@ -67,7 +68,7 @@ second in round 3. Only the second counts, even if the first was stronger. [EV-I
 ## Unresolved questions
 
 - Do proficiency ranks 4 and 5 make attacks faster in BG2:EE?
-- Does haste change the speed value itself, or only the round timer?
+- Does haste change the speed value itself, or halve the round timer?
 - When the last speed effect ends, does an earlier one that is still running take over?
 - Is the limit of 0 to 10 applied after every modifier or once at the end?
 - How does a speed value translate into a moment within the round?

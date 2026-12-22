@@ -1,0 +1,81 @@
+{
+  "id": "COMBAT-HELPLESS-001",
+  "title": "Can a natural 1 miss a helpless target?",
+  "mechanic": "attack-resolution",
+  "spec": "specs/combat/attack-resolution.md",
+  "status": "not-executed",
+  "priority": 22,
+  "method": "state-transition",
+  "trials": 5,
+  "hypothesis": "Every attack on a helpless target hits, whatever the roll.",
+  "competingHypotheses": [
+    "A natural 1 misses a helpless target.",
+    "Helpless targets are only easier to hit, so other low rolls can miss too."
+  ],
+  "environment": {
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "thac0": 20,
+      "criticalMissModifier": 0
+    },
+    "target": {
+      "armorClass": -20,
+      "hitPoints": "enough to survive the whole run"
+    }
+  },
+  "parameters": {
+    "targetState": [
+      "held",
+      "sleeping"
+    ],
+    "naturalRoll": [
+      1,
+      2
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Turn on the display of attack rolls."
+    },
+    {
+      "type": "operator-step",
+      "description": "Attack until each listed natural roll has been seen at least 5 times for each target state. About 100 attacks give five natural 1s on average."
+    },
+    {
+      "type": "operator-step",
+      "description": "Record the roll, the outcome message and whether damage was dealt."
+    },
+    {
+      "type": "operator-step",
+      "description": "If damage wakes the sleeping target, apply the sleep again before the next attack."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "roll1": "hit",
+      "roll2": "hit",
+      "interpretation": "Helpless targets are always hit"
+    },
+    {
+      "roll1": "miss",
+      "roll2": "hit",
+      "interpretation": "A natural 1 still misses"
+    },
+    {
+      "roll1": "miss",
+      "roll2": "miss",
+      "interpretation": "There is no automatic hit for this state"
+    }
+  ],
+  "contradictions": [
+    "CON-014"
+  ],
+  "observations": [],
+  "evidence": []
+}

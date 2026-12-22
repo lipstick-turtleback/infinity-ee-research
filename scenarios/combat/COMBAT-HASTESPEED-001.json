@@ -1,0 +1,76 @@
+{
+  "id": "COMBAT-HASTESPEED-001",
+  "title": "How does haste make attacks come sooner?",
+  "mechanic": "haste-and-slow",
+  "spec": "specs/combat/haste-and-slow.md",
+  "status": "not-executed",
+  "priority": 26,
+  "method": "statistical",
+  "trials": 60,
+  "hypothesis": "Haste halves the time in which attacks are made: the first delay, the gaps between attacks, or both.",
+  "competingHypotheses": [
+    "Haste shortens the delay by the same 2 speed points for every weapon."
+  ],
+  "environment": {
+    "gameVersion": "2.7.3.0",
+    "platform": "macos",
+    "difficulty": "core-rules",
+    "mods": []
+  },
+  "initialState": {
+    "attacker": {
+      "otherSpeedEffects": "none"
+    },
+    "target": {
+      "immuneToDamage": true
+    }
+  },
+  "parameters": {
+    "weaponSpeed": [
+      4,
+      9
+    ],
+    "hasted": [
+      false,
+      true
+    ],
+    "attacksPerRound": [
+      1,
+      3
+    ]
+  },
+  "actions": [
+    {
+      "type": "operator-step",
+      "description": "Record the screen from giving the attack order to the end of the second round, with both parties already in range. Note the delay before the first attack and the gaps between later ones."
+    },
+    {
+      "type": "operator-step",
+      "description": "Repeat each condition at least 60 times. Compare the mean delay and the mean gap with and without haste, allowing for the attack that haste adds."
+    }
+  ],
+  "candidateOutcomes": [
+    {
+      "firstDelaySaving": "about half, so larger for weapon speed 9 than for 4",
+      "interpretation": "The first delay is halved"
+    },
+    {
+      "firstDelaySaving": "the same for both weapon speeds",
+      "interpretation": "A fixed number of speed points"
+    },
+    {
+      "gaps": "shorter than the added attack explains",
+      "interpretation": "The gaps are halved too"
+    },
+    {
+      "firstDelaySaving": "none",
+      "gaps": "explained by the added attack",
+      "interpretation": "Haste only adds attacks"
+    }
+  ],
+  "contradictions": [
+    "CON-019"
+  ],
+  "observations": [],
+  "evidence": []
+}

@@ -141,7 +141,9 @@
     "provenanceRisk": "none",
     "topics": [
       "combat/attacks-per-round",
-      "effects/effect-timing-modes"
+      "effects/effect-timing-modes",
+      "quirks/effect-stacking-quirks",
+      "quirks/version-specific-quirks"
     ]
   },
   {
@@ -171,7 +173,8 @@
     "topics": [
       "combat/attack-scheduling",
       "combat/haste-and-slow",
-      "combat/weapon-speed"
+      "combat/weapon-speed",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -242,7 +245,8 @@
     "gameVersions": "BG2:EE (exact version not stated)",
     "provenanceRisk": "none",
     "topics": [
-      "magic/dispel-magic"
+      "magic/dispel-magic",
+      "quirks/version-specific-quirks"
     ]
   },
   {
@@ -255,7 +259,8 @@
     "gameVersions": "Original BG2, not the Enhanced Edition",
     "provenanceRisk": "none",
     "topics": [
-      "magic/dispel-magic"
+      "magic/dispel-magic",
+      "quirks/version-specific-quirks"
     ]
   },
   {
@@ -286,7 +291,8 @@
       "combat/critical-hits",
       "combat/dual-wielding",
       "combat/thac0",
-      "quirks/combat-quirks"
+      "quirks/combat-quirks",
+      "quirks/effect-stacking-quirks"
     ]
   },
   {
@@ -300,7 +306,9 @@
     "provenanceRisk": "none",
     "topics": [
       "combat/initiative",
-      "combat/weapon-speed"
+      "combat/weapon-speed",
+      "effects/effect-replacement",
+      "quirks/effect-stacking-quirks"
     ]
   },
   {
@@ -342,7 +350,8 @@
       "combat/attack-resolution",
       "combat/critical-hits",
       "combat/critical-misses",
-      "quirks/combat-quirks"
+      "quirks/combat-quirks",
+      "quirks/version-specific-quirks"
     ]
   },
   {
@@ -414,7 +423,8 @@
     "provenanceRisk": "none",
     "caveats": "The page itself says \"appears to\".",
     "topics": [
-      "gameplay/dice-and-probability"
+      "gameplay/dice-and-probability",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -441,6 +451,7 @@
     "gameVersions": "BG2:EE (exact version not stated)",
     "provenanceRisk": "none",
     "topics": [
+      "effects/effect-data-model",
       "effects/effect-duration",
       "effects/effect-lifecycle",
       "effects/effect-timing-modes",
@@ -460,6 +471,7 @@
       "combat/attack-scheduling",
       "gameplay/game-time",
       "gameplay/rounds-and-turns",
+      "quirks/timing-quirks",
       "world/resting"
     ]
   },
@@ -532,7 +544,8 @@
     "topics": [
       "combat/attack-scheduling",
       "combat/attacks-per-round",
-      "gameplay/rounds-and-turns"
+      "gameplay/rounds-and-turns",
+      "quirks/timing-quirks"
     ]
   },
   {
@@ -620,7 +633,8 @@
       "combat/damage-rounding",
       "combat/damage-types",
       "combat/resistances",
-      "quirks/combat-quirks"
+      "quirks/combat-quirks",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -694,7 +708,8 @@
     "provenanceRisk": "none",
     "topics": [
       "combat/damage-rounding",
-      "combat/saving-throws"
+      "combat/saving-throws",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -708,7 +723,8 @@
     "provenanceRisk": "none",
     "topics": [
       "gameplay/dice-and-probability",
-      "magic/magic-resistance"
+      "magic/magic-resistance",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -804,7 +820,8 @@
     "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
     "provenanceRisk": "none",
     "topics": [
-      "combat/haste-and-slow"
+      "combat/haste-and-slow",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -845,7 +862,8 @@
     "topics": [
       "combat/attack-scheduling",
       "gameplay/game-time",
-      "gameplay/rounds-and-turns"
+      "gameplay/rounds-and-turns",
+      "quirks/timing-quirks"
     ]
   },
   {
@@ -1114,7 +1132,9 @@
     "provenanceRisk": "none",
     "topics": [
       "characters/derived-stats",
-      "effects/effect-stacking"
+      "effects/effect-data-model",
+      "effects/effect-stacking",
+      "quirks/effect-stacking-quirks"
     ]
   },
   {
@@ -1155,6 +1175,7 @@
     "provenanceRisk": "none",
     "topics": [
       "combat/haste-and-slow",
+      "quirks/movement-quirks",
       "simulation/movement"
     ]
   },
@@ -1451,7 +1472,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "ai/hostility"
+      "ai/hostility",
+      "effects/effect-replacement"
     ]
   },
   {
@@ -1464,7 +1486,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "ai/script-execution"
+      "ai/script-execution",
+      "quirks/ai-quirks"
     ]
   },
   {
@@ -1883,7 +1906,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "characters/experience-and-leveling"
+      "characters/experience-and-leveling",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -1923,7 +1947,8 @@
     "provenanceRisk": "none",
     "topics": [
       "characters/experience-and-leveling",
-      "characters/multiclassing"
+      "characters/multiclassing",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -2030,7 +2055,8 @@
     "provenanceRisk": "none",
     "topics": [
       "combat/attack-resolution",
-      "combat/combat-state-machine"
+      "combat/combat-state-machine",
+      "combat/target-selection"
     ]
   },
   {
@@ -2043,7 +2069,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "combat/combat-state-machine"
+      "combat/combat-state-machine",
+      "combat/target-selection"
     ]
   },
   {
@@ -2374,7 +2401,8 @@
     "provenanceRisk": "none",
     "topics": [
       "magic/casting-time",
-      "magic/spellcasting-state-machine"
+      "magic/spellcasting-state-machine",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -2645,7 +2673,8 @@
     "caveats": "This makes a specialist's own school harder to learn, which is the opposite of what one would expect. It may be a mistake in GemRB. Test it in BG2:EE.",
     "topics": [
       "characters/ability-scores",
-      "magic/spell-selection"
+      "magic/spell-selection",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -2724,7 +2753,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "magic/wild-magic"
+      "magic/wild-magic",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -2738,7 +2768,8 @@
     "provenanceRisk": "none",
     "caveats": "Follows from the reported formula and needs confirming.",
     "topics": [
-      "magic/wild-magic"
+      "magic/wild-magic",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -2819,6 +2850,7 @@
     "provenanceRisk": "none",
     "topics": [
       "rendering/coordinate-systems",
+      "rendering/world-to-screen",
       "simulation/movement"
     ]
   },
@@ -2886,6 +2918,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/movement-quirks",
       "simulation/collision",
       "simulation/personal-space"
     ]
@@ -2913,6 +2946,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/movement-quirks",
       "simulation/collision"
     ]
   },
@@ -2926,6 +2960,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "simulation/action-queues",
       "simulation/movement"
     ]
   },
@@ -2939,6 +2974,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/movement-quirks",
       "simulation/movement"
     ]
   },
@@ -3109,6 +3145,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "rendering/hit-testing",
       "ui/mouse-interactions",
       "world/doors"
     ]
@@ -3460,6 +3497,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "gameplay/game-state-transitions",
       "gameplay/game-time",
       "simulation/save-load-state"
     ]
@@ -3474,6 +3512,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/timing-quirks",
       "simulation/simulation-clock"
     ]
   },
@@ -3487,6 +3526,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/timing-quirks",
       "simulation/simulation-clock"
     ]
   },
@@ -3500,6 +3540,7 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "quirks/timing-quirks",
       "simulation/simulation-clock"
     ]
   },
@@ -3514,6 +3555,7 @@
     "provenanceRisk": "none",
     "topics": [
       "inventory/containers",
+      "ui/container-window",
       "world/containers"
     ]
   },
@@ -3555,6 +3597,7 @@
     "provenanceRisk": "none",
     "caveats": "Bags are a separate kind of item and do have a capacity.",
     "topics": [
+      "ui/container-window",
       "world/containers"
     ]
   },
@@ -3569,7 +3612,8 @@
     "provenanceRisk": "none",
     "topics": [
       "inventory/containers",
-      "ui/action-bar"
+      "ui/action-bar",
+      "ui/container-window"
     ]
   },
   {
@@ -3596,7 +3640,8 @@
     "provenanceRisk": "none",
     "caveats": "Follows from the reported freezing of actions. Confirm in play.",
     "topics": [
-      "gameplay/pause-and-resume"
+      "gameplay/pause-and-resume",
+      "simulation/action-queues"
     ]
   },
   {
@@ -3609,7 +3654,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "gameplay/pause-and-resume"
+      "gameplay/pause-and-resume",
+      "ui/pause-indicators"
     ]
   },
   {
@@ -3623,7 +3669,8 @@
     "provenanceRisk": "none",
     "topics": [
       "dialogue/dialogue-state-machine",
-      "gameplay/pause-and-resume"
+      "gameplay/pause-and-resume",
+      "quirks/ui-quirks"
     ]
   },
   {
@@ -3636,8 +3683,10 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "gameplay/game-state-transitions",
       "gameplay/pause-and-resume",
-      "ui/inventory-screen"
+      "ui/inventory-screen",
+      "ui/screen-navigation"
     ]
   },
   {
@@ -3651,7 +3700,9 @@
     "provenanceRisk": "none",
     "topics": [
       "gameplay/pause-and-resume",
-      "rendering/animation-timing"
+      "quirks/version-specific-quirks",
+      "rendering/animation-timing",
+      "ui/pause-indicators"
     ]
   },
   {
@@ -3769,7 +3820,9 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
+      "inventory/drag-and-drop",
       "inventory/inventory-state",
+      "quirks/inventory-quirks",
       "ui/inventory-screen"
     ]
   },
@@ -3783,7 +3836,9 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "inventory/inventory-state"
+      "inventory/inventory-state",
+      "inventory/item-stacking",
+      "quirks/inventory-quirks"
     ]
   },
   {
@@ -3945,7 +4000,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "inventory/pricing"
+      "inventory/pricing",
+      "quirks/rounding-quirks"
     ]
   },
   {
@@ -4240,7 +4296,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "magic/contingencies"
+      "magic/contingencies",
+      "quirks/spellcasting-quirks"
     ]
   },
   {
@@ -4351,7 +4408,9 @@
     "provenanceRisk": "none",
     "topics": [
       "effects/effect-stacking",
-      "inventory/equipment-slots"
+      "inventory/equipment-slots",
+      "quirks/effect-stacking-quirks",
+      "quirks/inventory-quirks"
     ]
   },
   {
@@ -4586,7 +4645,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "ai/action-execution"
+      "ai/action-execution",
+      "simulation/action-queues"
     ]
   },
   {
@@ -4599,7 +4659,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "ai/action-execution"
+      "ai/action-execution",
+      "simulation/action-queues"
     ]
   },
   {
@@ -4613,7 +4674,8 @@
     "provenanceRisk": "none",
     "topics": [
       "ai/action-execution",
-      "ai/script-execution"
+      "ai/script-execution",
+      "simulation/action-queues"
     ]
   },
   {
@@ -4627,7 +4689,8 @@
     "provenanceRisk": "none",
     "topics": [
       "ai/action-execution",
-      "ai/action-interruption"
+      "ai/action-interruption",
+      "simulation/action-queues"
     ]
   },
   {
@@ -4654,7 +4717,8 @@
     "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
     "provenanceRisk": "none",
     "topics": [
-      "ai/action-execution"
+      "ai/action-execution",
+      "simulation/action-queues"
     ]
   },
   {
@@ -4749,6 +4813,2909 @@
     "topics": [
       "combat/critical-hits",
       "combat/damage-calculation"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWLAYERS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "A frame is built from bottom to top: ground, markers for movement targets, background scenery animations, outlines of doors, containers and traps, creatures and other objects, weather, fog of war, and last the text above heads. Only scenery animations marked as background belong to that lower layer. The rest are ordered together with creatures.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-depth-order",
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWDEPTH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Living creatures, scenery animations, spell animations, projectiles and particle effects share one drawing order. Objects lower on the screen are drawn later and cover those above them. For a creature the point that counts is where its feet stand.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-depth-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWHEIGHT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "A scenery animation can carry a height that is added to its position for ordering. A tree top can therefore cover a creature that stands south of it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/occlusion",
+      "rendering/sprite-depth-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWDEAD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Dead creatures are drawn before everything that is alive. Item piles are drawn next, so a pile lies on top of a corpse and beneath the living.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-depth-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWTIES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "When positions are equal, the drawing order is projectile, particle effect, scenery animation, spell animation and then creature.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-depth-order"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWPARTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "One creature is drawn from bottom to top as: effects placed under it, its ground circle, mirror images and blur copies behind it, its shadow, its body and gear, copies in front, and effects placed over it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-depth-order",
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWGEAR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Weapon and shield are separate parts of a creature's picture. Whether they appear in front of or behind the body depends on the direction the creature faces.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/directional-animation"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAWFLY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature's picture is placed at its ground position relative to the visible area. A flying creature is shifted up by its elevation, but its place in the drawing order does not change.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-positioning"
+    ]
+  },
+  {
+    "id": "EV-GJS-CIRCLESIZE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "The ground circle is an ellipse, wider than it is high. For creature size 1 the radii are 12 by 9 pixels. For larger sizes they are 16 by 12 multiplied by the size minus one, so size 3 has 32 by 24. Size 0 has no circle.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/selection-indicators"
+    ]
+  },
+  {
+    "id": "EV-GJS-CIRCLECOLOUR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Circle colours are green for the party, allies and charmed creatures, red for enemies, yellow for panicked creatures, white for the creature being talked to, magenta for a creature that cannot be selected, and cyan for the rest. If several apply, magenta wins, then yellow, then white, and only then the allegiance.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/selection-indicators"
+    ]
+  },
+  {
+    "id": "EV-GJS-CIRCLEHIDE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "No circle is drawn for dead creatures, unseen enemies or creatures marked to have none. During a cutscene only the speaker has one.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/selection-indicators"
+    ]
+  },
+  {
+    "id": "EV-GJS-FLOATTEXT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Speech above heads is drawn above the fog of war, so fog never hides it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/floating-feedback"
+    ]
+  },
+  {
+    "id": "EV-GJS-FLOATTIME",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Text above a head stays for about six seconds and fades near the end.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/floating-feedback"
+    ]
+  },
+  {
+    "id": "EV-GJS-FLOATDAMAGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "GemRB shows no damage numbers above creatures. Attack results appear only in the message log.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "A choice of GemRB. BG2:EE may differ.",
+    "topics": [
+      "ui/floating-feedback"
+    ]
+  },
+  {
+    "id": "EV-GJS-CAMCENTRE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "The view can be set to follow the selected character. On entering an area through a load it centres on the first selected party member.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/camera",
+      "ui/camera-controls"
+    ]
+  },
+  {
+    "id": "EV-GJS-CAMLIMIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "The view can move 64 pixels past the left and right edges of an area and not past the top. At the bottom it can move 50 pixels further than the height of the message window.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/camera",
+      "ui/camera-controls"
+    ]
+  },
+  {
+    "id": "EV-GJS-CAMSMALL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "An area smaller than the view is centred.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/camera"
+    ]
+  },
+  {
+    "id": "EV-GJS-CAMZOOM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Zoom changes in steps of 5 percentage points, 27 in all, from 25% to 160%, around the centre of the view.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Limits set by GemRB. BG2:EE may use others.",
+    "topics": [
+      "rendering/camera",
+      "ui/camera-controls",
+      "ui/zoom-and-scaling"
+    ]
+  },
+  {
+    "id": "EV-GJS-CAMZOOMSAVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "The zoom level is stored in the saved game and restored on loading.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/zoom-and-scaling"
+    ]
+  },
+  {
+    "id": "EV-GJS-VIEWCULL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "Only the ground tiles that touch the visible area are drawn. Tiles are 64 by 64 pixels.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/world-to-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-VIEWPOS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/draw-order.md",
+    "accessed": "2026-12-22",
+    "claim": "The place of anything on screen is its position in the area minus the top left corner of the view, then scaled by the zoom.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/sprite-positioning",
+      "rendering/world-to-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-LIGHTMAP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/lighting.md",
+    "accessed": "2026-12-22",
+    "claim": "Each area has a light picture. A creature takes the colour found at its position and is tinted with it. The colour is read from one cell and is not blended with neighbouring cells.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/lighting-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-LIGHTGROUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/lighting.md",
+    "accessed": "2026-12-22",
+    "claim": "The ground is not tinted by the light picture, since its light is already painted in. Scenery animations are tinted by it only when they are marked for that.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/lighting-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-LIGHTNIGHT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/lighting.md",
+    "accessed": "2026-12-22",
+    "claim": "Outdoor areas with a day cycle get a tint over the whole view: reddish at dusk and dawn, bluish at night. Dream areas have a light brown tint.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/lighting-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-LIGHTNIGHTART",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/lighting.md",
+    "accessed": "2026-12-22",
+    "claim": "Some areas have a separate set of ground pictures and a separate light picture for the night. The common night tint is not used there.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/lighting-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-LIGHTLEVEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/lighting.md",
+    "accessed": "2026-12-22",
+    "claim": "Brightness at a point runs from 0 for black to 100 for white. Green counts most, then blue, then red. The night tint lowers it. Hiding is the only rule known to use it, with 43 as its reference value.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/lighting-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-FACING",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "There are 16 facing directions, numbered from 0 to 15. South is 0 and the numbers go clockwise, so west is 4, north is 8 and east is 12.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/directional-animation"
+    ]
+  },
+  {
+    "id": "EV-GJS-FACINGMIRROR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Many creatures have pictures for only some of the 16 directions. Nine stored directions can serve all 16 by mirroring the others. Eight stored directions serve pairs of neighbouring directions.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/directional-animation"
+    ]
+  },
+  {
+    "id": "EV-GJS-FACINGMOVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "A walking creature faces the way it moves. A creature that attacks or casts turns to its target.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/directional-animation"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature shows one animation state at a time. States include walking, standing at rest, standing ready, attacking, shooting, casting, preparing a spell, being hit, dying, lying dead, sleeping, getting up, turning the head and hiding.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-states"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEATTACK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Each melee attack shows one of three movements, a slash, a backslash or a jab. The choice is random, with weights that depend on the weapon.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-states"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEHEAD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature standing idle sometimes turns its head. The chance is 1 in 25 on each tick.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-states"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEEMPTY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Some creatures have no pictures for some states. They are invisible while in such a state.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "How GemRB treats missing pictures.",
+    "topics": [
+      "rendering/animation-states"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Attacks, shooting, being hit, dying, falling asleep, lying dead and head turns play once and stay on the last picture. Walking, standing and hiding repeat.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEBACK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "After an animation that plays once, the creature goes on to the state planned next.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCEUP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Getting up is an animation played in reverse.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCECORPSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "A dead creature stays in its lying state. Nothing but resurrection returns it to a standing state.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCECAST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "Leaving the spell preparation state stops the casting sound.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-STANCESYNC",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/animation-stances.md",
+    "accessed": "2026-12-22",
+    "claim": "All parts of a creature's picture advance together with the body, at 15 pictures per second by default. Held and stunned creatures freeze on one picture.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/animation-states",
+      "rendering/animation-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLHIDE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Walls are outlined shapes stored with an area. A creature standing behind such a shape is hidden where the shape covers it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/occlusion",
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLFRONT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "One creature can stand behind one wall and in front of another. Only the walls it is behind hide it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/occlusion"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLSEETHROUGH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "A selected creature, or one under the pointer, is visible through a wall as a dotted, half-transparent picture. Highlighted containers behave the same.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/transparency",
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLSOFT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Some walls are marked as soft. They cover creatures only partly, with a dotted pattern.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLBIRD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Birds are never hidden by walls.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/occlusion"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLDOOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Wall shapes that belong to a door are switched on and off with the state of the door.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-WALLANIM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Scenery animations are covered only by walls marked for it, and an animation can be marked to ignore walls. Particle effects are never covered.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/wall-covering"
+    ]
+  },
+  {
+    "id": "EV-GJS-TRANSPSEEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Every creature is tinted by the light at its position. A creature with no opacity at all is not drawn.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/transparency"
+    ]
+  },
+  {
+    "id": "EV-GJS-WATERHALF",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "Water is drawn half transparent over or under the ground picture of a shoreline tile. In BG2:EE the ground picture has transparent holes where water shows, the reverse of original BG2.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The BG2:EE part comes from modders' descriptions of the data.",
+    "topics": [
+      "quirks/version-specific-quirks",
+      "rendering/transparency"
+    ]
+  },
+  {
+    "id": "EV-GJS-GREYTIME",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/presentation/map-rendering.md",
+    "accessed": "2026-12-22",
+    "claim": "During Time Stop everything turns grey except the caster and creatures immune to it. Dream areas are shown in brown tones.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSORKIND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "The pointer shows what a click will do: attack over a hostile creature, talk over a neutral one, the plain arrow over party members and creatures on their side, and an interaction pointer over doors, containers and exits.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/cursor-state",
+      "ui/targeting-mode"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSORHIDDEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "The pointer does not give away an unseen enemy. Over the place where one stands it shows the walking pointer.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/ui-quirks",
+      "ui/cursor-state"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSORBLOCKED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A blocked pointer is shown over places that cannot be seen or reached. It is also shown over an exit when no party member is selected.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/cursor-state"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSORGREY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A pointer drawn in grey means the action is not possible here. Talking to a stunned, petrified or dead creature is grey. Talking to a sleeping one is not.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/cursor-state",
+      "ui/error-and-disabled-states"
+    ]
+  },
+  {
+    "id": "EV-GJS-CURSORHELD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "While a mouse button is held the pointer shows its pressed picture. An item being dragged replaces the pointer.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/cursor-state"
+    ]
+  },
+  {
+    "id": "EV-GJS-TARGETMODES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Choosing talk, attack, cast, defend or pick on the action bar starts a targeting mode. The next click in the world is then read as that action, whatever the pointer would show otherwise.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/targeting-mode"
+    ]
+  },
+  {
+    "id": "EV-GJS-TARGETGREY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "While choosing a spell target, the pointer is grey over ground that cannot be walked on. For a spell that needs a creature it is also grey over empty ground.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/error-and-disabled-states",
+      "ui/targeting-mode"
+    ]
+  },
+  {
+    "id": "EV-GJS-TARGETCANCEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Escape, a right click or the cancel button ends a targeting mode.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/modal-behaviour",
+      "ui/targeting-mode"
+    ]
+  },
+  {
+    "id": "EV-GJS-TARGETSELF",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Spells and items that only affect their user work at once, without a targeting mode.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/quick-slots",
+      "ui/targeting-mode"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKACTOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A left click on a hostile creature orders every selected character to attack it. A click on a creature that can talk sends only one character, the speaker.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "combat/target-selection",
+      "ui/command-dispatch"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKEXIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A left click on an exit sends every selected character there.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/command-dispatch"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKGROUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A left click on the ground sends the selected characters there in formation. With Shift held the point is added to the route.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/command-dispatch"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKDOOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A left click on a door or container sends the main selected character to use it. The order is given even if the door is locked. The refusal comes when the character arrives.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/command-dispatch"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKRANGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Clicking on a distant creature is never refused for distance. The character walks closer first.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/command-dispatch"
+    ]
+  },
+  {
+    "id": "EV-GJS-CLICKPRIORITY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature under the pointer is chosen before a door, and a door before a container or an exit.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/hit-testing",
+      "ui/input-routing"
+    ]
+  },
+  {
+    "id": "EV-GJS-HITHIDDENDOOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A door the player cannot see still blocks clicks on containers and exits under it. Creatures are chosen before doors, so it does not block them.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/hit-testing"
+    ]
+  },
+  {
+    "id": "EV-GJS-HITSHAPE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Regions, doors and containers are hit when the point lies in their outlined shape or box. Regions that are switched off are ignored.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/hit-testing"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGSELECT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Dragging with the left button draws a rectangle. Releasing it selects the controllable creatures inside.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/group-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SHIFTSELECT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A click on a party member selects only that member. With Shift held the member is added to the selection.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/group-selection",
+      "ui/party-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELECTKEYS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB, the keys = , 0 and - select the whole party, its first half and its second half. The keys 7, 8 and 9 select the first, second and third pair.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/keyboard-shortcuts",
+      "ui/party-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELECTVALID",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Dead creatures and those not under the player's control cannot be selected. Selecting an already selected creature changes nothing.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/selection-model"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELECTSOUND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A character speaks when selected only if it becomes the only one selected.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/selection-model"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELECTEVENT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Every change of selection updates the panels that show the selected characters, and whether infravision is shown.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/selection-model"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYPAUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Space turns pause on and off.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/input-routing",
+      "ui/keyboard-shortcuts"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYSCROLL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Holding an arrow key scrolls the view by a set amount for each frame. When opposite keys are held, the one pressed last wins.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/camera-controls",
+      "ui/keyboard-shortcuts"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYSCREENS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Letter keys open screens such as the inventory, record, map, journal, mage book and priest scroll.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The letter for each screen was not recorded.",
+    "topics": [
+      "ui/keyboard-shortcuts",
+      "ui/screen-navigation"
+    ]
+  },
+  {
+    "id": "EV-GJS-KEYTAB",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Holding Tab shows hit points above party members. In the Enhanced Editions it also shows the names of other visible creatures. Releasing Tab hides them.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/version-specific-quirks",
+      "ui/health-indicators",
+      "ui/keyboard-shortcuts"
+    ]
+  },
+  {
+    "id": "EV-GJS-EDGESCROLL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "Moving the pointer to within 5 pixels of the edge of the view scrolls it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/camera-controls"
+    ]
+  },
+  {
+    "id": "EV-GJS-WHEELZOOM",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "The mouse wheel changes the zoom.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/camera-controls",
+      "ui/zoom-and-scaling"
+    ]
+  },
+  {
+    "id": "EV-GJS-INPUTBLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "During conversations and cutscenes the world does not react to clicks.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions",
+      "ui/input-routing"
+    ]
+  },
+  {
+    "id": "EV-GJS-INPUTFOCUS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A key press goes first to the window element that has the focus and then to the window. The world view keeps receiving keys during a conversation, so that the cancel key still works. The pause key arrives too, but pausing is refused then.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/input-routing"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIPDELAY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A hint appears after the pointer has rested for a time set by the player. The delay is 25 milliseconds for each point of the setting, so a setting of 50 gives 1.25 seconds. The highest setting turns hints off.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/settings",
+      "ui/tooltips"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIPARROW",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "In BG2 the pointer itself is not drawn while a hint is shown. The hint is centred on the place of the pointer and kept inside the screen.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/ui-quirks",
+      "ui/tooltips"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIPACTOR",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "The hint for a creature shows its name. For a party member it adds current and maximum hit points. For others it adds a word for how badly the creature is hurt.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/health-indicators",
+      "ui/tooltips"
+    ]
+  },
+  {
+    "id": "EV-GJS-TIPUNROLL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "The hint paper unrolls sideways and a sound is played once.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/tooltips"
+    ]
+  },
+  {
+    "id": "EV-GJS-PORTRAITEXTRA",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB the portrait bar has one slot for each party member. If the party is larger than six, slots are added.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "GemRB allows up to ten members. BG2:EE has six.",
+    "topics": [
+      "ui/portrait-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-PORTRAITBLOOD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/interaction.md",
+    "accessed": "2026-12-22",
+    "claim": "A red cover over a portrait grows as the character loses hit points. It is never more than full or less than empty.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/health-indicators",
+      "ui/portrait-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTPAGES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "The options are split into pages for video, audio and gameplay. Feedback, automatic pause, character sounds and hotkeys have pages of their own.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/settings"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTLIVE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "Changes to the hint delay and the mouse scroll speed take effect at once, before the window is closed.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/settings"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTDIFFICULTY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "The difficulty is chosen with a slider. The hardest special mode locks it, and the easiest special mode resets it to the default level.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/settings"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTHELP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "Pressing an option shows its explanation in a text field on the page.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/settings"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTQUIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "The question shown on quitting blocks other input. A second quit request does not open a second question.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/modal-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GJS-OPTFEEDBACK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/options-window.md",
+    "accessed": "2026-12-22",
+    "claim": "The player can choose which kinds of messages appear in the log. Each kind is switched on or off separately.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/message-filtering",
+      "ui/settings"
+    ]
+  },
+  {
+    "id": "EV-GJS-NAMESHORT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/records-and-names.md",
+    "accessed": "2026-12-22",
+    "claim": "The record, inventory, spellbook and shop screens show a character's short name. The information page and the portrait hint show the long name.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-record",
+      "ui/equipment-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-BIOPAGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/records-and-names.md",
+    "accessed": "2026-12-22",
+    "claim": "The record screen has a biography page. The player can edit the text, clear it or return to the original.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-record"
+    ]
+  },
+  {
+    "id": "EV-GJS-MSGLOG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "New messages are added at the end of the message log, and the log scrolls to show them. No message replaces an older one.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/message-filtering"
+    ]
+  },
+  {
+    "id": "EV-GJS-MSGLIMIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "The log keeps about 100 lines. Older lines are removed half a second after messages stop arriving. Nothing is removed during a conversation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/message-filtering"
+    ]
+  },
+  {
+    "id": "EV-GJS-MSGSIZES",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "The message window has three heights. It grows upwards and its lower edge stays in place.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/dialogue-window",
+      "ui/panel-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-MSGDIALOG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "When a conversation starts the message window takes its largest height. Afterwards it returns to the height it had.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/dialogue-window"
+    ]
+  },
+  {
+    "id": "EV-GJS-MSGSCROLL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "A scroll bar is shown only when the text is taller than its window.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/panel-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARSLOTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "The action bar has 12 buttons. Their default layout depends on the character's class.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/quick-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARCLOCK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "A clock button near the action bar shows the time. It is hidden or shown together with the options panel.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/pause-indicators"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARQUICK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "Clicking a quick weapon button that is not in use changes to that weapon. Clicking the one in use starts choosing a target to attack. A third click cancels that.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/quick-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARQUICKSHIELD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "Each quick weapon is paired with an off-hand slot. Changing the weapon also changes the off-hand item, but only if the weapon change worked. A cursed weapon in hand prevents it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/equipment-screen",
+      "ui/quick-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARDISABLED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "A button whose skill the character lacks is shown as unavailable. In BG2 this depends on class levels, so a character with an inactive class keeps the buttons of both classes.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/error-and-disabled-states",
+      "ui/quick-slots"
+    ]
+  },
+  {
+    "id": "EV-GJS-BARLOOT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "BG2:EE has a button on the action bar window that opens and closes the quick-loot view.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/container-window"
+    ]
+  },
+  {
+    "id": "EV-GJS-WINPACK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/interface/message-window-and-action-bar.md",
+    "accessed": "2026-12-22",
+    "claim": "The interface comes in several sizes. The game takes the largest set that fits the height and width of the screen.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/zoom-and-scaling"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEQWINDOW",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-window.md",
+    "accessed": "2026-12-22",
+    "claim": "Setting up a sequencer or contingency opens a window that lists the caster's memorized spells by level. Spells not allowed for this use are left out. Each copy chosen lowers the number available.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/modal-behaviour",
+      "ui/spellbook"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEQCANCEL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-window.md",
+    "accessed": "2026-12-22",
+    "claim": "Cancelling that window keeps all spells memorized.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/spellbook"
+    ]
+  },
+  {
+    "id": "EV-GJS-CONTLISTWIN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/casting-window.md",
+    "accessed": "2026-12-22",
+    "claim": "The mage book has a button that lists the character's active contingencies and lets the player remove them. In the Enhanced Editions it is hidden when there are none.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/spellbook"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTMODE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "A cutscene is a mode that is switched on and off by script actions. It hides the panels and the pointer, and the player cannot act.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTSCRIPTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "Ordinary scripts are not evaluated during a cutscene, but actions already queued are still carried out. Time does not stop.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/script-priority",
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTNEST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "The mode does not count how often it was started. One end action ends it even after two starts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTNOEND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "Starting a cutscene script does not switch the mode on, and reaching the end of the script does not switch it off. Both need their own action.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTACTORS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "Each part of a cutscene script names the creature that carries it out. The parts are queued for their creatures at the same moment, so different creatures act side by side.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions",
+      "simulation/action-queues"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTMISSING",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "If a creature named in a cutscene script cannot be found, its part is skipped and the others still run.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTDIALOG",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "Starting a conversation ends the cutscene mode.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-CUTSKIP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/cutscenes.md",
+    "accessed": "2026-12-22",
+    "claim": "The Enhanced Editions let the player skip parts of a cutscene that are marked as skippable. A script can test whether the player did so.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "How pending actions are treated after a skip is not known.",
+    "topics": [
+      "dialogue/cutscene-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELNEAREST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "When a script looks for a creature by allegiance, race, class, sex, alignment or similar, the nearest match comes first. The searching creature itself is left out.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELAND",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "All the properties named in a search must match. A property left at zero is ignored.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELALLEGIANCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "Searches can ask for groups of allegiance: the party side, everyone but the party side, enemies, or everyone but enemies.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELALIGN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "A search by alignment can ask for only one half, such as any evil creature, or for both halves together.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection",
+      "characters/alignment"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELCLASS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "A search for a class group finds multiclass members too, and dual-class members only while that class is active.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Which classes belong to each group was not recorded.",
+    "topics": [
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELSEEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature that searches for a target finds only those it can see. Unseen creatures, those out of sight range and those behind walls are left out.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception",
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELPROTECT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature protected from another kind of creature is not found by searches of that kind.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-SELKEEP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/scripting/object-selectors.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature chosen as the target of a lasting action stays the target. If it becomes invalid, the action ends and no new target is chosen.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/target-selection",
+      "combat/target-selection"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREAONE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "GemRB keeps one area in memory apart from areas that are still needed. Others are written to the saved state and read again on return.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "The limit of one area is GemRB's.",
+    "topics": [
+      "simulation/actor-lifecycle",
+      "world/area-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREAKEEP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "An area is not unloaded while it holds a party member, a familiar, a creature that is following the party through an exit, a creature chasing a party member, or the creature that carries out a cutscene.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/area-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREAORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "When an area is loaded, party members are placed first, then travelling companions who belong there, and then the area's own creatures start.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/area-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREAIDLE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "An area without a party member is not updated, except for areas listed in the game's data as main areas, whose queued actions continue.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/script-priority",
+      "world/area-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-AREARETURN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "Returning to an area still in memory does not start its creatures again.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "world/area-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-SCRIPTTICK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "Each creature evaluates its scripts once every 16 ticks, a little over a second. Creatures take turns, so they do not all do it on the same tick.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/enemy-ai",
+      "ai/script-priority",
+      "quirks/ai-quirks"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEERANGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "To see a creature it must be in the same area, within sight range and in clear line of sight. Range is measured on the ground, so ten feet are 160 pixels across and 120 pixels up or down.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEEHIDDEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "One kind of script test for sight ignores hidden creatures. Another kind can find invisible ones.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEEMEMORY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature remembers the last creature it saw, and scripts can refer to it later.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-GJS-SEEWALLS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "A door, region or area that looks for creatures is not blocked by walls, only by distance.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTORSCHEDULE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "Creatures can have hours in which they are present. Outside those hours they are neither drawn nor active.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/actor-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTORWAKE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "A creature that is not active starts to act when it comes into the player's view.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/enemy-ai",
+      "simulation/actor-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-ACTORCORPSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/area-activation.md",
+    "accessed": "2026-12-22",
+    "claim": "A corpse is still drawn but no longer runs scripts.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "simulation/actor-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "Character creation has eight steps: (1) sex and portrait, (2) race, (3) class with its kit, (4) alignment, (5) ability scores, (6) skills, (7) looks, (8) name. The player can go back a step at any time.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWIMPORT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "A character can be imported from a file. Creation then continues near the end, at the seventh step.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWRACECLASS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "The race limits which classes can be chosen, and the class or kit limits which alignments can be chosen.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races",
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWALIGNREP",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "The alignment of the main character sets the starting reputation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/alignment"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWABILITY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "Each ability is rolled with 3d6 plus the racial modifier. A result outside the limits for race and class is rolled again. The whole set is rolled again while its total is below 75.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races",
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWPOINTS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "After a roll the player can lower one ability to raise another, one point for one point. All points must be spent before going on.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWSTORE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "The player can store one set of rolls and call it back.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWRACEMOD",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "The race can raise the lowest and highest allowed value of an ability and adds a modifier to its roll.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races"
+    ]
+  },
+  {
+    "id": "EV-GJS-NEWEXPORT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "A finished character can be exported to a file with its name, quick slots and biography.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/character-creation"
+    ]
+  },
+  {
+    "id": "EV-GJS-RACESEVEN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/characters/character-creation.md",
+    "accessed": "2026-12-22",
+    "claim": "BG2:EE offers seven races to the player. Its data also lists races without a description, which are not offered.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races"
+    ]
+  },
+  {
+    "id": "EV-GJS-INFRA",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/magic/effects.md",
+    "accessed": "2026-12-22",
+    "claim": "Some races have infravision. In GemRB, by default it is shown only when every selected character has it. An option shows it as soon as one party member has it.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGTARGETS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "A dragged item can be dropped on a fitting slot, on the ground or into the first free backpack slot.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/drag-and-drop"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGFULL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "If there is no room, a message is shown and the item stays on the pointer.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/drag-and-drop"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGESC",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Pressing Escape while dragging an item has no effect. If the player closes the inventory instead, the game puts the item into the backpack, or on the ground if there is no room.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/drag-and-drop",
+      "quirks/inventory-quirks"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGCURSED",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Items can be moved within the backpack without checks for weight or curse. A cursed weapon in hand cannot be taken off.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/drag-and-drop",
+      "ui/equipment-screen"
+    ]
+  },
+  {
+    "id": "EV-GJS-DRAGUNKNOWN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "An unidentified item cannot be put into a quick item slot.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/drag-and-drop"
+    ]
+  },
+  {
+    "id": "EV-GJS-STACKMERGE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Dropping an item on the same kind of item moves as many units as fit. What is left over stays with the player.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-stacking"
+    ]
+  },
+  {
+    "id": "EV-GJS-STACKSPLIT",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "A stack of two or more can be split. The player chooses the number.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-stacking"
+    ]
+  },
+  {
+    "id": "EV-GJS-STACKONE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Items whose data allows no stacking cannot be split or merged.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-stacking"
+    ]
+  },
+  {
+    "id": "EV-GJS-USEDEPLETE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "What happens when an item's last charge is used depends on the item: it stays, it is destroyed with a message, it is destroyed without a message, or it is kept, empty, until it recharges.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-activation"
+    ]
+  },
+  {
+    "id": "EV-GJS-USEREST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Using an item never restores charges. Resting refills items marked for daily recharge.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-activation"
+    ]
+  },
+  {
+    "id": "EV-GJS-USEFAIL",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "If the user turns out to be unable to use the item, the charge is still spent. If the user is held, or must wait after a recent spell, no charge is spent.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-activation",
+      "quirks/inventory-quirks"
+    ]
+  },
+  {
+    "id": "EV-GJS-USEMULTI",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "An item that asks for several targets spends its charge and starts the waiting time only with the last one.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "inventory/item-activation"
+    ]
+  },
+  {
+    "id": "EV-GJS-USEANY",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/items/inventory.md",
+    "accessed": "2026-12-22",
+    "claim": "Cursed, stolen and unidentified items can be used up like any others.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Limits on using unidentified items in BG2:EE need a check.",
+    "topics": [
+      "inventory/item-activation"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVEREFUSE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "Saving is refused in a cutscene, in a shop, in a conversation, in combat, while an area spell is active, in areas marked against saving, when a party member is confused or otherwise out of control or in another area, and when an enemy is in sight.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-state-transitions",
+      "ui/error-and-disabled-states",
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVEORDER",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "When several reasons apply, only one message is shown. The order is cutscene, shop, conversation, combat, active area spell, area, a party member out of control, a party member in another area, and an enemy in sight.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVEAUTO",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "The game saves by itself before the whole party travels to another area, unless the destination forbids saving.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-state-transitions",
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVEQUICK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "Quick saves can be set to rotate through several slots. Older ones are deleted by a pattern that keeps some old saves, not only the newest.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVEQUICKLOSS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB a quick save that is refused can still delete an older quick save, because the rotation comes before the check.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/ui-quirks",
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVELIST",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "The list of saved games shows a name, the date, a picture of the area and the portraits of the party. Overwriting and deleting ask for confirmation.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/save-load-interface"
+    ]
+  },
+  {
+    "id": "EV-GJS-SAVESTATE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/persistence/campaign-state.md",
+    "accessed": "2026-12-22",
+    "claim": "A saved game keeps the party, experience, gold, items, game time, journal and script variables, and the changed state of visited areas and shops. Effects of worn items are worked out again after loading.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "gameplay/game-state-transitions"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPSTATUS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "Each place on the world map has marks for visible, reachable and visited. Entering a place makes it visible and visited.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPCLICK",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "Only places that are visible and reachable can be chosen. If the pointer is over several, the nearest is taken.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPKNOWN",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "In BG2 no place is shown as unvisited.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPHOURS",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "The travel time shown for a place is the sum along the route. Each link on the route counts four hours for each unit of its length.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map",
+      "world/travel"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPAMBUSH",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "Each link on a route has a chance of an ambush. Links are tested in order with a percentile roll, and the first success stops the party there.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map",
+      "world/travel"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPAMBUSHONCE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "A stored chance of 100 or more forces one ambush. Then 100 is subtracted, and what is left is the ordinary chance: 101 leaves 1%.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/world-map",
+      "world/travel"
+    ]
+  },
+  {
+    "id": "EV-GJS-MAPAMBUSHSHARE",
+    "level": "E2",
+    "sourceId": "grb-js-docs",
+    "locator": "docs/engine/mechanics/world/worldmap.md",
+    "accessed": "2026-12-22",
+    "claim": "In BG2:EE only 56 of the 1,315 links on the world map have any ambush chance.",
+    "gameVersions": "BG2 family as implemented in GemRB; exact versions not established",
+    "provenanceRisk": "none",
+    "caveats": "Counted in one installed copy.",
+    "topics": [
+      "ui/world-map",
+      "world/travel"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP53",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op053 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "One effect changes only how a creature looks. A change marked as high priority wins over others, whatever the order. If applied permanently it replaces the creature's basic look and cannot be removed.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/polymorph",
+      "rendering/animation-states"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP135",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op135 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Polymorph either changes appearance only, or also gives the statistics and resistances of the new form and prevents spell casting.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/polymorph"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP135END",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op135 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A polymorph effect that names no creature removes other polymorph effects. It also removes whatever is in the magic weapon slot.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/polymorph"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP135BUG",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op135 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "In the Enhanced Editions, changing directly from one unnatural form to another makes the game treat worn equipment as taken off, so its bonuses are lost.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/polymorph",
+      "quirks/inventory-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP98",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op098 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Regeneration effects heal in one of three patterns: 1 hit point each second, a set number of hit points every given number of seconds, or 1 hit point after each interval.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "caveats": "A fourth pattern with a separate amount and interval exists only for effects stored in their own file.",
+    "topics": [
+      "characters/regeneration",
+      "effects/effect-data-model"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP63",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op063 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "While a creature with infravision is selected, visible warm-blooded creatures in dark parts of the area are shown with a red tint. Darkness is read from the area's light picture.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/races",
+      "rendering/lighting-behaviour",
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP67",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op067 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A summoning effect sets both the place and the allegiance of the new creature. It can appear at the target or at the point of the effect, and can side with the target, against the target, or keep its own allegiance.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/summoning"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP331",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op331 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Random summoning picks creatures from a table. It brings either a set number plus dice, or creatures until their combined power reaches the caster's level.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/summoning"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP151",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op151 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "One effect replaces a creature with another. The old creature is removed, killed normally, killed violently or left alone. A kill gives experience as usual.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/summoning",
+      "simulation/actor-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP111",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op111 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A created magical weapon goes into a slot of its own. Its special abilities cannot be used from there.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/summoning",
+      "ui/equipment-screen"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP126",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op126 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Movement effects can add to the speed, set it, or change it by a percentage. The Enhanced Editions have two percentage forms: one does not stack, and the other multiplies, so two halvings leave a quarter.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/effect-stacking-quirks",
+      "quirks/movement-quirks",
+      "quirks/version-specific-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP176",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op176 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A second movement effect works like the first but is not stopped by Free Action.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/movement-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP184",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op184 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect decides whether a creature standing in a place where it could not walk is moved out of it.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/movement-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP293",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op293 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "In the Enhanced Editions, creatures off screen and out of combat run their scripts at about a third or a quarter of the usual rate. They also seem to move at half speed. An effect can switch this off.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/enemy-ai",
+      "quirks/ai-quirks",
+      "quirks/timing-quirks",
+      "quirks/version-specific-quirks",
+      "simulation/actor-lifecycle"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP262",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op262 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "The usual sight range is 14 units, and one unit is 32 pixels across or 24 pixels up or down. Effects can change it. Fog is cleared to at most 23 units.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP193",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op193 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect lets a creature's scripts attack invisible creatures, and lets it aim spells at creatures with improved invisibility.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception",
+      "ai/target-selection"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP69",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op069 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Non-detection protects against the effects that reveal invisible creatures, but not against removal of illusions.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/perception"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP144",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op144 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Effects can disable single action bar buttons, such as stealth, thieving, spells, turn undead, talk, items or innate abilities. In the Enhanced Editions they can also disable bard song and the inventory.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/error-and-disabled-states"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP279",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op279 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A disabled button works again when the matching effect is removed. Several separate reasons can disable the same button.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/error-and-disabled-states"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP321",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op321 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "A spell can stop itself from stacking by first removing all effects that came from an earlier casting of the same spell. This removal has to be the first effect of the spell.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-replacement",
+      "quirks/effect-stacking-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP321KIND",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op321 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Removal by source can be limited to effects of worn items, or to timed effects.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-replacement"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP321MISS",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op321 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Removal by source sees only effects that sit on the creature itself. An effect wrapped inside another effect is found only through its wrapper.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-replacement"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP177",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op177 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect can hold another effect that is stored separately, and apply it only to creatures of a given allegiance, race, class, sex, alignment or, in the Enhanced Editions, kit. The outer effect stays on the creature and runs the inner one each time.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-data-model"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP177SKIP",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op177 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect that holds another can be set to skip chance, immunities and saving throws.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-data-model"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP272",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op272 (Enhanced Edition page) at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Repeating effects run at intervals that depend on how fast the creature moves. Slow and disease double the interval and haste halves it.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "effects/effect-data-model",
+      "quirks/timing-quirks"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP66",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op066 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Transparency runs from 0, fully visible, to 255, fully transparent. An effect can set it at once or change it a little on every tick. It combines with transparency that is part of the creature's own pictures.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/transparency"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP65",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op065 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Blur shows shifted copies of a creature. The distance between them depends on how fast it moves.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/ui-quirks",
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP50",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op050 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect can make a creature glow for a short time in a chosen colour. The speed of the glow also sets how long it lasts.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP291",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op291 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "The pictures shown for spell protections can be switched off for a creature.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "rendering/visual-effects"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP330",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op330 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "Effects can show a chosen text above a creature. One form shows random lines at random times while it lasts.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/floating-feedback"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP342",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op342 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect can change the space a creature takes up for the rules without changing the size of its circle. Setting it to zero gives the creature unlimited reach, and others unlimited reach against it.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "quirks/movement-quirks",
+      "rendering/selection-indicators"
+    ]
+  },
+  {
+    "id": "EV-IESDP-OP107",
+    "level": "E1",
+    "sourceId": "iesdp",
+    "locator": "_opcodes/op107 at 50e3d19334",
+    "accessed": "2026-12-22",
+    "claim": "An effect can replace a creature's small or large portrait. The change stays, whatever duration was given.",
+    "gameVersions": "BG2:EE (exact version not stated)",
+    "provenanceRisk": "none",
+    "topics": [
+      "ui/portrait-behaviour"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SPELLRANGE",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Spell.cpp#L330-L354 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A spell's casting range is the range given for the caster's level, but never more than the caster's sight range. Spells aimed at the dead have no limit.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/spell-range"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-CONREGEN",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L3158-L3171 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A high constitution heals a character over time. The constitution table gives the number of seconds between healings.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "characters/regeneration"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SUMMONLIMIT",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Interface.cpp#L1735-L1750 and unhardcoded/bg2/summlimt.2da at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The party can control 5 ordinary summoned creatures at a time, and 1 of a second group for celestials and fiends. At the limit a message is shown and no more creatures appear. The limit does not apply to summoners outside the party.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "caveats": "The numbers are GemRB's own table. Which creatures count in the second group was not checked.",
+    "topics": [
+      "magic/summoning"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SUMMONXP",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Actor.cpp#L5595-L5597 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The party gets the experience for creatures killed by its summoned creatures.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "magic/summoning"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SCRIPTSLOTS",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Scriptable.h#L33-L40 at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A creature has up to eight scripts, checked in a fixed order: override, area, specific, a spare one, class, race, general and default. A script can end the pass, and then the later ones are not checked.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/party-ai",
+      "ai/script-priority"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SCRIPTBUSY",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Scriptable.cpp at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "A creature in the middle of an action that may not be interrupted does not evaluate its scripts. Nor does one that takes part in a conversation, unless it is marked to ignore that.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/script-priority"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-SCRIPTNEUTRAL",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Scriptable.cpp at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "In GemRB, creatures that are neither with the party nor hostile do not run scripts while off screen or in unexplored ground, unless marked to do so.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/enemy-ai",
+      "quirks/ai-quirks"
+    ]
+  },
+  {
+    "id": "EV-GEMRB-PARTYAI",
+    "level": "E2",
+    "sourceId": "gemrb",
+    "locator": "gemrb/core/Scriptable/Scriptable.cpp at 1203328459",
+    "accessed": "2026-12-22",
+    "claim": "The player can switch party scripts off. Then only a party member's first script, the override one, still runs, and the player's own orders still work.",
+    "gameVersions": "GemRB behaviour for BG2 and BG2:EE data",
+    "provenanceRisk": "none",
+    "topics": [
+      "ai/party-ai"
     ]
   }
 ]

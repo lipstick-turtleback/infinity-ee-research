@@ -23,10 +23,11 @@ These rules come from GemRB evidence and are not confirmed by a run of BG2:EE.
 2. In GemRB, creatures that are stunned, held, frozen, petrified or time-stopped cannot move or act. [EV-GJS-IMMOBILE]
 3. In GemRB, attacks hit those creatures automatically. [EV-GJS-IMMOBILE]
 4. In GemRB, attacks also hit sleeping creatures automatically. The fact does not list sleep among the states that prevent action. [EV-GJS-IMMOBILE]
+5. Whether an attack on a helpless target can still miss is disputed and open as [CON-014](../../research/contradictions/CON-014.md). The fact behind rules 3 and 4 names no exception. No fact cited here gives the other side. [EV-GJS-IMMOBILE]
 
 ## Decision tables
 
-| State of the creature | Can move or act | Hit automatically |
+| State of the creature | Can move or act | Hit automatically (disputed, CON-014) |
 | --- | --- | --- |
 | Stunned, held, frozen, petrified or time-stopped | No | Yes |
 | Asleep | Not stated | Yes |
@@ -51,6 +52,7 @@ These rules come from GemRB evidence and are not confirmed by a run of BG2:EE.
 
 ## Unresolved questions
 
+- Can an attack on a helpless target miss in BG2:EE, for example on a very low roll?
 - Which option does BG2:EE's own game data select?
 - What are the kinds of check, and what do they roll against?
 - Does damage reduced to zero, for example by resistance, still interrupt casting?

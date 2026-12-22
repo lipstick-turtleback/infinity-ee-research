@@ -30,7 +30,10 @@ and what happens when haste and slow meet.
    - IESDP gives a cap for each kind: 6 for normal, 10 for improved, 5 for weak. [EV-IESDP-OP16]
    - GemRB sets no cap at this step. [EV-GEMRB-HASTE] It applies haste after every other change to
      the rate, and the result may pass the usual limit of 5. [EV-GJS-HASTECAP]
-5. Haste halves the round timer that attacks use. [EV-IESDP-OP16]
+5. How haste makes attacks come sooner is disputed. See
+   [CON-019](../../research/contradictions/CON-019.md).
+   - IESDP: haste halves the round timer that attacks use. [EV-IESDP-OP16]
+   - GemRB: normal and improved haste make attacks faster by 2 speed points. [EV-GEMRB-HASTE]
 6. Haste and slow cancel each other. [EV-IESDP-OP40] In GemRB, haste on a slowed creature ends the
    slow. Slow on a hasted creature ends the haste, and the slow itself starts a moment later.
    [EV-GJS-HASTESLOW]
@@ -43,8 +46,8 @@ The next rules are known only from GemRB:
    [EV-GJS-HASTEMOVE, EV-GEMRB-HASTE]
 9. When several kinds of haste are active, the strongest sets the attack bonus. The order is
    improved, normal, movement-only. [EV-GJS-HASTERANK]
-10. Normal and improved haste make attacks faster by 2 speed points. [EV-GEMRB-HASTE] Whether this
-    combines with other speed bonuses is disputed: [CON-009](../../research/contradictions/CON-009.md).
+10. The 2 speed points of rule 5 may or may not combine with other speed bonuses. [EV-GEMRB-HASTE]
+    This is disputed: [CON-009](../../research/contradictions/CON-009.md).
 
 ## Mathematical formulas
 
@@ -74,6 +77,10 @@ At a base rate of 6, for example, normal haste gives 7 without a cap and 6 with 
 
 - [COMBAT-APR-002](../../scenarios/combat/COMBAT-APR-002.json): which caps apply to attacks per
   round. Not executed.
+- [COMBAT-HASTESPEED-001](../../scenarios/combat/COMBAT-HASTESPEED-001.json): how haste makes attacks
+  come sooner. Not executed. It compares two answers. Either haste halves the time in which attacks
+  are made, meaning the first delay, the gaps between attacks, or both. Or it shortens the delay by
+  the same 2 speed points for every weapon.
 
 ## Evidence
 
@@ -91,7 +98,7 @@ At a base rate of 6, for example, normal haste gives 7 without a cap and 6 with 
 
 - Can the rate that enters haste be above 5 in BG2:EE? If not, the disputed caps cannot be told apart.
 - Is "weak" haste the same thing as "movement-only" haste? The facts use both names.
-- Do a higher attack rate and a halved round timer both apply, or are they two views of one change?
+- Does haste halve the attack timer or take off 2 speed points in BG2:EE?
 - When haste and slow cancel, does the newer one keep working, or do both end?
 - How does slow treat a half attack that is left after halving?
 - Does weak haste make attacks faster at all? The GemRB fact gives the 2 points only to normal and
